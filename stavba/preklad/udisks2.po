@@ -1,0 +1,198 @@
+# disky: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "%s Encrypted"
+msgstr "%s, šifrované"
+
+msgid "%s Possibly Encrypted"
+msgstr "%s, možno šifrované"
+
+msgid "%s Volume"
+msgstr "%s zväzok"
+
+msgid "Authentication is required to abort a SMART self-test on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na prerušenie samočinného testu SMART na zariadení $(device.name)"
+
+msgid "Authentication is required to abort a device self-test on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na prerušenie samočinného testu na zariadení $(device.name)"
+
+msgid "Authentication is required to activate swapspace on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zapnutie odkladacieho priestoru na zariadení $(device.name)"
+
+msgid "Authentication is required to back up the encrypted header of $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zálohovanie šifrovanej hlavičky zariadenia $(device.name)"
+
+msgid "Authentication is required to change ownership of the filesystem on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu vlastníka súborového systému na zariadení $(device.name)"
+
+msgid "Authentication is required to change the filesystem UUID on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu UUID súborového systému na zariadení $(device.name)"
+
+msgid "Authentication is required to change the filesystem label on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu menovky súborového systému na zariadení $(device.name)"
+
+msgid "Authentication is required to change the passphrase for the encrypted device $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu hesla šifrovaného zariadenia $(device.name)"
+
+msgid "Authentication is required to check power state for $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zistenie stavu napájania zariadenia $(device.name)"
+
+msgid "Authentication is required to check the filesystem on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na kontrolu súborového systému na zariadení $(device.name)"
+
+msgid "Authentication is required to configure settings for $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu nastavení zariadenia $(device.name)"
+
+msgid "Authentication is required to connect to an NVMe over Fabrics controller"
+msgstr "Vyžaduje sa overenie totožnosti na pripojenie k radiču NVMe over Fabrics"
+
+msgid "Authentication is required to convert device $(device.name) to a different LUKS version."
+msgstr "Vyžaduje sa overenie totožnosti na prevod zariadenia $(device.name) na inú verziu LUKS."
+
+msgid "Authentication is required to create a partition on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na vytvorenie oddielu na zariadení $(device.name)"
+
+msgid "Authentication is required to deactivate swapspace on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na vypnutie odkladacieho priestoru na zariadení $(device.name)"
+
+msgid "Authentication is required to delete the loop device $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na odstránenie slučkového zariadenia $(device.name)"
+
+msgid "Authentication is required to disable SMART on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na vypnutie SMART na zariadení $(device.name)"
+
+msgid "Authentication is required to disconnect a NVMe over Fabrics controller"
+msgstr "Vyžaduje sa overenie totožnosti na odpojenie radiča NVMe over Fabrics"
+
+msgid "Authentication is required to disconnect a NVMe over Fabrics controller $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na odpojenie radiča NVMe over Fabrics $(device.name)"
+
+msgid "Authentication is required to eject $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na vysunutie zariadenia $(device.name)"
+
+msgid "Authentication is required to enable SMART on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zapnutie SMART na zariadení $(device.name)"
+
+msgid "Authentication is required to format $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na naformátovanie zariadenia $(device.name)"
+
+msgid "Authentication is required to format a namespace"
+msgstr "Vyžaduje sa overenie totožnosti na naformátovanie menného priestoru"
+
+msgid "Authentication is required to format a namespace on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na naformátovanie menného priestoru na zariadení $(device.name)"
+
+msgid "Authentication is required to lock the encrypted device $(device.name) unlocked by another user"
+msgstr "Vyžaduje sa overenie totožnosti na uzamknutie šifrovaného zariadenia $(device.name), ktoré odomkol iný používateľ"
+
+msgid "Authentication is required to modify the loop device $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na úpravu slučkového zariadenia $(device.name)"
+
+msgid "Authentication is required to modify the partition on device $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na úpravu oddielu na zariadení $(device.name)"
+
+msgid "Authentication is required to mount $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na pripojenie zariadenia $(device.name)"
+
+msgid "Authentication is required to mount $(device.name) referenced in the /etc/fstab file"
+msgstr "Vyžaduje sa overenie totožnosti na pripojenie zariadenia $(device.name) uvedeného v súbore /etc/fstab"
+
+msgid "Authentication is required to open $(device.name) for benchmarking"
+msgstr "Vyžaduje sa overenie totožnosti na otvorenie zariadenia $(device.name) na meranie výkonu"
+
+msgid "Authentication is required to open $(device.name) for reading"
+msgstr "Vyžaduje sa overenie totožnosti na otvorenie zariadenia $(device.name) na čítanie"
+
+msgid "Authentication is required to open $(device.name) for writing"
+msgstr "Vyžaduje sa overenie totožnosti na otvorenie zariadenia $(device.name) na zápis"
+
+msgid "Authentication is required to open $(device.name)."
+msgstr "Vyžaduje sa overenie totožnosti na otvorenie zariadenia $(device.name)."
+
+msgid "Authentication is required to perform a sanitize operation"
+msgstr "Vyžaduje sa overenie totožnosti na dôkladné vymazanie disku"
+
+msgid "Authentication is required to perform a sanitize operation of $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na dôkladné vymazanie zariadenia $(device.name)"
+
+msgid "Authentication is required to perform a secure erase of $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na bezpečné vymazanie zariadenia $(device.name)"
+
+msgid "Authentication is required to power off $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na vypnutie zariadenia $(device.name)"
+
+msgid "Authentication is required to put $(device.name) in standby mode"
+msgstr "Vyžaduje sa overenie totožnosti na prepnutie zariadenia $(device.name) do pohotovostného režimu"
+
+msgid "Authentication is required to repair the filesystem on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na opravu súborového systému na zariadení $(device.name)"
+
+msgid "Authentication is required to rescan $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na opätovné preskúmanie zariadenia $(device.name)"
+
+msgid "Authentication is required to resize the encrypted device $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu veľkosti šifrovaného zariadenia $(device.name)"
+
+msgid "Authentication is required to resize the filesystem on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu veľkosti súborového systému na zariadení $(device.name)"
+
+msgid "Authentication is required to restore the encrypted header on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na obnovenie šifrovanej hlavičky na zariadení $(device.name)"
+
+msgid "Authentication is required to run a device self-test"
+msgstr "Vyžaduje sa overenie totožnosti na spustenie samočinného testu zariadenia"
+
+msgid "Authentication is required to set NVMe Host ID"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie NVMe Host ID"
+
+msgid "Authentication is required to set NVMe Host NQN"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie NVMe Host NQN"
+
+msgid "Authentication is required to set NVMe Host NQN or Host ID"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie NVMe Host NQN alebo Host ID"
+
+msgid "Authentication is required to set SMART data from a blob on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie údajov SMART zariadenia $(device.name) zo súboru"
+
+msgid "Authentication is required to set swapspace UUID on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie UUID odkladacieho priestoru na zariadení $(device.name)"
+
+msgid "Authentication is required to set swapspace label on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie menovky odkladacieho priestoru na zariadení $(device.name)"
+
+msgid "Authentication is required to start a SMART self-test on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na spustenie samočinného testu SMART na zariadení $(device.name)"
+
+msgid "Authentication is required to start a device self-test on $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na spustenie samočinného testu na zariadení $(device.name)"
+
+msgid "Authentication is required to unlock the encrypted device $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na odomknutie šifrovaného zariadenia $(device.name)"
+
+msgid "Authentication is required to unmount $(device.name) mounted by another user"
+msgstr "Vyžaduje sa overenie totožnosti na odpojenie zariadenia $(device.name), ktoré pripojil iný používateľ"
+
+msgid "Authentication is required to unmount $(device.name) referenced in the /etc/fstab file"
+msgstr "Vyžaduje sa overenie totožnosti na odpojenie zariadenia $(device.name) uvedeného v súbore /etc/fstab"
+
+msgid "Authentication is required to update SMART data from $(device.name)"
+msgstr "Vyžaduje sa overenie totožnosti na obnovenie údajov SMART zariadenia $(device.name)"
+
+msgid "Authentication is required to wake up $(device.name) from standby mode"
+msgstr "Vyžaduje sa overenie totožnosti na prebudenie zariadenia $(device.name) z pohotovostného režimu"
+
+msgctxt "job"
+msgid "Backing Up Header of an Encrypted Device"
+msgstr "Zálohuje sa hlavička šifrovaného zariadenia"
+
+msgctxt "job"
+msgid "Converting Encrypted Device"
+msgstr "Prevádza sa šifrované zariadenie"
+
+msgctxt "job"
+msgid "Restoring Header of an Encrypted Device"
+msgstr "Obnovuje sa hlavička šifrovaného zariadenia"

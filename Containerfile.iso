@@ -1,0 +1,9 @@
+# Inštalačné médium: YUTO OS, ktorý beží priamo z USB kľúča, a v ňom inštalátor. Do počítača sa inštaluje čistý obraz, nie táto vrstva.
+ARG OBRAZ=localhost/yuto-os:0.1
+FROM ${OBRAZ}
+COPY stavba/80-instalator.sh /tmp/stavba/
+RUN --mount=type=cache,target=/var/cache/libdnf5 bash /tmp/stavba/80-instalator.sh
+COPY nazivo/ /
+COPY stavba/85-nazivo.sh stavba/instalator.py /tmp/stavba/
+ARG OBRAZ=localhost/yuto-os:0.1
+RUN bash /tmp/stavba/85-nazivo.sh "$OBRAZ" && rm -rf /tmp/stavba

@@ -1,0 +1,172 @@
+:root {
+  --y-paper: #FFFDF9;
+  --y-chrome: #F4EEE3;
+  --y-side: #EDE6D9;
+  --y-line: #E1D8C7;
+  --y-ink: #221B28;
+  --y-ink2: #645B6E;
+  --y-you: #440075;
+  --y-youT: #440075;
+  --y-youSoft: #E9DFF8;
+  --y-ai: #CB6540;
+  --y-aiT: #9A4424;
+  --y-aiSoft: #F9E3D7;
+  --y-both: #241033;
+  --y-ok: #4C6633;
+  --y-okSoft: #E4ECD5;
+  --y-och: #EDB54C;
+  --y-ochT: #7A4F07;
+  --y-ochSoft: #FBEBC9;
+  --y-bad: #A22E47;
+  --y-badSoft: #F8DEE2;
+  --y-dim: #D5C9B3;
+  --y-onyou: #FFFDF9;
+  --y-btn: #E6DCCB;
+  --y-btn2: #DACEB9;
+  --y-up: #FFFDF9;
+  --y-up2: #F4EEE3;
+  --y-pillbg: #FFFDF9;
+  --y-pill2: #7E4FB0;
+  --y-youH: #5A1590;
+  --y-scrim: rgba(36, 16, 51, 0.46);
+  --y-tien: rgba(36, 16, 51, 0.30);
+  --y-tien2: rgba(36, 16, 51, 0.12);
+  --y-tien3: rgba(36, 16, 51, 0.18);
+}
+@media (prefers-color-scheme: dark) {
+:root {
+  --y-paper: #1F1926;
+  --y-chrome: #2B2433;
+  --y-side: #251E2C;
+  --y-line: #443A50;
+  --y-ink: #F3ECDF;
+  --y-ink2: #BBB0C6;
+  --y-you: #B795F2;
+  --y-youT: #CDB4F8;
+  --y-youSoft: #3D2C5A;
+  --y-ai: #EC9168;
+  --y-aiT: #F4AC8A;
+  --y-aiSoft: #4B2D24;
+  --y-both: #F3ECDF;
+  --y-ok: #A9C585;
+  --y-okSoft: #303B25;
+  --y-och: #EDB54C;
+  --y-ochT: #F2C776;
+  --y-ochSoft: #43351A;
+  --y-bad: #F0899B;
+  --y-badSoft: #4A222C;
+  --y-dim: #55495F;
+  --y-onyou: #241033;
+  --y-btn: #443A50;
+  --y-btn2: #534762;
+  --y-up: #2E2738;
+  --y-up2: #3B3347;
+  --y-pillbg: #3B3245;
+  --y-pill2: #8D6CC4;
+  --y-youH: #C7ABF6;
+  --y-scrim: rgba(12, 8, 16, 0.60);
+  --y-tien: rgba(0, 0, 0, 0.50);
+  --y-tien2: rgba(0, 0, 0, 0.32);
+  --y-tien3: rgba(0, 0, 0, 0.36);
+}
+}
+/* okná YUTO OS: Terminál, Vitaj, Denník, Návrat */
+.y-lista { min-height: 46px; padding: 0 6px; background-color: var(--y-chrome); }
+.y-hlavicka { margin-left: 8px; }
+.y-nazov { font-weight: 700; }
+.y-popis { color: var(--y-ink2); font-size: 0.93em; }
+.y-ikonove { min-width: 28px; min-height: 28px; padding: 0; border-radius: 10px; color: var(--y-ink2); }
+.y-ikonove:hover { color: var(--y-ink); }
+.y-stitok { min-height: 24px; padding: 0 10px 0 8px; border-radius: 9px; font-size: 0.93em; font-weight: 700; background-color: var(--y-btn); color: var(--y-ink2); }
+.y-stitok.claude { background-color: var(--y-aiSoft); color: var(--y-aiT); }
+.y-stitok.ty { background-color: var(--y-youSoft); color: var(--y-youT); }
+.y-stitok.hotovo { background-color: var(--y-okSoft); color: var(--y-ok); }
+.y-stitok.zlyhalo { background-color: var(--y-badSoft); color: var(--y-bad); }
+.y-tlacidlo { min-height: 36px; padding: 0 18px; border-radius: 14px; font-weight: 700; background-color: var(--y-btn); color: var(--y-ink); }
+.y-tlacidlo, .y-cip, .y-obrazok, .y-krok, .y-ikonove, .y-sumar { background-image: none; }
+.y-tlacidlo:hover { background-color: var(--y-btn2); }
+.y-tlacidlo.hlavne { background-color: var(--y-you); color: var(--y-onyou); }
+.y-tlacidlo.hlavne:hover { background-color: var(--y-youH); }
+.y-tlacidlo.velke { min-height: 46px; padding: 0 26px; border-radius: 18px; font-size: 1.05em; }
+.y-tlacidlo.maly { min-height: 30px; padding: 0 13px; border-radius: 11px; font-size: 0.95em; }
+.y-klaves { font-family: "Atkinson Hyperlegible Mono"; font-size: 0.86em; padding: 2px 8px; border-radius: 7px; background-color: var(--y-btn); color: var(--y-ink2); }
+
+/* Terminál */
+.y-terminal { background-color: var(--y-paper); }
+.y-terminal vte-terminal { padding: 14px 18px; }
+.y-terminal tabbar .box { background-color: var(--y-chrome); box-shadow: none; padding-bottom: 7px; }
+.y-terminal tabbar tab { border-radius: 10px; min-height: 26px; }
+.y-terminal tabbar tab:selected { background-color: var(--y-btn); }
+.y-koniec { padding: 9px 12px 9px 18px; background-color: var(--y-chrome); }
+.y-hladanie { padding: 6px 12px; background-color: var(--y-chrome); }
+
+/* spoločné: obsah okna a bočný panel */
+.y-obsah { padding: 32px 38px 32px 38px; }
+.y-bok { background-color: var(--y-side); }
+.y-tucne { font-weight: 700; }
+.y-text { color: var(--y-ink2); }
+.y-mono { font-family: "Atkinson Hyperlegible Mono"; font-size: 0.93em; }
+.y-cas { color: var(--y-youT); font-weight: 700; font-size: 0.95em; }
+.y-nadpis { font-family: "Playfair Display"; font-feature-settings: "lnum"; font-size: 34px; font-weight: 500; }
+.y-nadpis.mensi { font-size: 26px; }
+.y-znak { color: var(--y-youT); }
+.y-znak.dobre { color: var(--y-ok); }
+.y-znak.zle { color: var(--y-bad); }
+.y-stitok.maly { min-height: 22px; padding: 0 9px; font-size: 0.86em; }
+.y-dole { margin: 12px 14px 7px 14px; }
+.y-zaznam { background-color: var(--y-chrome); border-radius: 14px; }
+.y-zaznam-text { padding: 12px 16px; color: var(--y-ink2); font-size: 0.86em; }
+
+/* Návrat */
+.y-os { background: none; padding: 12px 12px; }
+.y-os > row, .y-os > row:hover, .y-os > row:selected, .y-os > row:active { background: none; padding: 0; border-radius: 20px; }
+.y-os > row:hover .y-vyber { background-color: color-mix(in srgb, var(--y-youSoft) 45%, transparent); }
+.y-os > row:selected .y-vyber { background-color: var(--y-youSoft); }
+.y-vyber { border-radius: 20px; }
+.y-bod { padding: 0 14px 0 12px; }
+.y-recept { padding: 14px 20px 22px 20px; }
+.y-recept label { padding: 3px 10px; border-radius: 6px; }
+.y-recept .pribudne { background-color: var(--y-okSoft); color: var(--y-ok); }
+.y-recept .zmizne { background-color: var(--y-badSoft); color: var(--y-bad); }
+
+/* Denník */
+.y-dni { background: none; padding: 12px 10px; }
+.y-dni > row { padding: 8px 14px; border-radius: 14px; }
+.y-dni > row:hover { background-color: color-mix(in srgb, var(--y-youSoft) 45%, transparent); }
+.y-dni > row:selected { background-color: var(--y-youSoft); color: var(--y-ink); }
+.y-listy { padding: 28px 32px; }
+.y-list { padding: 15px 16px; border-radius: 18px; background-color: var(--y-chrome); margin-bottom: 10px; }
+.y-samo { padding: 9px 18px 11px 18px; margin-bottom: 8px; }
+.y-cip { min-height: 28px; padding: 0 13px; border-radius: 10px; font-weight: 600; background-color: var(--y-btn); color: var(--y-ink2); }
+.y-cip:hover { background-color: var(--y-btn2); color: var(--y-ink); }
+.y-cip:checked { background-color: var(--y-you); color: var(--y-onyou); }
+.y-cip.maly { min-height: 22px; padding: 0 9px; border-radius: 8px; font-size: 0.86em; }
+.y-sumar { min-height: 26px; padding: 0 10px 0 6px; margin-left: -6px; border-radius: 9px; color: var(--y-ink2); font-weight: 400; font-size: 0.93em; }
+.y-kroky { padding: 12px 14px; border-radius: 13px; background-color: var(--y-paper); }
+.y-znak.nie { color: var(--y-ink2); }
+.y-popis.zle { color: var(--y-bad); }
+.y-ikonove.mini { min-width: 22px; min-height: 22px; border-radius: 7px; }
+.y-ikonove.mini image { -gtk-icon-size: 14px; }
+
+/* Vitaj */
+window.y-vitaj { border-radius: 34px; background-color: var(--y-paper); }
+.y-panel { background-color: #440075; }
+.y-krok, .y-krok:hover, .y-krok:active { padding: 0; min-height: 28px; background: none; color: #FFFDF9; font-weight: 400; font-size: 1.06em; }
+.y-kruh { min-width: 28px; min-height: 28px; border-radius: 14px; font-size: 0.86em; font-weight: 700; background-color: rgb(255 253 249 / 14%); color: #FFFDF9; }
+.y-krok:hover .y-kruh { background-color: rgb(255 253 249 / 24%); }
+.y-kruh.hotovy, .y-krok:hover .y-kruh.hotovy { background-color: #B795F2; color: #241033; }
+.y-kruh.teraz, .y-krok:hover .y-kruh.teraz { background-color: #FFFDF9; color: #440075; }
+.y-vitaj-strana { padding: 44px 54px 44px 54px; }
+.y-nadpis.velky { font-size: 44px; }
+.y-uvod { font-size: 1.14em; line-height: 1.3; color: var(--y-ink2); }
+.y-dlazdica { min-width: 42px; min-height: 42px; border-radius: 13px; background-color: var(--y-youSoft); color: var(--y-youT); }
+.y-pole { min-height: 44px; border-radius: 14px; font-size: 1.06em; padding: 0 14px; }
+.y-prihlasenie { border-radius: 14px; }
+.y-prihlasenie vte-terminal { padding: 12px 16px; }
+.y-nahlad { border-radius: 14px; }
+.y-obrazok, .y-obrazok:hover, .y-obrazok:checked, .y-obrazok:active { padding: 0; background: none; font-weight: 400; color: var(--y-ink2); }
+.y-obrazok .y-nahlad { outline: 3px solid transparent; outline-offset: 3px; }
+.y-obrazok:hover .y-nahlad { outline-color: var(--y-line); }
+.y-obrazok:checked { color: var(--y-ink); font-weight: 700; }
+.y-obrazok:checked .y-nahlad { outline-color: var(--y-you); }
+.y-zaznam undershoot, .y-zaznam overshoot { background: none; box-shadow: none; }

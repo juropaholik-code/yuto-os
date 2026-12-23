@@ -1,0 +1,17 @@
+# Výsledky stavby a skúšok
+/vystup/
+__pycache__/
+*.log
+
+# Promo videá: veľké súbory, ktoré systém nepotrebuje
+/promo/
+
+# Pracovné poznámky a návod pre jeden konkrétny počítač
+/dokumenty/*
+!/dokumenty/snimky/
+!/dokumenty/snimky-en/
+
+# Skice obrazoviek; systém z predlohy používa len kit.py a ui.py
+/vzhlad/predloha/*
+!/vzhlad/predloha/kit.py
+!/vzhlad/predloha/ui.py

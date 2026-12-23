@@ -1,0 +1,24 @@
+#!/usr/bin/bash
+# Živé médium: celý systém po slovensky, alebo po anglicky.
+#   rec sk|en          len zapíše nastavenie; volá ho štart počítača podľa riadku vybraného v ponuke
+#   rec sk|en hned     aj znova prihlási človeka, aby sa zmenila celá plocha; volá ho tlačidlo v prvom okne
+set -euo pipefail
+case ${1:-} in
+  sk) lang=sk_SK.UTF-8 kl=sk doteraz=en ;;
+  en) lang=en_US.UTF-8 kl=us doteraz=sk ;;
+  *) sed -n '2,4p' "$0" >&2; exit 2 ;;
+esac
+# relácia sa ide skončiť a s ňou by sa skončil aj tento príkaz, preto zvyšok urobí samostatná služba
+[ "${2:-}" != hned ] || exec systemd-run --quiet --collect --unit=yuto-rec-hned "$0" "$1" teraz
+printf 'LANG=%s\n' $lang > /etc/locale.conf
+printf 'KEYMAP=%s\nXKBLAYOUT=%s\n' $kl $kl > /etc/vconsole.conf
+[ "${2:-}" = teraz ] || exit 0
+
+systemctl set-environment LANG=$lang
+systemctl stop gdm; loginctl terminate-user liveuser 2>/dev/null || true
+for _ in {1..80}; do pgrep -u liveuser >/dev/null || break; sleep .1; done
+# domov sa v druhej reči založí nanovo aj s priečinkami; doterajší ostane vedľa a vráti sa, keď sa človek vráti k jeho reči
+H=/var/home/liveuser; mv $H $H.$doteraz
+if [ -d $H.$1 ]; then mv $H.$1 $H
+else cp -a /etc/skel $H; mkdir -p $H/.config; echo yes > $H/.config/gnome-initial-setup-done; chown -R liveuser:liveuser $H; chmod 700 $H; fi
+systemctl start gdm

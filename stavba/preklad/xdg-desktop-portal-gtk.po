@@ -1,0 +1,15 @@
+# xdg-desktop-portal-gtk: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "C_reate"
+msgstr "_Vytvoriť"
+
+msgid "Create Application"
+msgstr "Vytvorenie aplikácie"
+
+msgid "Create Web Application"
+msgstr "Vytvorenie webovej aplikácie"

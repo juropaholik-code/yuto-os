@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Journal
+Name[sk]=Denník
+Comment=What Claude did on which day
+Comment[sk]=Čo Claude v ktorý deň urobil
+Exec=yuto-dennik
+Icon=os.yuto.Dennik
+Categories=Utility;
+Keywords=claude;history;log;journal;
+Keywords[sk]=claude;história;záznam;log;
+StartupNotify=true

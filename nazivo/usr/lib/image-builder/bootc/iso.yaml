@@ -1,0 +1,16 @@
+label: "YUTO-OS"
+grub2:
+  timeout: 4
+  entries:
+    - name: "YUTO OS"
+      linux: ${kernelpath} ${root} quiet rhgb splash enforcing=0 rd.driver.blacklist=nouveau,nova_core modprobe.blacklist=nouveau,nova_core nvidia-drm.modeset=1
+      initrd: ${initrdpath}
+    - name: "YUTO OS in English"
+      linux: ${kernelpath} ${root} quiet rhgb splash enforcing=0 rd.driver.blacklist=nouveau,nova_core modprobe.blacklist=nouveau,nova_core nvidia-drm.modeset=1 locale.LANG=en_US.UTF-8
+      initrd: ${initrdpath}
+    - name: "YUTO OS, ak obrazovka ostane cierna"
+      linux: ${kernelpath} ${root} enforcing=0 nomodeset module_blacklist=nvidia,nvidia_drm,nvidia_modeset,nvidia_uvm
+      initrd: ${initrdpath}
+    - name: "YUTO OS in English, if the screen stays black"
+      linux: ${kernelpath} ${root} enforcing=0 nomodeset module_blacklist=nvidia,nvidia_drm,nvidia_modeset,nvidia_uvm locale.LANG=en_US.UTF-8
+      initrd: ${initrdpath}

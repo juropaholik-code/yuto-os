@@ -1,0 +1,167 @@
+# Nastavenia: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid ", serial 0x%lX"
+msgstr ", sériové číslo 0x%lX"
+
+msgid "<b>This key combination is already being used for “%s”. This shortcut will be disabled.</b>"
+msgstr "<b>Táto kombinácia klávesov sa už používa na „%s“. Pôvodná skratka sa vypne.</b>"
+
+msgid "Add Fingerprint"
+msgstr "Pridať odtlačok prsta"
+
+msgid "Always Show Keyboard Focus"
+msgstr "Vždy zobraziť zameranie klávesnice"
+
+msgid "Co_nfigure Screen Reader"
+msgstr "_Nastaviť čítačku obrazovky"
+
+msgid "DNS Search Domains"
+msgstr "Vyhľadávacie domény DNS"
+
+msgid "Disable While a _Mouse Is Connected"
+msgstr "Vypnúť, keď je pripojená _myš"
+
+msgid "Edit Shortcut"
+msgstr "Upraviť skratku"
+
+msgid "Enter new keyboard shortcut for <b>“%s”</b>"
+msgstr "Zadajte novú klávesovú skratku pre <b>„%s“</b>"
+
+msgid "Extra Large"
+msgstr "Veľmi veľký"
+
+msgid "Failed to Scan Finger"
+msgstr "Prst sa nepodarilo nasnímať"
+
+msgid "Failed to delete fingerprint: %s"
+msgstr "Odtlačok prsta sa nepodarilo odstrániť: %s"
+
+msgid "Finger Already Scanned"
+msgstr "Tento prst už je nasnímaný"
+
+msgid "Fingerprint Authentication"
+msgstr "Overenie odtlačkom prsta"
+
+msgid "Fingerprint Storage is Full"
+msgstr "Úložisko odtlačkov prstov je plné"
+
+msgid "Fingerprints"
+msgstr "Odtlačky prstov"
+
+msgid "GNOME Shell Version"
+msgstr "Verzia prostredia GNOME Shell"
+
+msgid "Host"
+msgstr "Hostiteľ"
+
+msgid "Hotspot details"
+msgstr "Podrobnosti o prístupovom bode"
+
+msgid "Input Volume"
+msgstr "Hlasitosť vstupu"
+
+msgid "Input sources"
+msgstr "Zdroje vstupu"
+
+msgid "Keep the focus always visible when navigating with the keyboard"
+msgstr "Pri pohybe klávesnicou bude vždy vidieť, ktorý prvok je vybraný"
+
+msgid "Left Hand"
+msgstr "Ľavá ruka"
+
+msgid "Medium"
+msgstr "Stredný"
+
+msgid "No networks available for sharing"
+msgstr "Nie sú dostupné žiadne siete na zdieľanie"
+
+msgid "Operating System Build"
+msgstr "Zostava operačného systému"
+
+msgid "Operating System Name"
+msgstr "Názov operačného systému"
+
+msgid "Operating System Type"
+msgstr "Typ operačného systému"
+
+msgid "Output Volume"
+msgstr "Hlasitosť výstupu"
+
+msgid "Press <b>Esc</b> to cancel."
+msgstr "Zadávanie zrušíte klávesom <b>Esc</b>."
+
+msgid "Press <b>Esc</b> to cancel. Press <b>Backspace</b> to disable the keyboard shortcut for this action."
+msgstr "Zadávanie zrušíte klávesom <b>Esc</b>. Klávesom <b>Backspace</b> skratku pre túto činnosť vypnete."
+
+msgid "Release Notes"
+msgstr "Poznámky k vydaniu"
+
+msgid "Remove Network"
+msgstr "Odstrániť sieť"
+
+msgid "Right Hand"
+msgstr "Pravá ruka"
+
+msgid "SOCKS Proxy"
+msgstr "SOCKS proxy"
+
+msgid "Scan Complete"
+msgstr "Snímanie je dokončené"
+
+msgid "Scan Complete!"
+msgstr "Snímanie je dokončené!"
+
+msgid "Select Finger"
+msgstr "Výber prsta"
+
+msgid "Separate search domains with commas"
+msgstr "Vyhľadávacie domény oddeľte čiarkami"
+
+msgid "Shortcut Disabled"
+msgstr "Skratka je vypnutá"
+
+msgid "The compose key allows a wide variety of characters to be entered. To use it, press compose then a sequence of characters.  For example, compose key followed by <b>o</b> and <b>c</b> will enter <b>©</b>, <b>'</b> followed by <b>a</b> will enter <b>á</b>."
+msgstr "Kláves Compose umožňuje zadávať veľké množstvo znakov. Stlačte ho a potom zadajte postupnosť znakov.  Napríklad kláves Compose a za ním <b>o</b> a <b>c</b> zadá <b>©</b>, <b>'</b> a za ním <b>a</b> zadá <b>á</b>."
+
+msgid "The following fingerprints can be used for authentication"
+msgstr "Na overenie totožnosti sa dajú použiť tieto odtlačky prstov"
+
+msgid "The user's files and settings will be deleted, and they will not be able to use this device once their account has been removed"
+msgstr "Súbory a nastavenia používateľa sa odstránia a po odstránení účtu už nebude môcť toto zariadenie používať"
+
+msgid "Touch finger on reader"
+msgstr "Priložte prst na čítačku"
+
+msgid "Touch the fingerprint reader to check the scanned fingers"
+msgstr "Dotykom čítačky odtlačkov skontrolujete nasnímané prsty"
+
+msgid "Use fingerprints to unlock the screen and identify yourself when prompted"
+msgstr "Odtlačkom prsta odomknete obrazovku a potvrdíte svoju totožnosť, keď o to systém požiada"
+
+msgid "_Authorize and Connect"
+msgstr "_Overiť totožnosť a pripojiť"
+
+msgid "_Disable While Typing"
+msgstr "_Vypnúť počas písania"
+
+msgid "_Fingerprint Authentication"
+msgstr "Overenie odtlačkom _prsta"
+
+msgid "_Forget Device"
+msgstr "_Zabudnúť zariadenie"
+
+msgid "_Scan Finger"
+msgstr "_Snímať prst"
+
+msgctxt "display setting"
+msgid "_Auto Rotate"
+msgstr "_Automatické otáčanie"
+
+msgctxt "panel title"
+msgid "Search"
+msgstr "Vyhľadávanie"

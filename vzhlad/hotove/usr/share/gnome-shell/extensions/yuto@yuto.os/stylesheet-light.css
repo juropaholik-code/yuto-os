@@ -1,0 +1,209 @@
+/* YUTO OS: vzhľad plochy. Farby medzi zavináčmi dopĺňa vyrob.py z farby.py, zvlášť pre deň a noc. */
+
+/* ---------- lístky ---------- */
+.yuto-listky { -yuto-ty: #440075; -yuto-claude: #CB6540; -yuto-spolu: #241033; -yuto-bledy: #D5C9B3; -yuto-sivy: #645B6E; }
+
+/* ---------- horná lišta ---------- */
+#panel { height: 40px; background-color: #F4EEE3; color: #221B28; font-weight: 400; font-size: 10.125pt; padding: 0 8px 0 6px; box-shadow: 0 1px 0 0 rgba(36, 16, 51, 0.12); }
+#panel.login-screen, #panel.unlock-screen { background-color: transparent; box-shadow: none; color: #F3ECDF; }
+#panel:overview { background-color: #F4EEE3; }
+/* hlasitosť, jas a prepnutie karty sa ukážu nad dokom, nie cez neho */
+.osd-window, .workspace-switcher { margin-bottom: 102px; }
+#panel .panel-button { border-radius: 14px; border: 6px solid transparent; font-weight: 600; color: #221B28; background-color: transparent; box-shadow: none; -natural-hpadding: 8px; -minimum-hpadding: 4px; transition-duration: 120ms; }
+#panel .panel-button:hover { box-shadow: inset 0 0 0 100px #E6DCCB; color: #221B28; }
+#panel .panel-button:active, #panel .panel-button:checked, #panel .panel-button:focus { box-shadow: inset 0 0 0 100px #DACEB9; color: #221B28; }
+#panel.login-screen .panel-button, #panel.unlock-screen .panel-button { color: #F3ECDF; }
+#panel.login-screen .panel-button:hover, #panel.unlock-screen .panel-button:hover { box-shadow: inset 0 0 0 100px rgba(243, 236, 223, 0.16); color: #F3ECDF; }
+.yuto-karty { spacing: 4px; margin-left: 10px; }
+.yuto-karta { height: 28px; padding: 0 12px; border-radius: 10px; color: #645B6E; font-size: 10.125pt; font-weight: 400; background-color: transparent; transition-duration: 120ms; }
+.yuto-karta:hover { background-color: #EDE6D9; color: #221B28; }
+.yuto-karta:focus { box-shadow: inset 0 0 0 2px #440075; }
+.yuto-karta:checked { background-color: #E6DCCB; color: #221B28; font-weight: 600; }
+.yuto-karta-vnutro { spacing: 6px; }
+.yuto-lista-tlacidlo { width: 28px; height: 28px; border-radius: 14px; color: #221B28; background-color: transparent; }
+.yuto-lista-tlacidlo:hover { background-color: #E6DCCB; }
+.yuto-lista-tlacidlo:focus { box-shadow: inset 0 0 0 2px #440075; }
+.yuto-karty .yuto-lista-tlacidlo { color: #645B6E; }
+.yuto-symbol { icon-size: 16px; }
+.yuto-symbol-maly { icon-size: 13px; }
+
+.yuto-pilulka { height: 28px; border-radius: 14px; background-color: #FFFDF9; color: #221B28; box-shadow: 0 1px 3px 0 rgba(36, 16, 51, 0.12); }
+.yuto-pilulka.ty { background-color: #440075; color: #FFFDF9; }
+#panel .yuto-pilulka .panel-button, #panel .yuto-pilulka .panel-button:hover, #panel .yuto-pilulka .panel-button:active, #panel .yuto-pilulka .panel-button:checked, #panel .yuto-pilulka .panel-button:focus {
+  border: 0; border-radius: 14px; box-shadow: none; -natural-hpadding: 0; -minimum-hpadding: 0; color: #221B28; background-color: transparent; }
+#panel .yuto-pilulka .panel-button:hover { background-color: #EDE6D9; }
+#panel .yuto-pilulka .panel-button:focus { box-shadow: inset 0 0 0 2px #440075; }
+#panel .yuto-pilulka.ty .panel-button, #panel .yuto-pilulka.ty .panel-button:hover, #panel .yuto-pilulka.ty .panel-button:active, #panel .yuto-pilulka.ty .panel-button:checked, #panel .yuto-pilulka.ty .panel-button:focus { color: #FFFDF9; }
+#panel .yuto-pilulka.ty .panel-button:hover { background-color: #5A1590; }
+.yuto-pilulka.ty .yuto-listky { -yuto-ty: #FFFDF9; -yuto-bledy: #7E4FB0; }
+.yuto-pilulka-vnutro { spacing: 8px; padding: 0 14px 0 10px; height: 28px; }
+.yuto-pilulka.claude .yuto-pilulka-vnutro { padding-right: 9px; }
+.yuto-pilulka-nadpis { font-size: 9.75pt; font-weight: 600; }
+.yuto-pilulka-popis { font-size: 9.75pt; font-weight: 400; color: #645B6E; max-width: 300px; }
+.yuto-pilulka.ty .yuto-pilulka-popis { color: #FFFDF9; }
+.yuto-pilulka-ciara { width: 1px; height: 14px; background-color: #E1D8C7; }
+.yuto-pilulka-pauza { width: 22px; height: 22px; border-radius: 11px; margin: 3px 5px 3px 4px; color: #645B6E; }
+.yuto-pilulka-pauza:hover { background-color: #E6DCCB; color: #221B28; }
+.yuto-pilulka-pauza:focus { box-shadow: inset 0 0 0 2px #440075; }
+.yuto-cas-lista { spacing: 12px; margin-right: 8px; }
+.yuto-datum { font-size: 10.125pt; font-weight: 400; color: #645B6E; }
+.yuto-hodiny { font-size: 10.125pt; font-weight: 600; }
+.unlock-screen .yuto-datum, .login-screen .yuto-datum { color: #BBB0C6; }
+
+/* ---------- ponuky, tlačidlá, políčka ---------- */
+.popup-menu-content, .datemenu-popover, .quick-settings { border-radius: 24px; background-color: #FFFDF9; color: #221B28; border: 0; box-shadow: 0 4px 16px 0 rgba(36, 16, 51, 0.18); }
+.popup-menu-item { border-radius: 12px; }
+.yuto-s-ikonou { spacing: 8px; }
+.yuto-tlacidla { spacing: 8px; margin-top: 10px; }
+.yuto-tlacidlo { height: 34px; padding: 0 16px; border-radius: 12px; background-color: #E6DCCB; color: #221B28; font-size: 10.125pt; font-weight: 600; transition-duration: 100ms; }
+.yuto-tlacidlo:hover { background-color: #DACEB9; }
+.yuto-tlacidlo:focus { box-shadow: 0 0 0 3px #241033; }
+.yuto-tlacidlo.hlavne { background-color: #440075; color: #FFFDF9; }
+.yuto-tlacidlo.hlavne:hover { background-color: #5A1590; }
+.yuto-tlacidlo.velke { height: 50px; border-radius: 17px; font-size: 11.25pt; }
+.yuto-male { width: 24px; height: 24px; border-radius: 12px; color: #645B6E; }
+.yuto-male:hover { background-color: #E6DCCB; color: #221B28; }
+.yuto-male:focus { box-shadow: inset 0 0 0 2px #440075; }
+.yuto-riadok-akcie { spacing: 2px; margin-left: 6px; }
+.yuto-vstup { height: 24px; padding: 6px 13px; border-radius: 12px; background-color: #FFFDF9; color: #221B28; border: 0; box-shadow: inset 0 0 0 1px #E1D8C7; font-size: 10.5pt; caret-color: #440075; selection-background-color: #E9DFF8; selected-color: #221B28; }
+.yuto-vstup:focus { box-shadow: inset 0 0 0 2px #440075; }
+.yuto-vstup StLabel.hint-text { color: #645B6E; }
+.yuto-poslat { width: 36px; height: 36px; border-radius: 12px; background-color: #440075; color: #FFFDF9; }
+.yuto-poslat:hover { background-color: #5A1590; }
+.yuto-klavesy { spacing: 4px; }
+.yuto-klaves { font-family: Atkinson Hyperlegible Mono; font-size: 9pt; font-weight: 500; color: #645B6E; background-color: #E6DCCB; border-radius: 6px; padding: 3px 7px; }
+.yuto-prikaz { font-family: Atkinson Hyperlegible Mono; font-size: 9.75pt; color: #221B28; background-color: #E6DCCB; border-radius: 12px; padding: 10px 14px; margin-top: 8px; }
+.yuto-chyba { color: #A22E47; font-size: 9.75pt; font-weight: 600; }
+.yuto-novy-projekt { padding: 6px 8px 8px 8px; min-width: 260px; }
+
+/* ---------- Na ťahu ---------- */
+/* vpravo je voľný pruh pre posuvník, aby nešiel cez karty */
+.yuto-tah .popup-menu-content { width: 572px; padding: 14px 2px 14px 14px; border-radius: 34px; margin-top: 8px; }
+.yuto-tah-posuv { max-height: 640px; }
+.yuto-tah-posuv StScrollBar { padding: 20px 0 4px 0; }
+.yuto-tah-obsah { spacing: 6px; padding-right: 12px; }
+.yuto-sekcia { spacing: 2px; }
+.yuto-sekcia-nadpis { font-size: 9.75pt; font-weight: 600; color: #440075; padding: 6px 10px 4px 10px; }
+.yuto-sekcia.pracuje .yuto-sekcia-nadpis { color: #9A4424; }
+.yuto-sekcia.hotovo .yuto-sekcia-nadpis { color: #4C6633; }
+.yuto-sekcia.zlyhalo .yuto-sekcia-nadpis { color: #A22E47; }
+.yuto-sekcia.system .yuto-sekcia-nadpis { color: #645B6E; }
+.yuto-sekcia-riadky { spacing: 2px; }
+.yuto-riadok { spacing: 12px; padding: 10px; border-radius: 22px; }
+.yuto-riadok.caka { background-color: #F4EEE3; padding: 13px 12px 14px 12px; }
+.yuto-dlazdica { width: 44px; height: 44px; border-radius: 15px; background-color: #E9DFF8; }
+.yuto-riadok.pracuje .yuto-dlazdica, .yuto-dlazdica.claude { background-color: #F9E3D7; }
+.yuto-riadok.hotovo .yuto-dlazdica, .yuto-riadok.system.hotovo .yuto-dlazdica { background-color: #E4ECD5; color: #4C6633; }
+.yuto-riadok.zlyhalo .yuto-dlazdica { background-color: #F8DEE2; color: #A22E47; }
+.yuto-riadok.system .yuto-dlazdica { color: #440075; }
+.yuto-dlazdica-symbol { icon-size: 22px; }
+.yuto-riadok-obsah { padding-top: 1px; }
+.yuto-riadok-hlava { spacing: 8px; }
+.yuto-riadok-projekt { font-size: 10.5pt; font-weight: 600; color: #221B28; }
+.yuto-riadok-cas { font-size: 9.375pt; color: #645B6E; }
+.yuto-riadok-text { font-size: 10.125pt; color: #645B6E; margin-top: 2px; }
+.yuto-riadok.caka .yuto-riadok-text, .yuto-riadok.hotovo .yuto-riadok-text, .yuto-riadok.zlyhalo .yuto-riadok-text { font-family: Playfair Display; font-feature-settings: "lnum"; font-size: 13.5pt; font-weight: 500; color: #221B28; }
+.yuto-riadok.system .yuto-riadok-text { font-family: Atkinson Hyperlegible Next; font-size: 10.125pt; font-weight: 400; color: #645B6E; }
+.yuto-postup { height: 6px; margin-top: 10px; -barlevel-height: 6px; -barlevel-background-color: #E6DCCB; -barlevel-active-background-color: #CB6540; -barlevel-overdrive-color: #CB6540; -barlevel-overdrive-separator-width: 0; }
+.yuto-prazdno { spacing: 8px; padding: 26px 40px 30px 40px; }
+.yuto-prazdno-nadpis { font-family: Playfair Display; font-size: 18pt; font-weight: 500; color: #221B28; margin-top: 6px; }
+.yuto-prazdno-popis { font-size: 10.5pt; color: #645B6E; text-align: center; max-width: 380px; }
+.yuto-tah-pata { spacing: 8px; margin-top: 10px; margin-right: 12px; padding: 12px 6px 2px 6px; border-top: 1px solid #E1D8C7; }
+
+/* ---------- Zadanie ---------- */
+.yuto-clona { background-color: rgba(36, 16, 51, 0.46); }
+.yuto-zadanie { width: 740px; border-radius: 34px; background-color: #FFFDF9; color: #221B28; box-shadow: 0 18px 44px -4px rgba(36, 16, 51, 0.18); }
+.yuto-zadanie-hore { spacing: 18px; padding: 26px 28px 18px 30px; }
+.yuto-zadanie-text { spacing: 12px; }
+.yuto-zadanie-vstup { font-size: 15pt; font-weight: 400; color: #221B28; background-color: transparent; border: 0; box-shadow: none; padding: 2px 0; caret-color: #440075; caret-size: 2px; selection-background-color: #E9DFF8; selected-color: #221B28; min-height: 30px; }
+.yuto-zadanie-vstup:focus { box-shadow: none; }
+.yuto-zadanie-vstup StLabel.hint-text { color: #645B6E; font-size: 15pt; }
+.yuto-stitky { spacing: 8px; }
+.yuto-prilohy { spacing: 8px; }
+.yuto-stitok { height: 32px; padding: 0 12px; border-radius: 11px; background-color: #E6DCCB; color: #221B28; font-size: 9.75pt; }
+.yuto-stitok:hover { background-color: #DACEB9; }
+.yuto-stitok:focus { box-shadow: inset 0 0 0 2px #440075; }
+.yuto-stitok-popis { color: #645B6E; font-weight: 400; }
+.yuto-stitok-hodnota { font-weight: 600; max-width: 170px; }
+.yuto-stitok.priloha { background-color: #E9DFF8; color: #440075; }
+.yuto-vysledky { padding: 10px; border-top: 1px solid #E1D8C7; spacing: 2px; }
+.yuto-vysledok { border-radius: 18px; padding: 10px 14px; color: #221B28; }
+.yuto-vysledok:selected { background-color: #E9DFF8; }
+.yuto-vysledok-vnutro { spacing: 16px; }
+.yuto-vysledok-ikona { width: 34px; height: 34px; }
+.yuto-vysledok-nadpis { font-size: 10.5pt; font-weight: 600; }
+.yuto-vysledok-popis { font-size: 9.75pt; color: #645B6E; }
+
+/* ---------- Pauza: tmavá karta vo dne aj v noci ---------- */
+.yuto-pauza { width: 520px; padding: 46px 50px 34px 50px; border-radius: 44px; background-color: #1F1926; color: #F3ECDF; spacing: 14px; box-shadow: 0 26px 60px 0 rgba(0, 0, 0, 0.5); }
+.yuto-pauza .yuto-listky { -yuto-sivy: #A69BB1; }
+.yuto-pauza-nadpis { font-family: Playfair Display; font-size: 45pt; font-weight: 500; }
+.yuto-pauza-popis { font-size: 12.75pt; color: #BBB0C6; text-align: center; max-width: 400px; margin-bottom: 10px; }
+.yuto-pauza-prace { spacing: 8px; margin-bottom: 10px; }
+.yuto-pauza-praca { spacing: 14px; padding: 12px 16px; border-radius: 18px; background-color: #2B2433; }
+.yuto-pauza-projekt { font-size: 10.5pt; font-weight: 600; }
+.yuto-pauza-cinnost { font-size: 9.75pt; color: #BBB0C6; }
+.yuto-pauza .yuto-tlacidlo { background-color: #443A50; color: #F3ECDF; }
+.yuto-pauza .yuto-tlacidlo:hover { background-color: #534762; }
+.yuto-pauza .yuto-tlacidlo.hlavne { background-color: #B795F2; color: #241033; }
+.yuto-pauza .yuto-tlacidlo.hlavne:hover { background-color: #C7ABF6; }
+.yuto-pauza .yuto-tlacidlo:focus { box-shadow: 0 0 0 3px #F3ECDF; }
+.yuto-pauza-tlacidla { spacing: 10px; }
+.yuto-pauza-pata { spacing: 8px; margin-top: 12px; font-size: 9.75pt; color: #BBB0C6; }
+.yuto-pauza-pata .yuto-klaves { background-color: #443A50; color: #F3ECDF; }
+
+/* ---------- dok ---------- */
+.yuto-dok { height: 74px; padding: 0 9px; border-radius: 26px; background-color: #F4EEE3; box-shadow: 0 10px 28px 0 rgba(36, 16, 51, 0.18); }
+.yuto-dok-ciara { width: 2px; height: 40px; border-radius: 1px; background-color: #E1D8C7; margin: 0 9px; }
+.yuto-dok .dash-item-container .overview-tile, .yuto-dok .dash-item-container .overview-tile:hover, .yuto-dok .dash-item-container .overview-tile:focus, .yuto-dok .dash-item-container .overview-tile:active, .yuto-dok-tlacidlo { padding: 11px 5px; background-color: transparent; border-radius: 0; box-shadow: none; border: 0; }
+.yuto-dok .dash-item-container .overview-tile .overview-icon { padding: 0; margin: 0; background: none; border: 0; border-radius: 16px; box-shadow: none; transition-duration: 100ms; }
+.yuto-dok .dash-item-container .overview-tile:hover .overview-icon, .yuto-dok .dash-item-container .overview-tile:focus .overview-icon { background-color: #E6DCCB; box-shadow: 0 0 0 3px #E6DCCB; }
+.yuto-dok .dash-separator { width: 2px; background-color: #E1D8C7; margin: 0 7px; border-radius: 1px; }
+.yuto-dok .app-grid-running-dot { width: 6px; height: 6px; border-radius: 3px; background-color: #440075; margin-bottom: 0; offset-y: 8px; }
+.yuto-dok .app-grid-running-dot.claude { background-color: #CB6540; }
+.yuto-dok-tlacidlo StIcon { border-radius: 16px; transition-duration: 100ms; }
+.yuto-dok-tlacidlo:hover StIcon, .yuto-dok-tlacidlo:focus StIcon { background-color: #E6DCCB; box-shadow: 0 0 0 3px #E6DCCB; }
+.yuto-odznak { min-width: 12px; height: 20px; padding: 0 4px; border-radius: 10px; margin-right: 0; background-color: #440075; color: #FFFDF9; font-size: 9pt; font-weight: 700; text-align: center; box-shadow: 0 0 0 2px #F4EEE3; }
+.dash-label { background-color: #221B28; color: #FFFDF9; border-radius: 10px; padding: 6px 12px; font-weight: 600; -y-offset: 14px; border: 0; }
+
+/* ---------- Povolenie ---------- */
+.modal-dialog { border-radius: 34px; background-color: #FFFDF9; color: #221B28; border: 0; box-shadow: 0 20px 48px 0 rgba(36, 16, 51, 0.18); }
+.modal-dialog.yuto-povolenie { width: 496px; padding: 32px; }
+.yuto-povolenie .modal-dialog-content-box { margin: 0; spacing: 0; }
+.yuto-povolenie-obsah { spacing: 10px; }
+.yuto-povolenie-hore { spacing: 14px; }
+.yuto-dlazdica.velka { width: 48px; height: 48px; border-radius: 16px; color: #440075; }
+.yuto-povolenie-nadpis { font-size: 13.5pt; font-weight: 600; }
+.yuto-povolenie-projekt { font-size: 9.75pt; color: #645B6E; margin-top: 2px; }
+.yuto-povolenie-dovod { font-family: Playfair Display; font-feature-settings: "lnum"; font-size: 17.25pt; font-weight: 500; margin: 14px 0 10px 0; }
+.yuto-povolenie-popisok { font-size: 9.75pt; font-weight: 600; color: #645B6E; }
+.yuto-prikaz-posuv { max-height: 220px; }
+.yuto-prikaz-posuv .yuto-prikaz { margin-top: 0; font-size: 10.5pt; padding: 13px 16px; border-radius: 14px; }
+.yuto-povolenie .prompt-dialog-password-entry.yuto-heslo { width: auto; height: 26px; padding: 8px 14px; border-radius: 14px; background-color: #FFFDF9; color: #221B28; border: 0; box-shadow: inset 0 0 0 2px #440075; font-size: 11.25pt; caret-color: #440075; }
+.yuto-povolenie .modal-dialog-button-box { margin: 18px 0 0 0; padding: 0; spacing: 10px; }
+.yuto-povolenie .modal-dialog-button-box .modal-dialog-button { border-radius: 15px; height: 44px; padding: 0; background-color: #E6DCCB; color: #221B28; font-size: 10.5pt; font-weight: 600; }
+.yuto-povolenie .modal-dialog-button-box .modal-dialog-button:hover { background-color: #DACEB9; }
+.yuto-povolenie .modal-dialog-button-box .modal-dialog-button:focus { box-shadow: 0 0 0 3px #241033; }
+.yuto-povolenie .modal-dialog-button-box .modal-dialog-button.hlavne { background-color: #440075; color: #FFFDF9; }
+.yuto-povolenie .modal-dialog-button-box .modal-dialog-button.hlavne:hover { background-color: #5A1590; }
+.yuto-povolenie .modal-dialog-button-box .modal-dialog-button.hlavne:insensitive { background-color: #E6DCCB; color: #645B6E; }
+
+/* ---------- zamknutá obrazovka: vždy noc ---------- */
+.yuto-zamok-pozadie { background-color: #1B1425; background-image: url("file:///usr/share/backgrounds/yuto/kopec-noc.png"); background-size: cover; background-position: 50% 100%; }
+.yuto-zamok { color: #F3ECDF; }
+.yuto-zamok .yuto-listky { -yuto-ty: #B795F2; -yuto-claude: #EC9168; -yuto-spolu: #F3ECDF; -yuto-bledy: #55495F; -yuto-sivy: #A69BB1; }
+.yuto-zamok .unlock-dialog-clock { spacing: 0; }
+.yuto-zamok .unlock-dialog-clock-time { font-family: Playfair Display; font-feature-settings: "lnum"; font-size: 112.5pt; font-weight: 400; color: #F3ECDF; padding: 0; margin: 0; }
+.yuto-zamok-datum { font-size: 21pt; font-weight: 500; color: #F3ECDF; }
+.yuto-zamok-suhrn { spacing: 9px; margin-top: 30px; padding: 0 16px 0 12px; height: 38px; border-radius: 19px; background-color: #2E2738; font-size: 10.5pt; font-weight: 500; color: #F3ECDF; }
+.yuto-zamok-vyzva { margin-top: 66px; font-size: 11.25pt; color: #BBB0C6; }
+/* zámok ostáva na štýle dňa aj v noci (Shell ho pri uzamknutí nemení), preto sú tu nočné farby napevno */
+.unlock-dialog .login-dialog-prompt-layout.yuto-odomknutie { margin-top: 44px; spacing: 8px; width: 340px; }
+.yuto-odomknutie .user-widget.horizontal { spacing: 14px; }
+.yuto-odomknutie .user-widget.horizontal .user-icon { icon-size: 48px; }
+.yuto-odomknutie .user-widget.horizontal .user-widget-label { font-size: 15pt; font-weight: 500; color: #F3ECDF; }
+.unlock-dialog .yuto-odomknutie .login-dialog-prompt-entry-area { margin: 0; }
+.unlock-dialog .yuto-odomknutie .login-dialog-prompt-entry { background-color: #2E2738; color: #F3ECDF; border-radius: 16px; padding: 11px 14px; caret-color: #B795F2; }
+.unlock-dialog .yuto-odomknutie .login-dialog-prompt-entry:focus { background-color: #2E2738; color: #F3ECDF; box-shadow: inset 0 0 0 2px #B795F2 !important; }
+.unlock-dialog .yuto-odomknutie .login-dialog-prompt-entry StLabel.hint-text { color: #A69BB1; }
+.yuto-odomknutie .login-dialog-message, .yuto-odomknutie .caps-lock-warning-label { margin-top: 8px; text-align: left; font-size: 10.5pt; color: #F3ECDF; }

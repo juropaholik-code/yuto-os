@@ -1,0 +1,3 @@
+#!/usr/bin/sh
+# Bez karty NVIDIA sa jej knižnice nesmú ani skúsiť: Xwayland na nich padá a s ním celá plocha.
+[ -e /proc/driver/nvidia/version ] || echo "__EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json"

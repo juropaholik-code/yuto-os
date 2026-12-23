@@ -1,0 +1,11 @@
+[Plymouth Theme]
+Name=YUTO OS
+Description=A seed, two leaves, together
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/yuto
+ScriptFile=/usr/share/plymouth/themes/yuto/yuto.script
+
+[script-env-vars]
+jazyk=-en

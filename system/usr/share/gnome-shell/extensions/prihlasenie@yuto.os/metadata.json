@@ -1,0 +1,8 @@
+{
+  "uuid": "prihlasenie@yuto.os",
+  "name": "YUTO OS: prihlásenie",
+  "description": "Keď je obrazoviek viac, každá má pri prihlásení vlastnú tapetu.",
+  "shell-version": ["51"],
+  "session-modes": ["gdm"],
+  "version": 1
+}

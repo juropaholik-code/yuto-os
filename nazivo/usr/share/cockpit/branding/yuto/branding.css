@@ -1,0 +1,64 @@
+/* Inštalátor YUTO OS. Farby sú z toho istého zdroja ako celý systém: vzhlad/farby.py */
+:root, html.pf-v6-theme-dark {
+  --pf-t--global--font--family--body: "Atkinson Hyperlegible Next", sans-serif; --pf-t--global--font--family--heading: "Atkinson Hyperlegible Next", sans-serif; --pf-t--global--font--family--mono: "Atkinson Hyperlegible Mono", monospace;
+  --pf-t--global--border--radius--small: 10px; --pf-t--global--border--radius--medium: 18px; --pf-t--global--border--radius--action--default: 12px;
+}
+body { font-family: "Atkinson Hyperlegible Next", sans-serif; }
+.logo { background-image: url("logo.svg"); background-position: center; filter: none !important; mix-blend-mode: normal !important; }
+h1, h2.pf-v6-c-title, .pf-v6-c-empty-state__title-text { font-family: "Playfair Display", serif; font-weight: 500; letter-spacing: 0; }
+h2.pf-v6-c-title { font-size: 1.9rem; line-height: 1.3; }
+.pf-v6-c-button { font-weight: 700; }
+.pf-v6-c-button { --pf-v6-c-button--BorderRadius: 12px; }
+/* hlavička ráta s tmavým pásom Fedory a text má napevno biely */
+.logo ~ .pf-v6-c-content, .logo ~ .pf-v6-c-content h1 { color: var(--pf-t--global--text--color--regular); }
+.logo ~ .pf-v6-c-content h1 { font-size: 1.4rem; }
+/* hlásenie chýb vedie k Fedore, tá za tento systém nemôže */
+#about-modal-dropdown-item-report, .feedback-section { display: none; }
+/* technický priebeh kopírovania je len po anglicky; že sa pracuje, hovorí koliesko a zvýraznený krok */
+.pf-v6-c-progress-stepper__step-description { display: none; }
+:root {
+  --pf-t--global--color--brand--default: #440075; --pf-t--global--color--brand--hover: #5A1590; --pf-t--global--color--brand--clicked: #5A1590;
+  --pf-t--global--color--brand--subtle--default: #E9DFF8; --pf-t--global--color--brand--subtle--hover: #E9DFF8; --pf-t--global--color--brand--subtle--clicked: #E9DFF8;
+  --pf-t--global--text--color--regular: #221B28; --pf-t--global--text--color--subtle: #645B6E; --pf-t--global--text--color--required: #A22E47;
+  --pf-t--global--text--color--brand--default: #440075; --pf-t--global--text--color--brand--hover: #5A1590; --pf-t--global--text--color--brand--clicked: #5A1590;
+  --pf-t--global--text--color--link--default: #440075; --pf-t--global--text--color--link--hover: #5A1590; --pf-t--global--text--color--link--visited: #440075;
+  --pf-t--global--text--color--on-brand--default: #FFFDF9; --pf-t--global--text--color--on-brand--hover: #FFFDF9; --pf-t--global--text--color--on-brand--clicked: #FFFDF9;
+  --pf-t--global--icon--color--brand--default: #440075; --pf-t--global--icon--color--brand--hover: #5A1590; --pf-t--global--icon--color--brand--clicked: #5A1590; --pf-t--global--icon--color--regular: #221B28; --pf-t--global--icon--color--subtle: #645B6E;
+  --pf-t--global--icon--color--on-brand--default: #FFFDF9; --pf-t--global--icon--color--on-brand--hover: #FFFDF9; --pf-t--global--icon--color--on-brand--clicked: #FFFDF9;
+  --pf-t--global--background--color--primary--default: #FFFDF9; --pf-t--global--background--color--primary--hover: #F4EEE3; --pf-t--global--background--color--primary--clicked: #EDE6D9;
+  --pf-t--global--background--color--secondary--default: #F4EEE3; --pf-t--global--background--color--secondary--hover: #EDE6D9; --pf-t--global--background--color--secondary--clicked: #E6DCCB;
+  --pf-t--global--background--color--floating--default: #FFFDF9; --pf-t--global--background--color--floating--hover: #F4EEE3; --pf-t--global--background--color--floating--clicked: #F4EEE3; --pf-t--global--background--color--floating--secondary--default: #F4EEE3;
+  --pf-t--global--background--color--sticky--default: #FFFDF9; --pf-t--global--background--color--control--default: #E6DCCB; --pf-t--global--background--color--control--read-only: #F4EEE3;
+  --pf-t--global--background--color--action--plain--hover: #E6DCCB; --pf-t--global--background--color--action--plain--clicked: #DACEB9; --pf-t--global--background--color--tertiary--default: #E6DCCB;
+  --pf-t--global--background--color--disabled--default: #E6DCCB; --pf-t--global--text--color--disabled: #645B6E; --pf-t--global--text--color--on-disabled: #645B6E;
+  --pf-t--global--border--color--default: #E1D8C7; --pf-t--global--border--color--subtle: #E1D8C7; --pf-t--global--border--color--on-secondary: #E1D8C7; --pf-t--global--border--color--main--default: #E1D8C7; --pf-t--global--border--color--control--default: transparent;
+  --pf-t--global--border--color--hover: #440075; --pf-t--global--border--color--clicked: #440075; --pf-t--global--border--color--brand--default: #440075; --pf-t--global--border--color--brand--hover: #5A1590; --pf-t--global--border--color--brand--clicked: #5A1590;
+  --pf-t--global--focus-ring--color--default: #440075;
+  --pf-t--global--color--status--danger--default: #A22E47; --pf-t--global--text--color--status--danger--default: #A22E47; --pf-t--global--icon--color--status--danger--default: #A22E47; --pf-t--global--color--status--danger--hover: #A22E47; --pf-t--global--color--status--danger--clicked: #A22E47; --pf-t--global--border--color--status--danger--default: #A22E47;
+  --pf-t--global--color--status--success--default: #4C6633; --pf-t--global--text--color--status--success--default: #4C6633; --pf-t--global--icon--color--status--success--default: #4C6633; --pf-t--global--border--color--status--success--default: #4C6633;
+  --pf-t--global--color--status--warning--default: #EDB54C; --pf-t--global--icon--color--status--warning--default: #7A4F07; --pf-t--global--text--color--status--warning--default: #7A4F07; --pf-t--global--border--color--status--warning--default: #EDB54C;
+  --pf-t--global--color--status--info--default: #7E4FB0; --pf-t--global--icon--color--status--info--default: #440075; --pf-t--global--text--color--status--info--default: #440075; --pf-t--global--border--color--status--info--default: #7E4FB0;
+}
+html.pf-v6-theme-dark {
+  --pf-t--global--color--brand--default: #B795F2; --pf-t--global--color--brand--hover: #C7ABF6; --pf-t--global--color--brand--clicked: #C7ABF6;
+  --pf-t--global--color--brand--subtle--default: #3D2C5A; --pf-t--global--color--brand--subtle--hover: #3D2C5A; --pf-t--global--color--brand--subtle--clicked: #3D2C5A;
+  --pf-t--global--text--color--regular: #F3ECDF; --pf-t--global--text--color--subtle: #BBB0C6; --pf-t--global--text--color--required: #F0899B;
+  --pf-t--global--text--color--brand--default: #CDB4F8; --pf-t--global--text--color--brand--hover: #C7ABF6; --pf-t--global--text--color--brand--clicked: #C7ABF6;
+  --pf-t--global--text--color--link--default: #CDB4F8; --pf-t--global--text--color--link--hover: #C7ABF6; --pf-t--global--text--color--link--visited: #CDB4F8;
+  --pf-t--global--text--color--on-brand--default: #241033; --pf-t--global--text--color--on-brand--hover: #241033; --pf-t--global--text--color--on-brand--clicked: #241033;
+  --pf-t--global--icon--color--brand--default: #B795F2; --pf-t--global--icon--color--brand--hover: #C7ABF6; --pf-t--global--icon--color--brand--clicked: #C7ABF6; --pf-t--global--icon--color--regular: #F3ECDF; --pf-t--global--icon--color--subtle: #BBB0C6;
+  --pf-t--global--icon--color--on-brand--default: #241033; --pf-t--global--icon--color--on-brand--hover: #241033; --pf-t--global--icon--color--on-brand--clicked: #241033;
+  --pf-t--global--background--color--primary--default: #1F1926; --pf-t--global--background--color--primary--hover: #2B2433; --pf-t--global--background--color--primary--clicked: #251E2C;
+  --pf-t--global--background--color--secondary--default: #2B2433; --pf-t--global--background--color--secondary--hover: #251E2C; --pf-t--global--background--color--secondary--clicked: #443A50;
+  --pf-t--global--background--color--floating--default: #2E2738; --pf-t--global--background--color--floating--hover: #3B3347; --pf-t--global--background--color--floating--clicked: #3B3347; --pf-t--global--background--color--floating--secondary--default: #3B3347;
+  --pf-t--global--background--color--sticky--default: #1F1926; --pf-t--global--background--color--control--default: #443A50; --pf-t--global--background--color--control--read-only: #2B2433;
+  --pf-t--global--background--color--action--plain--hover: #443A50; --pf-t--global--background--color--action--plain--clicked: #534762; --pf-t--global--background--color--tertiary--default: #443A50;
+  --pf-t--global--background--color--disabled--default: #443A50; --pf-t--global--text--color--disabled: #BBB0C6; --pf-t--global--text--color--on-disabled: #BBB0C6;
+  --pf-t--global--border--color--default: #443A50; --pf-t--global--border--color--subtle: #443A50; --pf-t--global--border--color--on-secondary: #443A50; --pf-t--global--border--color--main--default: #443A50; --pf-t--global--border--color--control--default: transparent;
+  --pf-t--global--border--color--hover: #B795F2; --pf-t--global--border--color--clicked: #B795F2; --pf-t--global--border--color--brand--default: #B795F2; --pf-t--global--border--color--brand--hover: #C7ABF6; --pf-t--global--border--color--brand--clicked: #C7ABF6;
+  --pf-t--global--focus-ring--color--default: #B795F2;
+  --pf-t--global--color--status--danger--default: #F0899B; --pf-t--global--text--color--status--danger--default: #F0899B; --pf-t--global--icon--color--status--danger--default: #F0899B; --pf-t--global--color--status--danger--hover: #F0899B; --pf-t--global--color--status--danger--clicked: #F0899B; --pf-t--global--border--color--status--danger--default: #F0899B;
+  --pf-t--global--color--status--success--default: #A9C585; --pf-t--global--text--color--status--success--default: #A9C585; --pf-t--global--icon--color--status--success--default: #A9C585; --pf-t--global--border--color--status--success--default: #A9C585;
+  --pf-t--global--color--status--warning--default: #EDB54C; --pf-t--global--icon--color--status--warning--default: #F2C776; --pf-t--global--text--color--status--warning--default: #F2C776; --pf-t--global--border--color--status--warning--default: #EDB54C;
+  --pf-t--global--color--status--info--default: #8D6CC4; --pf-t--global--icon--color--status--info--default: #CDB4F8; --pf-t--global--text--color--status--info--default: #CDB4F8; --pf-t--global--border--color--status--info--default: #8D6CC4;
+}

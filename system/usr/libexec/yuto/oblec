@@ -1,0 +1,7 @@
+#!/usr/bin/python3 -I
+# Vzhľad okien tam, kde nebeží yutod: prvé nastavenie ešte nemá človeka, ktorému by služba patrila.
+import sys
+from pathlib import Path
+sys.path.insert(0, "/usr/lib/yuto")
+from yuto import vzhlad
+vzhlad.gtk4(Path.home())

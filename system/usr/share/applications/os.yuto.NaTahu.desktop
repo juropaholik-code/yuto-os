@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Your Turn
+Name[sk]=Na ťahu
+Comment=What Claude is doing and what is waiting for you
+Comment[sk]=Čo Claude robí a čo čaká na teba
+Exec=gdbus call --session --dest org.gnome.Shell --object-path /os/yuto/Shell --method os.yuto.Shell.UkazTah
+Icon=os.yuto.NaTahu
+Categories=Utility;
+Keywords=claude;work;tasks;status;overview;
+Keywords[sk]=claude;práca;stav;prehľad;
+StartupNotify=false

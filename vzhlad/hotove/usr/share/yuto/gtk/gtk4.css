@@ -1,0 +1,291 @@
+/* YUTO OS: tento súbor spravuje systém. Keď prvý riadok zmažeš, systém ho prestane prepisovať. */
+@define-color blue_1 #BFDCEC;
+@define-color blue_2 #8DBEDD;
+@define-color blue_3 #4D84AC;
+@define-color blue_4 #3B7099;
+@define-color blue_5 #2F5F85;
+@define-color green_1 #D3E0B6;
+@define-color green_2 #BDD09A;
+@define-color green_3 #8FAA66;
+@define-color green_4 #6D8B4B;
+@define-color green_5 #4C6633;
+@define-color yellow_1 #FBEBC9;
+@define-color yellow_2 #F6D48F;
+@define-color yellow_3 #EDB54C;
+@define-color yellow_4 #DDA23A;
+@define-color yellow_5 #C98B2B;
+@define-color orange_1 #F3CF9B;
+@define-color orange_2 #E9B368;
+@define-color orange_3 #DB9440;
+@define-color orange_4 #C07C2C;
+@define-color orange_5 #9A5F1E;
+@define-color red_1 #EBA9B4;
+@define-color red_2 #DB7F90;
+@define-color red_3 #C4405B;
+@define-color red_4 #A22E47;
+@define-color red_5 #84233A;
+@define-color purple_1 #E1D3F8;
+@define-color purple_2 #B795F2;
+@define-color purple_3 #7E4FB0;
+@define-color purple_4 #5A1590;
+@define-color purple_5 #440075;
+@define-color brown_1 #E9DEC9;
+@define-color brown_2 #CFBF9F;
+@define-color brown_3 #A9946F;
+@define-color brown_4 #857250;
+@define-color brown_5 #5F5138;
+:root { --blue-1: #BFDCEC; --blue-2: #8DBEDD; --blue-3: #4D84AC; --blue-4: #3B7099; --blue-5: #2F5F85; --green-1: #D3E0B6; --green-2: #BDD09A; --green-3: #8FAA66; --green-4: #6D8B4B; --green-5: #4C6633; --yellow-1: #FBEBC9; --yellow-2: #F6D48F; --yellow-3: #EDB54C; --yellow-4: #DDA23A; --yellow-5: #C98B2B; --orange-1: #F3CF9B; --orange-2: #E9B368; --orange-3: #DB9440; --orange-4: #C07C2C; --orange-5: #9A5F1E; --red-1: #EBA9B4; --red-2: #DB7F90; --red-3: #C4405B; --red-4: #A22E47; --red-5: #84233A; --purple-1: #E1D3F8; --purple-2: #B795F2; --purple-3: #7E4FB0; --purple-4: #5A1590; --purple-5: #440075; --brown-1: #E9DEC9; --brown-2: #CFBF9F; --brown-3: #A9946F; --brown-4: #857250; --brown-5: #5F5138; }
+@define-color accent_bg_color #440075;
+@define-color accent_fg_color #FFFDF9;
+@define-color accent_color #440075;
+@define-color destructive_bg_color #A22E47;
+@define-color destructive_fg_color #FFFDF9;
+@define-color destructive_color #A22E47;
+@define-color success_bg_color #4C6633;
+@define-color success_fg_color #FFFDF9;
+@define-color success_color #4C6633;
+@define-color warning_bg_color #EDB54C;
+@define-color warning_fg_color #221B28;
+@define-color warning_color #7A4F07;
+@define-color error_bg_color #A22E47;
+@define-color error_fg_color #FFFDF9;
+@define-color error_color #A22E47;
+@define-color window_bg_color #FFFDF9;
+@define-color window_fg_color #221B28;
+@define-color view_bg_color #FFFDF9;
+@define-color view_fg_color #221B28;
+@define-color headerbar_bg_color #F4EEE3;
+@define-color headerbar_fg_color #221B28;
+@define-color headerbar_border_color #221B28;
+@define-color headerbar_backdrop_color #F4EEE3;
+@define-color headerbar_shade_color rgba(36, 16, 51, 0.10);
+@define-color headerbar_darker_shade_color rgba(36, 16, 51, 0.16);
+@define-color sidebar_bg_color #EDE6D9;
+@define-color sidebar_fg_color #221B28;
+@define-color sidebar_backdrop_color #EDE6D9;
+@define-color sidebar_border_color rgba(36, 16, 51, 0.07);
+@define-color sidebar_shade_color rgba(36, 16, 51, 0.08);
+@define-color secondary_sidebar_bg_color #F4EEE3;
+@define-color secondary_sidebar_fg_color #221B28;
+@define-color secondary_sidebar_backdrop_color #F4EEE3;
+@define-color secondary_sidebar_border_color rgba(36, 16, 51, 0.07);
+@define-color secondary_sidebar_shade_color rgba(36, 16, 51, 0.08);
+@define-color card_bg_color #F4EEE3;
+@define-color card_fg_color #221B28;
+@define-color card_shade_color rgba(36, 16, 51, 0.08);
+@define-color dialog_bg_color #FFFDF9;
+@define-color dialog_fg_color #221B28;
+@define-color popover_bg_color #FFFDF9;
+@define-color popover_fg_color #221B28;
+@define-color popover_shade_color rgba(36, 16, 51, 0.08);
+@define-color thumbnail_bg_color #FFFDF9;
+@define-color thumbnail_fg_color #221B28;
+@define-color shade_color rgba(36, 16, 51, 0.08);
+@define-color scrollbar_outline_color #FFFDF9;
+@define-color yuto_oznam_bg #241033;
+@define-color yuto_oznam_fg #FFFDF9;
+:root {
+  --window-radius: 20px;
+  --accent-bg-color: #440075;
+  --accent-fg-color: #FFFDF9;
+  --accent-color: #440075;
+  --destructive-bg-color: #A22E47;
+  --destructive-fg-color: #FFFDF9;
+  --destructive-color: #A22E47;
+  --success-bg-color: #4C6633;
+  --success-fg-color: #FFFDF9;
+  --success-color: #4C6633;
+  --warning-bg-color: #EDB54C;
+  --warning-fg-color: #221B28;
+  --warning-color: #7A4F07;
+  --error-bg-color: #A22E47;
+  --error-fg-color: #FFFDF9;
+  --error-color: #A22E47;
+  --window-bg-color: #FFFDF9;
+  --window-fg-color: #221B28;
+  --view-bg-color: #FFFDF9;
+  --view-fg-color: #221B28;
+  --headerbar-bg-color: #F4EEE3;
+  --headerbar-fg-color: #221B28;
+  --headerbar-border-color: #221B28;
+  --headerbar-backdrop-color: #F4EEE3;
+  --headerbar-shade-color: rgba(36, 16, 51, 0.10);
+  --headerbar-darker-shade-color: rgba(36, 16, 51, 0.16);
+  --sidebar-bg-color: #EDE6D9;
+  --sidebar-fg-color: #221B28;
+  --sidebar-backdrop-color: #EDE6D9;
+  --sidebar-border-color: rgba(36, 16, 51, 0.07);
+  --sidebar-shade-color: rgba(36, 16, 51, 0.08);
+  --secondary-sidebar-bg-color: #F4EEE3;
+  --secondary-sidebar-fg-color: #221B28;
+  --secondary-sidebar-backdrop-color: #F4EEE3;
+  --secondary-sidebar-border-color: rgba(36, 16, 51, 0.07);
+  --secondary-sidebar-shade-color: rgba(36, 16, 51, 0.08);
+  --card-bg-color: #F4EEE3;
+  --card-fg-color: #221B28;
+  --card-shade-color: rgba(36, 16, 51, 0.08);
+  --dialog-bg-color: #FFFDF9;
+  --dialog-fg-color: #221B28;
+  --popover-bg-color: #FFFDF9;
+  --popover-fg-color: #221B28;
+  --popover-shade-color: rgba(36, 16, 51, 0.08);
+  --thumbnail-bg-color: #FFFDF9;
+  --thumbnail-fg-color: #221B28;
+  --shade-color: rgba(36, 16, 51, 0.08);
+  --scrollbar-outline-color: #FFFDF9;
+  --yuto-oznam-bg: #241033;
+  --yuto-oznam-fg: #FFFDF9;
+  --active-toggle-bg-color: #FFFDF9;
+  --active-toggle-fg-color: #221B28;
+  --overview-bg-color: #F4EEE3;
+  --overview-fg-color: #221B28;
+  --yuto-pas: #B69960;
+  --yuto-neutral: rgb(122, 90, 30);
+  --yuto-tlacidlo: rgba(214, 168, 72, 0.16);
+}
+@media (prefers-color-scheme: dark) {
+  @define-color accent_bg_color #B795F2;
+  @define-color accent_fg_color #241033;
+  @define-color accent_color #CDB4F8;
+  @define-color destructive_bg_color #A22E47;
+  @define-color destructive_fg_color #FFFDF9;
+  @define-color destructive_color #F0899B;
+  @define-color success_bg_color #4C6633;
+  @define-color success_fg_color #FFFDF9;
+  @define-color success_color #A9C585;
+  @define-color warning_bg_color #EDB54C;
+  @define-color warning_fg_color #221B28;
+  @define-color warning_color #F2C776;
+  @define-color error_bg_color #A22E47;
+  @define-color error_fg_color #FFFDF9;
+  @define-color error_color #F0899B;
+  @define-color window_bg_color #1F1926;
+  @define-color window_fg_color #F3ECDF;
+  @define-color view_bg_color #1F1926;
+  @define-color view_fg_color #F3ECDF;
+  @define-color headerbar_bg_color #2B2433;
+  @define-color headerbar_fg_color #F3ECDF;
+  @define-color headerbar_border_color #F3ECDF;
+  @define-color headerbar_backdrop_color #2B2433;
+  @define-color headerbar_shade_color rgba(0, 0, 0, 0.36);
+  @define-color headerbar_darker_shade_color rgba(0, 0, 0, 0.6);
+  @define-color sidebar_bg_color #251E2C;
+  @define-color sidebar_fg_color #F3ECDF;
+  @define-color sidebar_backdrop_color #251E2C;
+  @define-color sidebar_border_color rgba(0, 0, 0, 0.36);
+  @define-color sidebar_shade_color rgba(0, 0, 0, 0.25);
+  @define-color secondary_sidebar_bg_color #2B2433;
+  @define-color secondary_sidebar_fg_color #F3ECDF;
+  @define-color secondary_sidebar_backdrop_color #2B2433;
+  @define-color secondary_sidebar_border_color rgba(0, 0, 0, 0.36);
+  @define-color secondary_sidebar_shade_color rgba(0, 0, 0, 0.25);
+  @define-color card_bg_color #2E2738;
+  @define-color card_fg_color #F3ECDF;
+  @define-color card_shade_color rgba(0, 0, 0, 0.36);
+  @define-color dialog_bg_color #2E2738;
+  @define-color dialog_fg_color #F3ECDF;
+  @define-color popover_bg_color #2E2738;
+  @define-color popover_fg_color #F3ECDF;
+  @define-color popover_shade_color rgba(0, 0, 0, 0.25);
+  @define-color thumbnail_bg_color #2E2738;
+  @define-color thumbnail_fg_color #F3ECDF;
+  @define-color shade_color rgba(0, 0, 0, 0.25);
+  @define-color scrollbar_outline_color rgba(0, 0, 0, 0.5);
+  @define-color yuto_oznam_bg #F3ECDF;
+  @define-color yuto_oznam_fg #241033;
+  :root {
+    --window-radius: 20px;
+    --accent-bg-color: #B795F2;
+    --accent-fg-color: #241033;
+    --accent-color: #CDB4F8;
+    --destructive-bg-color: #A22E47;
+    --destructive-fg-color: #FFFDF9;
+    --destructive-color: #F0899B;
+    --success-bg-color: #4C6633;
+    --success-fg-color: #FFFDF9;
+    --success-color: #A9C585;
+    --warning-bg-color: #EDB54C;
+    --warning-fg-color: #221B28;
+    --warning-color: #F2C776;
+    --error-bg-color: #A22E47;
+    --error-fg-color: #FFFDF9;
+    --error-color: #F0899B;
+    --window-bg-color: #1F1926;
+    --window-fg-color: #F3ECDF;
+    --view-bg-color: #1F1926;
+    --view-fg-color: #F3ECDF;
+    --headerbar-bg-color: #2B2433;
+    --headerbar-fg-color: #F3ECDF;
+    --headerbar-border-color: #F3ECDF;
+    --headerbar-backdrop-color: #2B2433;
+    --headerbar-shade-color: rgba(0, 0, 0, 0.36);
+    --headerbar-darker-shade-color: rgba(0, 0, 0, 0.6);
+    --sidebar-bg-color: #251E2C;
+    --sidebar-fg-color: #F3ECDF;
+    --sidebar-backdrop-color: #251E2C;
+    --sidebar-border-color: rgba(0, 0, 0, 0.36);
+    --sidebar-shade-color: rgba(0, 0, 0, 0.25);
+    --secondary-sidebar-bg-color: #2B2433;
+    --secondary-sidebar-fg-color: #F3ECDF;
+    --secondary-sidebar-backdrop-color: #2B2433;
+    --secondary-sidebar-border-color: rgba(0, 0, 0, 0.36);
+    --secondary-sidebar-shade-color: rgba(0, 0, 0, 0.25);
+    --card-bg-color: #2E2738;
+    --card-fg-color: #F3ECDF;
+    --card-shade-color: rgba(0, 0, 0, 0.36);
+    --dialog-bg-color: #2E2738;
+    --dialog-fg-color: #F3ECDF;
+    --popover-bg-color: #2E2738;
+    --popover-fg-color: #F3ECDF;
+    --popover-shade-color: rgba(0, 0, 0, 0.25);
+    --thumbnail-bg-color: #2E2738;
+    --thumbnail-fg-color: #F3ECDF;
+    --shade-color: rgba(0, 0, 0, 0.25);
+    --scrollbar-outline-color: rgba(0, 0, 0, 0.5);
+    --yuto-oznam-bg: #F3ECDF;
+    --yuto-oznam-fg: #241033;
+    --active-toggle-bg-color: #534762;
+    --active-toggle-fg-color: #F3ECDF;
+    --overview-bg-color: #2B2433;
+    --overview-fg-color: #F3ECDF;
+    --yuto-pas: #9A87B2;
+    --yuto-neutral: rgb(216, 190, 248);
+    --yuto-tlacidlo: rgba(151, 121, 203, 0.16);
+  }
+}
+
+/* hlavička okna je z hrubšieho papiera než obsah */
+toolbarview > .top-bar:not(.raised) { background-color: var(--headerbar-bg-color); }
+.osd toolbarview > .top-bar, toolbarview.osd > .top-bar, toolbarview.extend-top > .top-bar { background-color: transparent; }
+/* krátke oznámenia: atrament na papieri, v noci naopak */
+toast { background-color: @yuto_oznam_bg; color: @yuto_oznam_fg; }
+toast button:hover { background-color: color-mix(in srgb, currentColor 14%, transparent); }
+/* pás s upozornením nad obsahom okna */
+banner { --banner-color: var(--yuto-pas); }
+/* krúžok s písmenom namiesto fotky; hlinená medzi nimi nie je, tá patrí Claudovi */
+avatar.color1:not(.image) { background-image: none; background-color: #4D84AC; color: #F3F9FD; }
+avatar.color2:not(.image) { background-image: none; background-color: #35658C; color: #D2E6F1; }
+avatar.color3:not(.image) { background-image: none; background-color: #4C6633; color: #E4ECD5; }
+avatar.color4:not(.image) { background-image: none; background-color: #6D8B4B; color: #FAFCF4; }
+avatar.color5:not(.image) { background-image: none; background-color: #EDB54C; color: #3A2606; }
+avatar.color6:not(.image) { background-image: none; background-color: #A87018; color: #FFF6DF; }
+avatar.color7:not(.image) { background-image: none; background-color: #CFBF9F; color: #3B2F14; }
+avatar.color8:not(.image) { background-image: none; background-color: #A6485F; color: #FBE3E8; }
+avatar.color9:not(.image) { background-image: none; background-color: #DB7F90; color: #3A0F19; }
+avatar.color10:not(.image) { background-image: none; background-color: #6A2FA8; color: #EEDDFF; }
+avatar.color11:not(.image) { background-image: none; background-color: #B795F2; color: #241033; }
+avatar.color12:not(.image) { background-image: none; background-color: #7A6F8E; color: #FFFFFF; }
+avatar.color13:not(.image) { background-image: none; background-color: #440075; color: #E1D3F8; }
+avatar.color14:not(.image) { background-image: none; background-color: #5D5470; color: #F1ECF6; }
+/* Súbory: vybrané je tvoje, teda fialové; cesta je z papiera */
+.nautilus-grid-view gridview > child:selected, .nautilus-list-view columnview > listview > row:selected { background-color: color-mix(in srgb, var(--accent-bg-color) 16%, transparent); }
+.nautilus-pathbar, .nautilus-query-editor { box-shadow: inset 0 100px 0 0 color-mix(in srgb, var(--yuto-neutral) 20%, transparent); }
+/* Obchod: kategórie z jednofarebného papiera */
+.category-tile.category-create { background: #B795F2; color: #241033; padding: 20px 10px; }
+.category-tile.category-work { background: #EDB54C; color: #3A2606; padding: 20px 10px; }
+.category-tile.category-play { background: #DB7F90; color: #3A0F19; padding: 20px 10px; }
+.category-tile.category-socialize { background: #4D84AC; color: #F3F9FD; padding: 20px 10px; }
+.category-tile.category-learn { background: #4C6633; color: #E4ECD5; padding: 20px 10px; }
+.category-tile.category-develop { background: #440075; color: #E1D3F8; padding: 20px 10px; }
+.category-tile:hover { background-image: image(rgba(255, 255, 255, 0.12)); }
+.category-tile:active { background-image: image(rgba(0, 0, 0, 0.08)); }

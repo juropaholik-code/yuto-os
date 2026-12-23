@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=New Task
+Name[sk]=Zadanie
+Comment=Tell Claude what you need
+Comment[sk]=Povedz Claudovi, čo treba
+Exec=gdbus call --session --dest org.gnome.Shell --object-path /os/yuto/Shell --method os.yuto.Shell.UkazZadanie []
+Icon=os.yuto.Zadanie
+Categories=Utility;
+Keywords=claude;prompt;task;ask;search;
+Keywords[sk]=claude;prompt;úloha;zadať;hľadať;
+StartupNotify=false

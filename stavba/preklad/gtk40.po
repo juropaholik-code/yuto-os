@@ -1,0 +1,22 @@
+# gtk40: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Next Month"
+msgstr "Nasledujúci mesiac"
+
+msgid "Next Year"
+msgstr "Nasledujúci rok"
+
+msgid "Previous Month"
+msgstr "Predchádzajúci mesiac"
+
+msgid "Previous Year"
+msgstr "Predchádzajúci rok"
+
+msgctxt "Search placeholder for font language"
+msgid "Language…"
+msgstr "Jazyk…"

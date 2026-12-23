@@ -1,0 +1,36 @@
+/* YUTO OS: papier, listy a písmo v Pomocníkovi. Farby --meno dosadí pomocnik.py z palety systému. */
+body { background-color: var(--paper); color: var(--ink); line-height: 1.5; }
+.pagewide { max-width: 720px; padding-left: 28px; padding-right: 28px; }
+header, footer { background-color: transparent; border: none; }
+header > div.inner { padding-top: 18px; }
+div.trails { background-color: transparent; }
+div.trail, a.trail, a.trail:visited { color: var(--ink2); }
+article { background-color: transparent; }
+article > div.hgroup { padding-top: 14px; margin-bottom: 16px; }
+h1 { font-family: 'Playfair Display', serif; font-weight: 500; font-size: 2.5em; line-height: 1.15; color: var(--ink); }
+h2, div.title-heading h2, div.links h2 { font-family: 'Playfair Display', serif; font-weight: 500; font-size: 1.6em; color: var(--ink); }
+section > div.inner > div.hgroup, section.links > div.inner > div.hgroup { border: none; margin: 34px auto 12px; }
+p { line-height: 1.6; }
+a, a:link, a:visited { color: var(--youT); border: none; }
+a:hover, a.trail:hover { color: var(--youT); text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--youT); outline-offset: 2px; border-radius: 12px; }
+div.links-divs { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+div.linkdiv { margin: 0; }
+a.linkdiv { height: 100%; box-sizing: border-box; padding: 13px 17px 14px; border-radius: 14px; background-color: var(--chrome); }
+a.linkdiv:hover { background-color: var(--youSoft); text-decoration: none; }
+a.linkdiv span.title { font-weight: 700; font-size: 1.05em; color: var(--ink); }
+a.linkdiv span.desc { color: var(--ink2); }
+section.links { display: none; }
+span.gui { font-weight: 700; color: var(--ink); }
+span.cmd { font-family: 'Atkinson Hyperlegible Mono', monospace; font-size: 0.92em; padding: 2px 7px; border-radius: 7px; background-color: var(--youSoft); color: var(--youT); }
+kbd { font-size: 0.92em; margin: 0 1px; padding: 2px 9px; border: 1px solid var(--line); border-bottom-width: 3px; border-radius: 8px; background-color: var(--up); color: var(--ink); }
+span.keyseq { color: var(--ink2); }
+ol.steps, ul.steps { border: none; padding: 0; }
+li.steps::marker { color: var(--youT); font-weight: 700; }
+table { width: 100%; border: none; border-collapse: collapse; }
+tr, td { border: none; }
+tr { border-bottom: 1px solid var(--line); }
+tr:last-child { border-bottom: none; }
+td { padding: 9px 2px; }
+td:last-child { text-align: right; }
+::selection { background-color: var(--youSoft); color: var(--ink); }

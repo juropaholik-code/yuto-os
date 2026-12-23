@@ -1,0 +1,11 @@
+[Unit]
+Description=Miesto na dočasné súbory počas inštalácie (inak by sa muselo zmestiť do malého /run)
+
+[Mount]
+What=tmpfs
+Where=/var/tmp
+Type=tmpfs
+Options=size=50%%,nr_inodes=1m
+
+[Install]
+WantedBy=local-fs.target

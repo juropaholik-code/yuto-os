@@ -1,0 +1,61 @@
+# Súbory: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "A file cannot be called “.” or “..”"
+msgstr "Súbor sa nemôže nazývať „.“ ani „..“"
+
+msgid "A folder cannot be called “.” or “..”"
+msgstr "Priečinok sa nemôže nazývať „.“ ani „..“"
+
+msgid "App icon"
+msgstr "Ikona aplikácie"
+
+msgid "Cannot Use This File"
+msgstr "Tento súbor sa nedá použiť"
+
+msgid "Default App"
+msgstr "Predvolená aplikácia"
+
+msgid "Detach Window"
+msgstr "Oddeliť okno"
+
+msgid "Empty Text File"
+msgstr "Prázdny textový súbor"
+
+msgid "Limited Search in this Folder"
+msgstr "Hľadanie v tomto priečinku je obmedzené"
+
+msgid "No applications found"
+msgstr "Nenašli sa žiadne aplikácie"
+
+msgid "No apps found"
+msgstr "Nenašli sa žiadne aplikácie"
+
+msgid "No apps found for “%s”"
+msgstr "Pre „%s“ sa nenašli žiadne aplikácie"
+
+msgid "Other Apps"
+msgstr "Ostatné aplikácie"
+
+msgid "Recommended Apps"
+msgstr "Odporúčané aplikácie"
+
+msgid "Related Apps"
+msgstr "Súvisiace aplikácie"
+
+msgid "Show All Ta_bs"
+msgstr "Zobraziť všetky _karty"
+
+msgid "View items as a grid of icons"
+msgstr "Zobrazí položky ako mriežku ikon"
+
+msgid "View items as a list"
+msgstr "Zobrazí položky ako zoznam"
+
+msgctxt "shortcuts dialog"
+msgid "Show All Tabs"
+msgstr "Zobraziť všetky karty"

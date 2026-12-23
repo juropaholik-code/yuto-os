@@ -1,0 +1,4 @@
+#!/usr/bin/python3 -I
+import json, sys
+S = "/var/lib/skuska/bootc.json"
+if sys.argv[1:] == ["cleanup", "-p"]: d = json.load(open(S)); d["staged"] = None; json.dump(d, open(S, "w"))

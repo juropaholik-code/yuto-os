@@ -1,0 +1,1 @@
+{"uuid": "skuska@yuto.os", "name": "Skúška", "description": "Len na testovanie: dovolí spúšťať príkazy v prostredí a fotiť ho.", "shell-version": ["51"], "session-modes": ["user", "yuto", "unlock-dialog"], "version": 1}

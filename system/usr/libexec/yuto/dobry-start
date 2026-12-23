@@ -1,0 +1,31 @@
+#!/usr/bin/bash
+# Zaznačí zavádzaču, že sa počítač dostal až na plochu, dá mu vzhľad ponuky verzií a reč systému. Spúšťa ho os.yuto.System ako
+# správca vo vlastnom priestore prípojných bodov, takže /boot ostáva pre zvyšok systému taký, aký bol.
+#   dobry-start [BOOT [KOREŇ]]     inštalátor ho volá na čerstvo nainštalovaný systém
+set -euo pipefail
+L=${1:-/boot}; K=${2:-}; B=$L/grub2; Z=/usr/share/yuto/start
+# po slovensky hovorí systém v slovenčine, každý iný po anglicky, rovnako ako v jazyk.py
+rec=-en; ! grep -Eqs '^LANG="?sk([^a-z]|$)' "$K/etc/locale.conf" || rec=
+i=../usr/lib/issue; [ -z "$rec" ] || i=../usr/share/yuto/issue-en          # privítanie na textovej konzole
+[ "$(readlink "$K/etc/issue" || true)" = "$i" ] || ln -sfn "$i" "$K/etc/issue"
+[ -f "$B/grubenv" ] || exit 0
+
+premenna() { grub2-editenv "$B/grubenv" list | sed -n "s/^$1=//p"; }
+# výzva na heslo k disku je obrázok a disk s nastaveným jazykom je vtedy ešte zamknutý, preto si reč pamätá riadok jadra
+bez_reci=(); shopt -s nullglob
+for z in "$L"/loader/entries/*.conf; do
+  if [ -n "$rec" ]; then grep -q '^options .*plymouth\.splash=' "$z" || bez_reci+=("$z")
+  else ! grep -q '^options .* plymouth\.splash=yuto-en' "$z" || bez_reci+=("$z"); fi
+done
+if [ "$(premenna yuto_start)" = dobry ] && [ "$(premenna yuto_rec)" = "$rec" ] && [ ${#bez_reci[@]} = 0 ] && diff -rq "$Z" "$B/yuto" >/dev/null 2>&1; then exit 0; fi
+[ -w "$B" ] || mount -o remount,rw "$(findmnt -no TARGET -T "$B")"
+if ! diff -rq "$Z" "$B/yuto" >/dev/null 2>&1; then
+  mkdir -p "$B/yuto"; find "$B/yuto" -mindepth 1 -delete; cp --no-preserve=all "$Z"/* "$B/yuto/"
+fi
+for z in "${bez_reci[@]}"; do          # najprv celý nový súbor, až potom výmena: aj keby vypadol prúd, počítač má čo spustiť
+  if [ -n "$rec" ]; then sed '/^options /s/$/ plymouth.splash=yuto-en/' "$z" > "$z.nove"; else sed '/^options /s/ plymouth\.splash=yuto-en//' "$z" > "$z.nove"; fi
+  sync "$z.nove"; mv "$z.nove" "$z"
+done
+if [ -n "$rec" ]; then grub2-editenv "$B/grubenv" set yuto_rec=$rec; else grub2-editenv "$B/grubenv" unset yuto_rec; fi
+grub2-editenv "$B/grubenv" set yuto_start=dobry
+sync -f "$B"

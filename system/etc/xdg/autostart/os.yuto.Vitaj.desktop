@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Welcome
+Name[sk]=Vitaj
+Exec=/usr/bin/yuto-vitaj --prvykrat
+Icon=os.yuto.Vitaj
+OnlyShowIn=YUTO;
+NoDisplay=true

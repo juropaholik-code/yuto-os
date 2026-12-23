@@ -1,0 +1,7 @@
+.git
+**/__pycache__
+vystup
+dokumenty
+testy
+*.log
+promo

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Zdrojové súbory, ktoré Fedora nepozná, alebo si ich mýli s niečím iným (tsx s mapou do hier, mdx s hrou na Segu). -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="text/typescript">
+    <comment>TypeScript source code</comment>
+    <comment xml:lang="sk">Zdrojový kód TypeScript</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.ts" weight="60"/>
+    <glob pattern="*.mts"/>
+    <glob pattern="*.cts"/>
+  </mime-type>
+  <mime-type type="text/tsx">
+    <comment>TypeScript with JSX source code</comment>
+    <comment xml:lang="sk">Zdrojový kód TypeScript s JSX</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.tsx" weight="60"/>
+  </mime-type>
+  <mime-type type="text/jsx">
+    <comment>JavaScript with JSX source code</comment>
+    <comment xml:lang="sk">Zdrojový kód JavaScript s JSX</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.jsx"/>
+  </mime-type>
+  <mime-type type="text/x-vue">
+    <comment>Vue source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Vue</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.vue"/>
+  </mime-type>
+  <mime-type type="text/x-svelte">
+    <comment>Svelte source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Svelte</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.svelte"/>
+  </mime-type>
+  <mime-type type="text/x-astro">
+    <comment>Astro source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Astro</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.astro"/>
+  </mime-type>
+  <mime-type type="text/x-swift">
+    <comment>Swift source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Swift</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.swift"/>
+  </mime-type>
+  <mime-type type="text/x-zig">
+    <comment>Zig source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Zig</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.zig"/>
+    <glob pattern="*.zon"/>
+  </mime-type>
+  <mime-type type="text/x-r">
+    <comment>R source code</comment>
+    <comment xml:lang="sk">Zdrojový kód R</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.r"/>
+    <glob pattern="*.R"/>
+  </mime-type>
+  <mime-type type="text/x-less">
+    <comment>Less source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Less</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.less"/>
+  </mime-type>
+  <mime-type type="application/graphql">
+    <comment>GraphQL source code</comment>
+    <comment xml:lang="sk">Zdrojový kód GraphQL</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.graphql"/>
+    <glob pattern="*.gql"/>
+  </mime-type>
+  <mime-type type="text/x-protobuf">
+    <comment>Protocol Buffers source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Protocol Buffers</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.proto"/>
+  </mime-type>
+  <mime-type type="text/x-terraform">
+    <comment>Terraform source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Terraform</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.tf"/>
+    <glob pattern="*.tfvars"/>
+    <glob pattern="*.hcl"/>
+  </mime-type>
+  <mime-type type="text/x-prisma">
+    <comment>Prisma source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Prisma</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.prisma"/>
+  </mime-type>
+  <mime-type type="application/jsonc">
+    <comment>JSON with comments source code</comment>
+    <comment xml:lang="sk">Zdrojový kód JSON s poznámkami</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.jsonc"/>
+  </mime-type>
+  <mime-type type="text/x-glsl">
+    <comment>GLSL source code</comment>
+    <comment xml:lang="sk">Zdrojový kód GLSL</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.glsl"/>
+    <glob pattern="*.wgsl"/>
+  </mime-type>
+  <mime-type type="text/x-solidity">
+    <comment>Solidity source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Solidity</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="*.sol"/>
+  </mime-type>
+  <mime-type type="text/x-justfile">
+    <comment>Just source code</comment>
+    <comment xml:lang="sk">Zdrojový kód Just</comment>
+    <sub-class-of type="text/plain"/>
+    <generic-icon name="text-x-script"/>
+    <glob pattern="justfile" case-sensitive="true"/>
+    <glob pattern=".justfile" case-sensitive="true"/>
+  </mime-type>
+  <mime-type type="text/markdown">
+    <glob pattern="*.mdx" weight="60"/>
+  </mime-type>
+  <mime-type type="text/x-dockerfile">
+    <glob pattern="Containerfile"/>
+    <glob pattern="Containerfile.*"/>
+    <glob pattern="Dockerfile.*"/>
+  </mime-type>
+</mime-info>

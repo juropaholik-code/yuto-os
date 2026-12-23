@@ -1,0 +1,25 @@
+#!/usr/bin/python3 -I
+"""Skúšobná náhrada za Claude Code: drží zoznam vymyslených relácií v súbore, nikam sa nepripája."""
+import json, os, sys, time, uuid
+S = os.path.expanduser("~/.skuska/agents.json")
+def citaj():
+    try: return json.load(open(S))
+    except (OSError, ValueError): return []
+def pis(z): os.makedirs(os.path.dirname(S), exist_ok=True); open(S + ".t", "w").write(json.dumps(z)); os.replace(S + ".t", S)
+a = sys.argv[1:]
+if a[:1] == ["agents"]: print(json.dumps(citaj()))
+elif a[:2] == ["auth", "status"]:
+    ok = not os.path.exists(os.path.expanduser("~/.skuska/odhlaseny")); print(json.dumps({"loggedIn": ok})); sys.exit(0 if ok else 1)
+elif a[:2] == ["auth", "login"]:         # rovnaký priebeh ako naozajstný príkaz, len adresa je vymyslená
+    print("Opening browser to sign in…\nIf the browser didn't open, visit:\nhttps://claude.ai/oauth/authorize?code=true&client_id=skuska&response_type=code&state=skuska"); kod = input("Paste code here if prompted > ")
+    if kod.strip() != "dobry-kod": print("Login failed: Invalid code"); sys.exit(1)
+    f = os.path.expanduser("~/.skuska/odhlaseny"); os.path.exists(f) and os.unlink(f); print("Login successful.")
+elif a[:1] == ["stop"]: pis([x for x in citaj() if x["id"] != a[1]])
+elif "--bg" in a:
+    z = citaj()
+    if "--resume" in a:
+        x = next(x for x in z if x["sessionId"] == a[a.index("--resume") + 1]); x["state"] = "working"
+    else:
+        i = uuid.uuid4(); x = {"cwd": os.getcwd(), "kind": "background", "startedAt": int(time.time() * 1000), "id": i.hex[:8], "state": "working", "sessionId": str(i), "name": a[a.index("--name") + 1] if "--name" in a else ""}; z.append(x)
+    pis(z); print(f"backgrounded · {x['id']}")
+else: print("Skúšobný Claude:", " ".join(a)); time.sleep(3600)

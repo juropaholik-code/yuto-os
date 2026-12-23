@@ -1,0 +1,13 @@
+#!/usr/bin/python3 -I
+"""Len na testovanie okien v kontajneri: drží si vymyslený stav, na disk nesiaha."""
+import json, os, sys, time
+S = "/var/lib/skuska/bootc.json"
+try: d = json.load(open(S))
+except OSError: d = {"booted": "localhost/yuto-os:v5", "staged": None, "rollback": "localhost/yuto-os:v4"}
+def uloz(): os.makedirs(os.path.dirname(S), exist_ok=True); json.dump(d, open(S, "w"))
+obal = lambda r: {"image": {"image": {"image": r, "transport": "containers-storage"}}} if r else None
+a = sys.argv[1:]
+if a[:1] == ["status"]: print(json.dumps({"status": {k: obal(d[k]) for k in ("booted", "staged", "rollback")}}))
+elif a[:1] == ["switch"]: time.sleep(1); d["staged"] = a[-1]; uloz(); print("Queued for next boot:", a[-1])
+elif a[:1] == ["rollback"]: d["staged"] = d["rollback"]; uloz()
+elif a[:2] == ["image", "copy-to-storage"]: time.sleep(1)

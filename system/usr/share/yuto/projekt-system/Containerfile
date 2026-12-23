@@ -1,0 +1,9 @@
+# Recept tvojho systému. Každý riadok RUN niečo pridá alebo zmení, poradie platí zhora nadol.
+# Novú verziu z neho postaví príkaz: yuto postav "čo sa zmenilo"
+FROM localhost/yuto-os:zaklad
+
+# Príklad: programy z Fedory
+# RUN dnf -y install gimp hplip && dnf clean all
+
+# Kontrola na záver; upozorní na chyby, s ktorými by sa systém nemusel spustiť
+RUN bootc container lint

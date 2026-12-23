@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=os.yuto.Praca
+Exec=/bin/false
+SystemdService=yutod.service

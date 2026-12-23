@@ -1,0 +1,87 @@
+# povolenia pre aplikácie: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "%s wants to access the camera"
+msgstr "Aplikácia %s chce používať kameru"
+
+msgid "%s wants to be started automatically and run in the background"
+msgstr "Aplikácia %s sa chce spúšťať automaticky a bežať na pozadí"
+
+msgid "%s wants to change the background image"
+msgstr "Aplikácia %s chce zmeniť obrázok na pozadí"
+
+msgid "%s wants to run in the background"
+msgstr "Aplikácia %s chce bežať na pozadí"
+
+msgid "%s wants to take a screenshot"
+msgstr "Aplikácia %s chce zachytiť snímku obrazovky"
+
+msgid "%s wants to take screenshots at any time"
+msgstr "Aplikácia %s chce kedykoľvek zachytávať snímky obrazovky"
+
+msgid "%s wants to use your location"
+msgstr "Aplikácia %s chce používať vašu polohu"
+
+msgid "Allow %s to Access Your Location?"
+msgstr "Povoliť aplikácii %s prístup k vašej polohe?"
+
+msgid "Allow %s to Run in the Background?"
+msgstr "Povoliť aplikácii %s bežať na pozadí?"
+
+msgid "Allow %s to Take Screenshots?"
+msgstr "Povoliť aplikácii %s zachytávať snímky obrazovky?"
+
+msgid "Allow %s to Take a Screenshot?"
+msgstr "Povoliť aplikácii %s zachytiť snímku obrazovky?"
+
+msgid "Allow %s to Use the Camera?"
+msgstr "Povoliť aplikácii %s používať kameru?"
+
+msgid "Allow Apps to Access Your Location?"
+msgstr "Povoliť aplikáciám prístup k vašej polohe?"
+
+msgid "Allow Apps to Set Backgrounds?"
+msgstr "Povoliť aplikáciám meniť pozadie?"
+
+msgid "Allow Apps to Take Screenshots?"
+msgstr "Povoliť aplikáciám zachytávať snímky obrazovky?"
+
+msgid "Allow Apps to Use the Camera?"
+msgstr "Povoliť aplikáciám používať kameru?"
+
+msgid "Allow to Take a Screenshot?"
+msgstr "Povoliť zachytenie snímky obrazovky?"
+
+msgid "An app wants to access the camera"
+msgstr "Niektorá aplikácia chce používať kameru"
+
+msgid "An app wants to change the background image"
+msgstr "Niektorá aplikácia chce zmeniť obrázok na pozadí"
+
+msgid "An app wants to take a screenshot"
+msgstr "Niektorá aplikácia chce zachytiť snímku obrazovky"
+
+msgid "An app wants to take screenshots at any time"
+msgstr "Niektorá aplikácia chce kedykoľvek zachytávať snímky obrazovky"
+
+msgid "An app wants to use your location"
+msgstr "Niektorá aplikácia chce používať vašu polohu"
+
+msgid "Device not available"
+msgstr "Zariadenie nie je dostupné"
+
+msgid "Location access can be changed at any time from the privacy settings"
+msgstr "Prístup k polohe môžete kedykoľvek zmeniť v nastaveniach súkromia"
+
+msgid "Not allowed"
+msgstr "Nie je povolené"
+
+msgid "The ‘run in background’ permission can be changed at any time from the app settings"
+msgstr "Povolenie bežať na pozadí môžete kedykoľvek zmeniť v nastaveniach aplikácie"
+
+msgid "This permission can be changed at any time from the privacy settings"
+msgstr "Toto povolenie môžete kedykoľvek zmeniť v nastaveniach súkromia"

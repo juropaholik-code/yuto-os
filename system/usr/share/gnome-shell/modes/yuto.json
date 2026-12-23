@@ -1,0 +1,11 @@
+{
+  "parentMode": "user",
+  "colorScheme": "prefer-light",
+  "showWelcomeDialog": false,
+  "enabledExtensions": ["yuto@yuto.os"],
+  "panel": {
+    "left": [],
+    "center": [],
+    "right": ["screenRecording", "screenSharing", "dwellClick", "a11y", "keyboard", "quickSettings", "dateMenu"]
+  }
+}

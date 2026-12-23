@@ -1,0 +1,2 @@
+# Globálne nástroje z npm patria človeku, nie systému: „npm install -g“ ich dá do ~/.local/bin a nežiada práva správcu.
+prefix=${HOME}/.local

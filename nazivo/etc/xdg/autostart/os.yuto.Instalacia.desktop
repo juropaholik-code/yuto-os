@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Installation
+Name[sk]=Inštalácia
+Comment=Installs YUTO OS on this computer
+Comment[sk]=Nainštaluje YUTO OS na tento počítač
+Exec=/usr/bin/yuto-nazivo
+Icon=os.yuto.Instalacia
+OnlyShowIn=YUTO;

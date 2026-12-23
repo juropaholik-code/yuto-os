@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper deleted="false">
+    <name>Hill</name>
+    <name xml:lang="sk">Kopec</name>
+    <filename>/usr/share/backgrounds/yuto/kopec-den.png</filename>
+    <filename-dark>/usr/share/backgrounds/yuto/kopec-noc.png</filename-dark>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#F8E9D3</pcolor>
+    <scolor>#1B1425</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Leaves</name>
+    <name xml:lang="sk">Lístie</name>
+    <filename>/usr/share/backgrounds/yuto/vzor-den.png</filename>
+    <filename-dark>/usr/share/backgrounds/yuto/vzor-noc.png</filename-dark>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#F8E9D3</pcolor>
+    <scolor>#1B1425</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Landscape</name>
+    <name xml:lang="sk">Krajina</name>
+    <filename>/usr/share/backgrounds/yuto/krajina-den.png</filename>
+    <filename-dark>/usr/share/backgrounds/yuto/krajina-noc.png</filename-dark>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#F8E9D3</pcolor>
+    <scolor>#1B1425</scolor>
+  </wallpaper>
+</wallpapers>

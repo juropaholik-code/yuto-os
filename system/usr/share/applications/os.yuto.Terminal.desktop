@@ -1,0 +1,30 @@
+[Desktop Entry]
+Type=Application
+Name=Terminal
+Name[sk]=Terminál
+GenericName=Terminal
+GenericName[sk]=Terminál
+Comment=Commands and Claude Code in tabs
+Comment[sk]=Príkazy a Claude Code v kartách
+Exec=yuto-terminal
+Icon=os.yuto.Terminal
+Categories=System;TerminalEmulator;
+Keywords=command;shell;bash;console;claude;prompt;terminal;
+Keywords[sk]=príkaz;shell;bash;konzola;claude;prompt;terminal;
+StartupNotify=true
+SingleMainWindow=false
+Actions=new-window;claude;
+X-TerminalArgExec=-e
+X-TerminalArgDir=--working-directory=
+X-TerminalArgTitle=--title=
+X-TerminalArgHold=--hold
+
+[Desktop Action new-window]
+Name=New Window
+Name[sk]=Nové okno
+Exec=yuto-terminal
+
+[Desktop Action claude]
+Name=Start Claude
+Name[sk]=Spustiť Claude
+Exec=yuto-terminal -e claude

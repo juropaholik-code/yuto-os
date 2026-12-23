@@ -1,0 +1,16 @@
+#!/usr/bin/python3 -I
+"""Len na testovanie okien v kontajneri: predstiera stavbu obrazu."""
+import json, os, sys, time
+S = "/var/lib/skuska/obrazy.json"
+try: o = json.load(open(S))
+except OSError: o = ["localhost/yuto-os:zaklad", *(f"localhost/yuto-os:v{i}" for i in (3, 4, 5))]
+def uloz(): os.makedirs(os.path.dirname(S), exist_ok=True); json.dump(o, open(S, "w"))
+a = sys.argv[1:]
+if a[:1] == ["images"]: print(json.dumps([{"Names": [x]} for x in o]))
+elif a[:1] == ["build"]:
+    k = ["FROM localhost/yuto-os:zaklad", "RUN dnf -y install hplip && dnf clean all", "RUN bootc container lint"]
+    for i, r in enumerate(k, 1):
+        print(f"STEP {i}/{len(k)}: {r}", flush=True)
+        for j in range(8): print(f"  balík {j + 1}/8  hplip-libs-3.25.{j}.x86_64", flush=True); time.sleep(.25)
+        if os.path.exists("/var/lib/skuska/zlyhaj") and i == 2: print("No match for argument: hplipp\nError: Unable to find a match: hplipp", flush=True); sys.exit(1)
+    o.append(a[a.index("-t") + 1]); uloz()

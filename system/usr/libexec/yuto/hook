@@ -1,0 +1,48 @@
+#!/usr/bin/python3 -IS
+"""Hook Claude Code: pošle udalosť službe YUTO OS. Keď služba nebeží, mlčí a Claude Code pracuje ako inokedy."""
+import json
+import os
+import socket
+import sys
+
+sys.path.insert(0, os.environ.get("YUTO_KOREN", "/usr/lib/yuto"))
+CAKA = {"PermissionRequest"}                    # tieto udalosti čakajú na rozhodnutie človeka
+
+def zmensi(x, n=2000, h=0):
+    """obsah súborov služba nepotrebuje"""
+    if isinstance(x, str): return x if len(x) <= n else x[:n] + "…"
+    if isinstance(x, list): return [zmensi(y, n, h + 1) for y in x[:20]] if h < 6 else []
+    if isinstance(x, dict): return {k: zmensi(v, n, h + 1) for k, v in list(x.items())[:40]} if h < 6 else {}
+    return x
+
+def main():
+    try: d = json.loads(sys.stdin.buffer.read())
+    except ValueError: return
+    if not isinstance(d, dict): return
+    e = d.get("hook_event_name")
+    if e == "PreToolUse" and d.get("tool_name") == "Bash" and isinstance(d.get("tool_input"), dict):
+        try: from yuto.strazca import NAVOD, chce_spravcu
+        except ImportError: chce_spravcu = lambda _: None
+        if chce_spravcu(d["tool_input"].get("command")):
+            print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": "deny", "permissionDecisionReason": NAVOD}}, ensure_ascii=False)); return
+    m = d.get("last_assistant_message")
+    if e == "Stop" and isinstance(m, str) and len(m) > 1900: d["last_assistant_message"] = m[:700] + "\n" + m[-1200:]      # začiatok má výsledok, koniec otázku
+    otazky = d.get("tool_input") if e == "PermissionRequest" and d.get("tool_name") == "AskUserQuestion" else None
+    d = zmensi(d, 20000 if e == "PermissionRequest" else 2000)
+    if otazky is not None: d["tool_input"] = otazky
+    if os.environ.get("YUTO_KARTA"): d["yuto_karta"] = os.environ["YUTO_KARTA"]
+    d["yuto_pid"] = os.getppid()
+    s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM); s.settimeout(.8)
+    try:
+        s.connect(os.path.join(os.environ.get("XDG_RUNTIME_DIR") or f"/run/user/{os.getuid()}", "yuto/hook.sock")); s.sendall(json.dumps(d, ensure_ascii=False).encode() + b"\n")
+        if e not in CAKA: return
+        s.settimeout(None); b = b""
+        while not b.endswith(b"\n"):
+            x = s.recv(65536)
+            if not x: break
+            b += x
+        if b.strip() not in (b"", b"{}"): sys.stdout.write(b.decode().strip())
+    except (OSError, ValueError): return
+    finally: s.close()
+
+main()

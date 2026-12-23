@@ -1,0 +1,55 @@
+# gnome-system-monitor: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Affinity helper failed"
+msgstr "Pomocník na pridelenie procesorov zlyhal"
+
+msgid "Kill helper failed"
+msgstr "Pomocník na ukončenie procesu zlyhal"
+
+msgid "Priority helper failed"
+msgstr "Pomocník na zmenu priority zlyhal"
+
+msgid "Stopping (pausing) processes can result in data loss, crashes, and system failures"
+msgstr "Pozastavenie procesov môže mať za následok stratu údajov, pády a zlyhania systému"
+
+msgid "Temporarily Stop %s?"
+msgstr "Dočasne pozastaviť %s?"
+
+msgid "Temporarily Stop Selected Process?"
+msgid_plural "Temporarily Stop %d Selected Processes?"
+msgstr[0] "Dočasne pozastaviť vybraný proces?"
+msgstr[1] "Dočasne pozastaviť %d vybrané procesy?"
+msgstr[2] "Dočasne pozastaviť %d vybraných procesov?"
+
+msgid "The GNOME Project"
+msgstr "Projekt GNOME"
+
+msgid "_End…"
+msgstr "_Ukončiť…"
+
+msgid "_Pause"
+msgstr "_Pozastaviť"
+
+msgid "_Pause…"
+msgstr "_Pozastaviť…"
+
+msgctxt "shortcuts dialog"
+msgid "Send Continue (Resume) Signal"
+msgstr "Odoslať signál na pokračovanie"
+
+msgctxt "shortcuts dialog"
+msgid "Send Kill (Force Stop) Signal"
+msgstr "Odoslať signál na vynútené ukončenie"
+
+msgctxt "shortcuts dialog"
+msgid "Send Stop (Pause) Signal"
+msgstr "Odoslať signál na pozastavenie"
+
+msgctxt "shortcuts dialog"
+msgid "Send Terminate (End Process) Signal"
+msgstr "Odoslať signál na ukončenie procesu"

@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=Yuto
+Comment=Drevo a papier
+Inherits=freedesktop
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo

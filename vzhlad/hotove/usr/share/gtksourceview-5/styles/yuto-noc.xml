@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<style-scheme id="yuto-noc" _name="Yuto night" version="1.0">
+  <author>YUTO OS</author>
+  <_description>Ink on paper</_description>
+  <metadata>
+    <property name="variant">dark</property>
+    <property name="light-variant">yuto</property>
+  </metadata>
+  <style name="text" foreground="#F3ECDF" background="#1F1926"/>
+  <style name="selection" background="#4D3A72"/>
+  <style name="cursor" foreground="#B795F2"/>
+  <style name="current-line" background="#2B2433"/>
+  <style name="line-numbers" foreground="#BBB0C6" background="#1F1926"/>
+  <style name="current-line-number" foreground="#F3ECDF" background="#2B2433" bold="true"/>
+  <style name="bracket-match" foreground="#CDB4F8" background="#3D2C5A" bold="true"/>
+  <style name="bracket-mismatch" foreground="#F0899B" background="#4A222C" bold="true"/>
+  <style name="search-match" foreground="#F2C776" background="#43351A"/>
+  <style name="right-margin" foreground="#BBB0C6" background="#443A50"/>
+  <style name="draw-spaces" foreground="#55495F"/>
+  <style name="background-pattern" background="#2B2433"/>
+  <style name="snippet-focus" background="#3D2C5A"/>
+  <style name="def:comment" foreground="#BBB0C6" italic="true"/>
+  <style name="def:string" foreground="#A9C585"/>
+  <style name="def:special-char" foreground="#8FD0CC"/>
+  <style name="def:number" foreground="#8DBEDD"/>
+  <style name="def:boolean" foreground="#8DBEDD" bold="true"/>
+  <style name="def:constant" foreground="#8DBEDD"/>
+  <style name="def:keyword" foreground="#CDB4F8" bold="true"/>
+  <style name="def:statement" foreground="#CDB4F8" bold="true"/>
+  <style name="def:type" foreground="#F2C776"/>
+  <style name="def:function" foreground="#F4AC8A"/>
+  <style name="def:builtin" foreground="#8FD0CC"/>
+  <style name="def:identifier" foreground="#F3ECDF"/>
+  <style name="def:preprocessor" foreground="#B795F2"/>
+  <style name="def:error" foreground="#F0899B" underline="single"/>
+  <style name="def:warning" foreground="#F2C776" underline="single"/>
+  <style name="def:note" foreground="#F2C776" bold="true"/>
+  <style name="def:heading" foreground="#CDB4F8" bold="true"/>
+  <style name="def:strong-emphasis" bold="true"/>
+  <style name="def:emphasis" italic="true"/>
+  <style name="def:link-text" foreground="#CDB4F8"/>
+  <style name="def:link-destination" foreground="#8DBEDD" underline="single"/>
+  <style name="def:inline-code" foreground="#F4AC8A" background="#2B2433"/>
+  <style name="def:list-marker" foreground="#F4AC8A" bold="true"/>
+  <style name="def:inserted" foreground="#A9C585" background="#303B25"/>
+  <style name="def:deleted" foreground="#F0899B" background="#4A222C"/>
+  <style name="diff:added-line" foreground="#A9C585" background="#303B25"/>
+  <style name="diff:removed-line" foreground="#F0899B" background="#4A222C"/>
+  <style name="xml:tags" foreground="#CDB4F8"/>
+  <style name="xml:attribute-name" foreground="#F4AC8A"/>
+  <style name="json:keyname" foreground="#CDB4F8"/>
+  <style name="css:keyword" foreground="#F4AC8A"/>
+</style-scheme>

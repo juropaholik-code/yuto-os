@@ -1,0 +1,5 @@
+#!/usr/bin/bash
+# Claude Code beží v skupine yuto-claude.slice, aby ho Pauza vedela celý zastaviť. Program sám je nezmenený.
+C=/usr/bin/claude; [ -x "$HOME/.local/bin/claude" ] && C=$HOME/.local/bin/claude
+if grep -q yuto-claude.slice /proc/self/cgroup 2>/dev/null || ! [ -S "${XDG_RUNTIME_DIR:-/x}/systemd/private" ]; then exec "$C" "$@"; fi
+exec systemd-run --user --scope --quiet --collect --slice=yuto-claude.slice --description="Claude Code" -- "$C" "$@"

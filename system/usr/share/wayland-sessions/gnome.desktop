@@ -1,0 +1,11 @@
+# Súbor sa musí volať gnome: tak sa volá prostredie, ktoré prihlasovacia obrazovka vyberie účtu bez vlastnej voľby, čiže každému novému.
+[Desktop Entry]
+Name=YUTO OS
+Comment=A desktop for two
+Comment[sk]=Prostredie pre dvoch
+Exec=gnome-session --session yuto
+TryExec=gnome-session
+Type=Application
+DesktopNames=YUTO;GNOME;
+X-GDM-SessionRegisters=true
+X-GDM-CanRunHeadless=true

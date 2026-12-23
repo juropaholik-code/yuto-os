@@ -1,0 +1,7 @@
+// na živom médiu niet hesla, ktorým by sa inštalátor, návrat Fedory alebo zmena jazyka dali potvrdiť
+polkit.addRule(function(action, subject) {
+    if (!subject.local || subject.user !== 'liveuser') return undefined;
+    if (action.id.indexOf('org.fedoraproject.pkexec.liveinst') === 0) return 'yes';
+    if (action.id === 'org.freedesktop.policykit.exec' && ['/usr/libexec/yuto/fedora', '/usr/libexec/yuto/rec'].indexOf(action.lookup('program')) >= 0) return 'yes';
+    return undefined;
+});

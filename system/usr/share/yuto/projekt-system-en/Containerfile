@@ -1,0 +1,9 @@
+# The recipe of your system. Every RUN line adds or changes something, from top to bottom.
+# This command builds a new version from it: yuto build "what changed"
+FROM localhost/yuto-os:zaklad
+
+# Example: programs from Fedora
+# RUN dnf -y install gimp hplip && dnf clean all
+
+# Final check; it warns about mistakes that could keep the system from starting
+RUN bootc container lint

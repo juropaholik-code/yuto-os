@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="os.yuto.Shell" path="/os/yuto/shell/">
+    <key name="zadanie" type="as"><default>['&lt;Super&gt;space']</default><summary>Otvorí Zadanie</summary></key>
+    <key name="pauza" type="as"><default>['&lt;Super&gt;Escape']</default><summary>Zastaví alebo pustí všetko, čo Claude robí</summary></key>
+    <key name="na-tahu" type="as"><default>['&lt;Super&gt;t']</default><summary>Otvorí panel Na ťahu</summary></key>
+    <key name="zvuky" type="b"><default>true</default><summary>Zvuky, keď Claude čaká alebo skončí</summary></key>
+    <key name="dok" type="s"><choices><choice value="uhyba"/><choice value="vzdy"/><choice value="skryty"/></choices><default>'uhyba'</default><summary>Kedy je dok vidno: uhýba oknám, stále, alebo len pri spodnom okraji</summary></key>
+  </schema>
+</schemalist>

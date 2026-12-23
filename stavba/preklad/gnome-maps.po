@@ -1,0 +1,172 @@
+# gnome-maps: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Add"
+msgstr "Pridať"
+
+msgid "All"
+msgstr "Všetko"
+
+msgid "Area is too large"
+msgstr "Oblasť je príliš veľká"
+
+msgid "Arrival information provided by Transitous"
+msgstr "Informácie o príchodoch poskytuje Transitous"
+
+msgid "Arrivals"
+msgstr "Príchody"
+
+msgid "Buses"
+msgstr "Autobusy"
+
+msgid "Delete Download"
+msgstr "Odstrániť stiahnutú oblasť"
+
+msgid "Departure gate changed"
+msgstr "Zmena odletovej brány"
+
+msgid "Departure information provided by Transitous"
+msgstr "Informácie o odchodoch poskytuje Transitous"
+
+msgid "Departure quay changed"
+msgstr "Zmena móla odchodu"
+
+msgid "Departure stop position changed"
+msgstr "Zmena stanovišťa odchodu"
+
+msgid "Departure track changed"
+msgstr "Zmena koľaje odchodu"
+
+msgid "Departures"
+msgstr "Odchody"
+
+msgid "Download"
+msgstr "Stiahnuť"
+
+msgid "Download maps for offline use.\n\nDownloaded areas can be viewed when no internet connection is available. Not all features are available offline."
+msgstr "Stiahnite si mapy na použitie bez pripojenia.\n\nStiahnuté oblasti si prezriete aj bez internetu. Niektoré funkcie bez pripojenia nefungujú."
+
+msgid "Downloaded Areas"
+msgstr "Stiahnuté oblasti"
+
+msgid "Downloads"
+msgstr "Stiahnuté"
+
+msgid "Estimated size: %s"
+msgstr "Odhadovaná veľkosť: %s"
+
+msgid "Failed to estimate size"
+msgstr "Veľkosť sa nepodarilo odhadnúť"
+
+msgid "Ferries"
+msgstr "Trajekty"
+
+msgid "Flights"
+msgstr "Lety"
+
+msgid "Funicular"
+msgstr "Pozemná lanovka"
+
+msgid "Gate %s"
+msgstr "Brána %s"
+
+msgid "Gondola"
+msgstr "Kabínková lanovka"
+
+msgid "Hide information"
+msgstr "Skryť informácie"
+
+msgid "Imperial"
+msgstr "Imperiálne"
+
+msgid "Information"
+msgstr "Informácie"
+
+msgid "Map #%s"
+msgstr "Mapa č. %s"
+
+msgid "Map View"
+msgstr "Zobrazenie mapy"
+
+msgid "Measurement system"
+msgstr "Sústava jednotiek"
+
+msgid "Measurements"
+msgstr "Jednotky"
+
+msgid "Metered network — automatic downloads paused"
+msgstr "Meraná sieť, automatické sťahovanie je pozastavené"
+
+msgid "Metric"
+msgstr "Metrické"
+
+msgid "No Downloads"
+msgstr "Nič nie je stiahnuté"
+
+msgid "No Starred Places"
+msgstr "Žiadne obľúbené miesta"
+
+msgid "No arrivals found"
+msgstr "Nenašli sa žiadne príchody"
+
+msgid "No departures found"
+msgstr "Nenašli sa žiadne odchody"
+
+msgid "Power Saver enabled and metered network — automatic downloads paused"
+msgstr "Šetrenie energie a meraná sieť, automatické sťahovanie je pozastavené"
+
+msgid "Power Saver enabled — automatic downloads paused"
+msgstr "Šetrenie energie, automatické sťahovanie je pozastavené"
+
+msgid "Preferences"
+msgstr "Nastavenia"
+
+msgid "Quay %s"
+msgstr "Mólo %s"
+
+msgid "Remove"
+msgstr "Odstrániť"
+
+msgid "Remove download?"
+msgstr "Odstrániť stiahnutú oblasť?"
+
+msgid "Resume"
+msgstr "Pokračovať"
+
+msgid "Select Download Area"
+msgstr "Výber oblasti na stiahnutie"
+
+msgid "Show information"
+msgstr "Zobraziť informácie"
+
+msgid "Star places to get them listed here"
+msgstr "Označte si miesta hviezdičkou a zobrazia sa tu"
+
+msgid "Starred Places"
+msgstr "Obľúbené miesta"
+
+msgid "Subway"
+msgstr "Metro"
+
+msgid "System Default"
+msgstr "Podľa systému"
+
+msgid "Track %s"
+msgstr "Koľaj %s"
+
+msgid "Trains"
+msgstr "Vlaky"
+
+msgid "Trams"
+msgstr "Električky"
+
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "Zobraziť nastavenia"
+
+msgid "“%s” unstarred"
+msgstr "Miesto „%s“ už nie je medzi obľúbenými"

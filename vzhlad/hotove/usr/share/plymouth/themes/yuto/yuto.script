@@ -1,0 +1,108 @@
+// YUTO OS: semienko, tvoj list, druhý list, spolu
+Window.SetBackgroundTopColor(0.106, 0.078, 0.133);
+Window.SetBackgroundBottomColor(0.106, 0.078, 0.133);
+
+if (!global.jazyk) global.jazyk = "";
+rezim = Plymouth.GetMode();
+opacne = 0;
+if (rezim == "shutdown" || rezim == "reboot") opacne = 1;
+aktualizuje = 0;
+if (rezim == "updates" || rezim == "system-upgrade" || rezim == "firmware-upgrade") aktualizuje = 1;
+
+obraz = Sprite(); obraz.SetZ(10);
+nazov = Sprite(); nazov.SetZ(10); nazov.SetOpacity(opacne);
+pole = Sprite(); pole.SetZ(20); pole.SetOpacity(0);
+popis = Sprite(); popis.SetZ(20); popis.SetOpacity(0);
+omyl = Sprite(); omyl.SetZ(20); omyl.SetOpacity(0);
+caps = Sprite(); caps.SetZ(20); caps.SetOpacity(0);
+otazka = Sprite(); otazka.SetZ(21);
+sprava = Sprite(); sprava.SetZ(20);
+pruh = Sprite(); pruh.SetZ(20);
+pruh2 = Sprite(); pruh2.SetZ(21);
+
+// Rozlíšenie sa počas štartu mení, keď sa obrazovky ujme ovládač grafiky. Vtedy sa všetko preráta znova.
+global.v = 0; global.pocet = 0; global.znakov = 0; bodka[0] = 0;
+global.pyta = 0; global.odoslane = 0; global.zle = 0; global.minula = "";
+fun na_stred(co, sirka_obrazu, y) { co.SetX(x0 + sirka / 2 - sirka_obrazu / 2); co.SetY(y); }
+fun rozloz() {
+  global.sirka = Window.GetWidth(); global.vyska = Window.GetHeight(); global.x0 = Window.GetX(); global.y0 = Window.GetY();
+  global.py = y0 + vyska * 0.72;
+  // veľkosť podľa obrazovky, na 1080 riadkoch 216 bodov
+  nova = Math.Int(vyska * 0.20); if (nova < 120) nova = 120;
+  if (nova != v) {
+    global.v = nova; global.s = Math.Int(v * 348 / 336);
+    for (i = 0; i < 56; i++) global.rast[i] = Image("rast-" + i + ".png").Scale(s, v);
+    if (!opacne) for (i = 0; i < 64; i++) global.kyv[i] = Image("kyv-" + i + ".png").Scale(s, v);
+    n = Image("nazov.png"); nv = Math.Int(v * 0.20); global.ns = Math.Int(n.GetWidth() * nv / n.GetHeight()); nazov.SetImage(n.Scale(ns, nv));
+    po = Image("pole.png"); nv = Math.Int(v * 0.25); if (nv < 40) nv = 40; global.pv = nv; global.ps = Math.Int(po.GetWidth() * pv / po.GetHeight()); pole.SetImage(po.Scale(ps, pv));
+    he = Image("heslo" + jazyk + ".png"); global.hv = Math.Int(pv * 0.56); global.hs = Math.Int(he.GetWidth() * hv / he.GetHeight()); popis.SetImage(he.Scale(hs, hv));
+    he = Image("zle" + jazyk + ".png"); global.os = Math.Int(he.GetWidth() * hv / he.GetHeight()); omyl.SetImage(he.Scale(os, hv));
+    he = Image("caps" + jazyk + ".png"); global.cs = Math.Int(he.GetWidth() * hv / he.GetHeight()); caps.SetImage(he.Scale(cs, hv));
+    global.bv = Math.Int(pv * 0.22); global.bod = Image("bodka.png").Scale(bv, bv);
+    for (i = 0; i < pocet; i++) if (bodka[i]) bodka[i].SetImage(bod);
+  }
+  na_stred(obraz, s, y0 + vyska * 0.40 - v / 2);
+  na_stred(nazov, ns, y0 + vyska * 0.40 + v / 2 + v * 0.16);
+  na_stred(pole, ps, py); na_stred(popis, hs, py - hv * 1.5); na_stred(omyl, os, py - hv * 1.5); na_stred(caps, cs, py + pv + hv * 0.5);
+  if (aktualizuje) {
+    global.dr = Math.Int(sirka * 0.18); nova = Math.Int(dr * 12 / 640); if (nova < 5) nova = 5; global.dl = nova;
+    pruh.SetImage(Image("pruh.png").Scale(dr, dl)); na_stred(pruh, dr, py); na_stred(pruh2, dr, py);
+  }
+}
+rozloz();
+
+krok = 0;
+fun obnov() {
+  if (Window.GetWidth() > 0 && (Window.GetWidth() != sirka || Window.GetHeight() != vyska)) { rozloz(); bodky(znakov); }
+  krok++;
+  if (pyta && Plymouth.GetCapslockState()) caps.SetOpacity(1); else caps.SetOpacity(0);
+  f = Math.Int(krok / 2);
+  if (opacne) {
+    i = 56 - 1 - f; if (i < 0) i = 0;
+    obraz.SetImage(rast[i]);
+    p = 1 - krok / 40; if (p < 0) p = 0; nazov.SetOpacity(p);
+  } else if (f < 56) {
+    obraz.SetImage(rast[f]);
+    p = (f - 56 * 0.72) / (56 * 0.28); if (p < 0) p = 0; nazov.SetOpacity(p);
+  } else {
+    nazov.SetOpacity(1);
+    k = f - 56; k = k - 64 * Math.Int(k / 64);
+    obraz.SetImage(kyv[k]);
+  }
+}
+Plymouth.SetRefreshFunction(obnov);
+
+// heslo k zašifrovanému disku
+fun bodky(n) {
+  global.znakov = n;
+  max = Math.Int(ps / (bv * 1.7)) - 2; if (n > max) n = max;
+  for (i = 0; i < n; i++) {
+    if (!bodka[i]) { global.bodka[i] = Sprite(bod); bodka[i].SetZ(21); }
+    bodka[i].SetX(x0 + sirka / 2 - (n * bv * 1.7) / 2 + i * bv * 1.7 + bv * 0.35); bodka[i].SetY(py + pv / 2 - bv / 2); bodka[i].SetOpacity(1);
+  }
+  for (i = n; i < global.pocet; i++) if (bodka[i]) bodka[i].SetOpacity(0);
+  if (n > global.pocet) global.pocet = n;
+}
+// keď sa po odoslaní pýta znova na to isté, heslo nesedelo; veta ostane, kým človek nezačne písať
+fun na_heslo(vyzva, n) {
+  if (odoslane && vyzva == minula) global.zle = 1;
+  if (n > 0) global.zle = 0;
+  global.odoslane = 0; global.minula = vyzva; global.pyta = 1;
+  pole.SetOpacity(1); popis.SetOpacity(1 - zle); omyl.SetOpacity(zle); bodky(n);
+}
+fun na_bezne() { if (pyta) global.odoslane = 1; global.pyta = 0; pole.SetOpacity(0); popis.SetOpacity(0); omyl.SetOpacity(0); bodky(0); otazka.SetOpacity(0); }
+fun na_otazku(vyzva, odpoved) { pole.SetOpacity(1); t = Image.Text(vyzva + "  " + odpoved, 0.95, 0.93, 0.87); otazka.SetImage(t); na_stred(otazka, t.GetWidth(), py + pv / 2 - t.GetHeight() / 2); otazka.SetOpacity(1); }
+Plymouth.SetDisplayPasswordFunction(na_heslo);
+Plymouth.SetDisplayNormalFunction(na_bezne);
+Plymouth.SetDisplayQuestionFunction(na_otazku);
+
+// správy a priebeh dlhej práce
+fun na_spravu(t) { m = Image.Text(t, 0.73, 0.69, 0.78); sprava.SetImage(m); na_stred(sprava, m.GetWidth(), y0 + vyska * 0.90); }
+fun skry_spravu(t) { sprava.SetImage(Image.Text("", 0, 0, 0)); }
+Plymouth.SetMessageFunction(na_spravu);
+Plymouth.SetHideMessageFunction(skry_spravu);
+if (aktualizuje) {
+  plny = Image("pruh-plny.png");
+  fun na_aktualizaciu(p) { w = Math.Int(dr * p / 100); if (w < 1) w = 1; pruh2.SetImage(plny.Scale(w, dl)); }
+  Plymouth.SetSystemUpdateFunction(na_aktualizaciu);
+}

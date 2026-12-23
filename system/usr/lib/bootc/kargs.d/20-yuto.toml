@@ -1,0 +1,2 @@
+# Pri štarte len obrázok, žiadny výpis.
+kargs = ["rhgb", "quiet", "vt.global_cursor_default=0", "plymouth.ignore-serial-consoles"]

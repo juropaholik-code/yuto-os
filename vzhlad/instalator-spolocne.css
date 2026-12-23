@@ -1,0 +1,18 @@
+/* Inštalátor YUTO OS. Farby sú z toho istého zdroja ako celý systém: vzhlad/farby.py */
+:root, html.pf-v6-theme-dark {
+  --pf-t--global--font--family--body: "Atkinson Hyperlegible Next", sans-serif; --pf-t--global--font--family--heading: "Atkinson Hyperlegible Next", sans-serif; --pf-t--global--font--family--mono: "Atkinson Hyperlegible Mono", monospace;
+  --pf-t--global--border--radius--small: 10px; --pf-t--global--border--radius--medium: 18px; --pf-t--global--border--radius--action--default: 12px;
+}
+body { font-family: "Atkinson Hyperlegible Next", sans-serif; }
+.logo { background-image: url("logo.svg"); background-position: center; filter: none !important; mix-blend-mode: normal !important; }
+h1, h2.pf-v6-c-title, .pf-v6-c-empty-state__title-text { font-family: "Playfair Display", serif; font-weight: 500; letter-spacing: 0; }
+h2.pf-v6-c-title { font-size: 1.9rem; line-height: 1.3; }
+.pf-v6-c-button { font-weight: 700; }
+.pf-v6-c-button { --pf-v6-c-button--BorderRadius: 12px; }
+/* hlavička ráta s tmavým pásom Fedory a text má napevno biely */
+.logo ~ .pf-v6-c-content, .logo ~ .pf-v6-c-content h1 { color: var(--pf-t--global--text--color--regular); }
+.logo ~ .pf-v6-c-content h1 { font-size: 1.4rem; }
+/* hlásenie chýb vedie k Fedore, tá za tento systém nemôže */
+#about-modal-dropdown-item-report, .feedback-section { display: none; }
+/* technický priebeh kopírovania je len po anglicky; že sa pracuje, hovorí koliesko a zvýraznený krok */
+.pf-v6-c-progress-stepper__step-description { display: none; }

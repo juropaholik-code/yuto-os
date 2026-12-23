@@ -1,0 +1,81 @@
+# libnma: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "%s _certificate"
+msgstr "_Certifikát %s"
+
+msgid "%s certificate _password"
+msgstr "_Heslo certifikátu %s"
+
+msgid "%s key _password"
+msgstr "_Heslo kľúča %s"
+
+msgid "%s private _key"
+msgstr "Súkromný _kľúč %s"
+
+msgid "A connection will now be made to your mobile broadband provider using the settings you selected. If the connection fails or you cannot access network resources, double-check your settings. To modify your mobile broadband connection settings, choose “Network Connections” from the System → Preferences menu."
+msgstr "Teraz sa podľa zvolených nastavení vytvorí pripojenie k vášmu mobilnému operátorovi. Ak zlyhá alebo sa nedostanete k sieti, skontrolujte svoje nastavenia. Nastavenia mobilného pripojenia zmeníte v ponuke Systém → Nastavenia → „Sieťové pripojenia“."
+
+msgid "Choose a %s Certificate"
+msgstr "Výber certifikátu %s"
+
+msgid "Choose a key for %s Certificate"
+msgstr "Výber kľúča pre certifikát %s"
+
+msgid "Enter %s PIN"
+msgstr "Zadajte PIN pre %s"
+
+msgid "Error opening a session: "
+msgstr "Chyba pri otváraní relácie: "
+
+msgid "I can’t find my provider and I wish to set up the connection _manually:"
+msgstr "Svojho operátora neviem nájsť a pripojenie chcem nastaviť _ručne:"
+
+msgid "Issued By"
+msgstr "Vydal"
+
+msgid "Key in %s"
+msgstr "Kľúč v %s"
+
+msgid "No key set"
+msgstr "Nie je nastavený žiadny kľúč"
+
+msgid "Password"
+msgstr "Heslo"
+
+msgid "Scan with your phone or <a href=\"nma:print\">Print</a>"
+msgstr "Naskenujte telefónom alebo <a href=\"nma:print\">vytlačte</a>"
+
+msgid "Select"
+msgstr "Vybrať"
+
+msgid "Suffix of the server certificate name."
+msgstr "Prípona názvu certifikátu servera."
+
+msgid "WPA3 Personal"
+msgstr "Osobné WPA3"
+
+msgid "_Unlock token"
+msgstr "_Odomknúť token"
+
+msgid "missing EAP client Private Key passphrase"
+msgstr "chýba heslo k súkromnému kľúču klienta EAP"
+
+msgid "missing password"
+msgstr "chýba heslo"
+
+msgid "no CA certificate selected"
+msgstr "nie je vybraný žiadny certifikát CA"
+
+msgid "selected CA certificate file does not exist"
+msgstr "vybraný súbor s certifikátom CA neexistuje"
+
+msgid "selected key file does not exist"
+msgstr "vybraný súbor s kľúčom neexistuje"
+
+msgid "selected user certificate file does not exist"
+msgstr "vybraný súbor s certifikátom používateľa neexistuje"

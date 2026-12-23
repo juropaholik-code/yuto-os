@@ -1,0 +1,8 @@
+[Unit]
+Description=YUTO OS: vzhľad prvého nastavenia
+# kým sa okno otvorí, vzhľad už musí byť na mieste
+Before=gnome-initial-setup.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/yuto/oblec

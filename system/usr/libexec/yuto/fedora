@@ -1,0 +1,3 @@
+#!/usr/bin/bash
+# Výmena Fedory za YUTO OS a cesta späť; živé médium ho volá ako správca cez pkexec.
+exec /usr/bin/python3 -I /usr/lib/yuto/yuto/fedora.py "$@"

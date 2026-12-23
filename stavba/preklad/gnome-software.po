@@ -1,0 +1,254 @@
+# Softvér: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "App Settings &amp; Data"
+msgstr "Nastavenia a údaje aplikácie"
+
+msgid "Can access microphones and play audio"
+msgstr "Môže používať mikrofóny a prehrávať zvuk"
+
+msgid "Can access some specific non-portal services"
+msgstr "Môže používať niektoré konkrétne služby mimo portálov"
+
+msgid "Can listen using microphones and play audio without asking permission"
+msgstr "Môže počúvať cez mikrofóny a prehrávať zvuk bez opýtania"
+
+msgid "Can own the non-portal service"
+msgstr "Môže vlastniť službu mimo portálov"
+
+msgid "Can request data from non-portal session services"
+msgstr "Môže si vyžiadať údaje zo služieb relácie mimo portálov"
+
+msgid "Can request data from non-portal system services"
+msgstr "Môže si vyžiadať údaje zo systémových služieb mimo portálov"
+
+msgid "Can see the non-portal service"
+msgstr "Môže vidieť službu mimo portálov"
+
+msgid "Can talk to the non-portal service"
+msgstr "Môže komunikovať so službou mimo portálov"
+
+msgid "Cancel Upgrade"
+msgstr "Zrušiť aktualizáciu"
+
+msgid "Cannot access non-portal session or system services at all"
+msgstr "Nemá žiadny prístup k službám relácie ani systému mimo portálov"
+
+msgid "Copy Details"
+msgstr "Skopírovať podrobnosti"
+
+msgid "Copyright © 2016–%d GNOME Software contributors"
+msgstr "Copyright © 2016 – %d Prispievatelia do aplikácie GNOME Softvér"
+
+msgid "Could Not Check for Updates Recently"
+msgstr "Aktualizácie sa dlhšie nepodarilo skontrolovať"
+
+msgid "Could not communicate with ratings server"
+msgstr "So serverom hodnotení sa nepodarilo spojiť"
+
+msgid "Details copied to clipboard"
+msgstr "Podrobnosti sú skopírované do schránky"
+
+msgid "Do you want to import key %s?"
+msgstr "Chcete importovať kľúč %s?"
+
+msgid "Download failed"
+msgstr "Sťahovanie zlyhalo"
+
+msgid "Downloads subfolder %s"
+msgstr "Podpriečinok %s v priečinku stiahnutých súborov"
+
+msgid "Driver indicates that it supports the current system"
+msgstr "Ovládač udáva, že podporuje tento systém"
+
+msgid "Error Details"
+msgstr "Podrobnosti o chybe"
+
+msgid "Fingerprint: %s"
+msgstr "Odtlačok: %s"
+
+msgid "From: %s"
+msgstr "Zdroj: %s"
+
+msgid "Installed"
+msgstr "Nainštalované"
+
+msgid "Invalid ratings data received from server"
+msgstr "Server poslal neplatné údaje o hodnotení"
+
+msgid "Invalid review response received from server"
+msgstr "Server poslal neplatnú odpoveď na recenziu"
+
+msgid "It will not be possible to use %s after removal. It has not saved any app data or settings to disk."
+msgstr "Po odstránení sa aplikácia %s nebude dať používať. Na disk si neuložila žiadne údaje ani nastavenia."
+
+msgid "Key user: %s"
+msgstr "Používateľ kľúča: %s"
+
+msgid "Microphone Access and Audio Playback"
+msgstr "Prístup k mikrofónu a prehrávanie zvuku"
+
+msgid "No Service Access"
+msgstr "Žiadny prístup k službám"
+
+msgid "Release notes"
+msgstr "Poznámky k vydaniu"
+
+msgid "Review submitted successfully"
+msgstr "Recenzia je odoslaná"
+
+msgid "Show the updates page and start checking for available updates"
+msgstr "Zobrazí stránku aktualizácií a začne ich vyhľadávať"
+
+msgid "Software Install (firmware)"
+msgstr "Inštalácia softvéru (firmvér)"
+
+msgid "Software Install (flatpak)"
+msgstr "Inštalácia softvéru (flatpak)"
+
+msgid "Software Install (packages)"
+msgstr "Inštalácia softvéru (balíky)"
+
+msgid "Software could not load the URL ‘%s’, as it’s not in a format supported by this system."
+msgstr "Adresu „%s“ sa nepodarilo načítať, tento systém jej formát nepodporuje."
+
+msgid "Software could not load the URL ‘%s’."
+msgstr "Adresu „%s“ sa nepodarilo načítať."
+
+msgid "Software could not load the file ‘%s’, as it’s not in a format supported by this system."
+msgstr "Súbor „%s“ sa nepodarilo načítať, tento systém jeho formát nepodporuje."
+
+msgid "Software could not load the file ‘%s’."
+msgstr "Súbor „%s“ sa nepodarilo načítať."
+
+msgid "Software should be run as a non-root user. Exiting…"
+msgstr "Aplikácia Softvér sa má spúšťať ako bežný používateľ, nie ako root. Ukončuje sa…"
+
+msgid "System"
+msgstr "Systém"
+
+msgid "Today"
+msgstr "Dnes"
+
+msgid "Unable to change Fedora third party repositories configuration"
+msgstr "Nastavenie repozitárov tretích strán pre Fedoru sa nepodarilo zmeniť"
+
+msgid "Unable to disable repository"
+msgstr "Repozitár sa nepodarilo vypnúť"
+
+msgid "Unable to enable repository"
+msgstr "Repozitár sa nepodarilo zapnúť"
+
+msgid "Unable to install repository"
+msgstr "Repozitár sa nepodarilo nainštalovať"
+
+msgid "Unable to load Fedora third party repositories"
+msgstr "Repozitáre tretích strán pre Fedoru sa nepodarilo načítať"
+
+msgid "Unable to load repositories"
+msgstr "Repozitáre sa nepodarilo načítať"
+
+msgid "Unable to look up related apps"
+msgstr "Súvisiace aplikácie sa nepodarilo vyhľadať"
+
+msgid "Unable to remove repository"
+msgstr "Repozitár sa nepodarilo odstrániť"
+
+msgid "Updates may have been paused due to being on a metered network, power saver mode, or game mode"
+msgstr "Aktualizácie mohla pozastaviť meraná sieť, šetrenie energie alebo herný režim"
+
+msgid "Use the %s Service"
+msgstr "Používa službu %s"
+
+msgid "Use the %s Session Service"
+msgstr "Používa službu relácie %s"
+
+msgid "Use the %s System Service"
+msgstr "Používa systémovú službu %s"
+
+msgid "Uses non-portal session services"
+msgstr "Používa služby relácie mimo portálov"
+
+msgid "Uses non-portal system services"
+msgstr "Používa systémové služby mimo portálov"
+
+msgid "Yesterday"
+msgstr "Včera"
+
+msgid "Your review"
+msgstr "Vaša recenzia"
+
+msgid "_About Software"
+msgstr "_O aplikácii Softvér"
+
+msgid "_Import Key"
+msgstr "_Importovať kľúč"
+
+msgid "_Password"
+msgstr "_Heslo"
+
+msgid "_Show Review"
+msgstr "_Zobraziť recenziu"
+
+msgid "_User"
+msgstr "_Používateľ"
+
+msgctxt "shortcut window"
+msgid "Check for Updates"
+msgstr "Skontrolovať aktualizácie"
+
+msgctxt "shortcut window"
+msgid "Close Main Window"
+msgstr "Zavrieť hlavné okno"
+
+msgctxt "shortcut window"
+msgid "Help"
+msgstr "Pomocník"
+
+msgctxt "shortcut window"
+msgid "Navigate to Explore Page"
+msgstr "Prejsť na stránku Objavujte"
+
+msgctxt "shortcut window"
+msgid "Navigate to Installed Page"
+msgstr "Prejsť na stránku s nainštalovanými"
+
+msgctxt "shortcut window"
+msgid "Navigate to Updates Page"
+msgstr "Prejsť na stránku s aktualizáciami"
+
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Navigácia"
+
+msgctxt "shortcut window"
+msgid "Open Keyboard Shortcuts"
+msgstr "Otvoriť klávesové skratky"
+
+msgctxt "shortcut window"
+msgid "Open Main Menu"
+msgstr "Otvoriť hlavnú ponuku"
+
+msgctxt "shortcut window"
+msgid "Open Preferences"
+msgstr "Otvoriť predvoľby"
+
+msgctxt "shortcut window"
+msgid "Open Search Bar"
+msgstr "Otvoriť vyhľadávanie"
+
+msgctxt "shortcut window"
+msgid "Open Software Repositories"
+msgstr "Otvoriť softvérové repozitáre"
+
+msgctxt "shortcut window"
+msgid "Updates Page"
+msgstr "Stránka s aktualizáciami"
+
+msgctxt "shortcut window"
+msgid "Windows"
+msgstr "Okná"

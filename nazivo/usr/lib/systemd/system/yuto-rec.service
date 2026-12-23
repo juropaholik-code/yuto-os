@@ -1,0 +1,14 @@
+[Unit]
+Description=YUTO OS: angličtina vybraná v ponuke pri štarte z USB kľúča
+DefaultDependencies=no
+ConditionKernelCommandLine=locale.LANG=en_US.UTF-8
+After=local-fs.target
+Before=sysinit.target systemd-localed.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/libexec/yuto/rec en
+
+[Install]
+WantedBy=sysinit.target

@@ -1,0 +1,42 @@
+# baobab: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgctxt "shortcuts dialog"
+msgid "General"
+msgstr "Všeobecné"
+
+msgctxt "shortcuts dialog"
+msgid "Open Main Menu"
+msgstr "Otvoriť hlavnú ponuku"
+
+msgctxt "shortcuts dialog"
+msgid "Quit"
+msgstr "Ukončiť"
+
+msgctxt "shortcuts dialog"
+msgid "Rescan Current Location"
+msgstr "Znovu analyzovať aktuálne umiestnenie"
+
+msgctxt "shortcuts dialog"
+msgid "Scan Folder"
+msgstr "Analyzovať priečinok"
+
+msgctxt "shortcuts dialog"
+msgid "Scanning"
+msgstr "Analýza"
+
+msgctxt "shortcuts dialog"
+msgid "Show Help"
+msgstr "Zobraziť pomocníka"
+
+msgctxt "shortcuts dialog"
+msgid "Show Keyboard Shortcuts"
+msgstr "Zobraziť klávesové skratky"
+
+msgctxt "shortcuts dialog"
+msgid "Show Preferences"
+msgstr "Zobraziť predvoľby"

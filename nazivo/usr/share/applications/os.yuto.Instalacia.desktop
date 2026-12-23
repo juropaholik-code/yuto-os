@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Installation
+Name[sk]=Inštalácia
+Comment=Installs YUTO OS on this computer
+Comment[sk]=Nainštaluje YUTO OS na tento počítač
+Exec=yuto-nazivo
+Icon=os.yuto.Instalacia
+Categories=System;
+Keywords=install;disk;usb;
+Keywords[sk]=inštalovať;disk;usb;
+StartupNotify=true

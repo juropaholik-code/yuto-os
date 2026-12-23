@@ -1,0 +1,90 @@
+# Predvolené nastavenia YUTO OS. Človek si ich môže zmeniť v Nastaveniach ako vždy.
+[org.gnome.desktop.interface]
+gtk-theme='Yuto'
+icon-theme='Yuto'
+cursor-theme='Yuto'
+font-name='Atkinson Hyperlegible Next 11'
+document-font-name='Atkinson Hyperlegible Next 11'
+monospace-font-name='Atkinson Hyperlegible Mono 11'
+accent-color='purple'
+avatar-directories=['/usr/share/yuto/avatary']
+enable-hot-corners=false
+
+[org.gnome.desktop.wm.preferences]
+button-layout='appmenu:minimize,close'
+titlebar-font='Atkinson Hyperlegible Next Bold 11'
+num-workspaces=1
+
+[org.gnome.mutter]
+dynamic-workspaces=false
+workspaces-only-on-primary=true
+attach-modal-dialogs=true
+edge-tiling=true
+center-new-windows=true
+
+[org.gnome.mutter:YUTO]
+dynamic-workspaces=false
+workspaces-only-on-primary=true
+attach-modal-dialogs=true
+edge-tiling=true
+focus-change-on-pointer-rest=true
+
+[org.gnome.mutter.wayland.keybindings]
+restore-shortcuts=['<Super><Control>Escape']
+
+[org.gnome.desktop.wm.keybindings]
+switch-input-source=['<Super><Shift>space', 'XF86Keyboard']
+switch-input-source-backward=[]
+
+[org.gnome.desktop.background]
+picture-uri='file:///usr/share/backgrounds/yuto/kopec-den.png'
+picture-uri-dark='file:///usr/share/backgrounds/yuto/kopec-noc.png'
+picture-options='zoom'
+primary-color='#F7E3BE'
+secondary-color='#1B1425'
+
+[org.gnome.desktop.screensaver]
+picture-uri='file:///usr/share/backgrounds/yuto/kopec-noc.png'
+picture-options='zoom'
+primary-color='#1B1425'
+secondary-color='#1B1425'
+
+[org.gnome.desktop.sound]
+theme-name='Yuto'
+event-sounds=true
+
+[org.gnome.gnome-system-monitor]
+cpu-colors=[(uint32 0, '#7E4FB0'), (1, '#EDB54C'), (2, '#4D84AC'), (3, '#6D8B4B'), (4, '#DB7F90'), (5, '#B795F2'), (6, '#C98B2B'), (7, '#8DBEDD'), (8, '#8FAA66'), (9, '#A6485F'), (10, '#8C839D'), (11, '#9A6FD0'), (12, '#F0CD86'), (13, '#2A8A90'), (14, '#BDD09A'), (15, '#CFBF9F')]
+mem-color='#7E4FB0'
+swap-color='#6D8B4B'
+net-in-color='#4D84AC'
+net-out-color='#C98B2B'
+disk-read-color='#4D84AC'
+disk-write-color='#C98B2B'
+
+[org.gnome.desktop.peripherals.touchpad]
+tap-to-click=true
+
+[org.gnome.shell]
+favorite-apps=['org.gnome.Nautilus.desktop', 'os.yuto.Terminal.desktop', 'org.mozilla.firefox.desktop', 'org.gnome.TextEditor.desktop', 'org.gnome.Loupe.desktop', 'org.gnome.Music.desktop', 'org.gnome.Software.desktop', 'org.gnome.Settings.desktop']
+welcome-dialog-last-shown-version='99'
+# režim yuto si prostredie zapína sám, no na zamknutej obrazovke platí iný režim a tam ho drží toto
+enabled-extensions=['yuto@yuto.os']
+
+# len prihlasovacia obrazovka
+[org.gnome.shell:GNOME-Greeter]
+enabled-extensions=['prihlasenie@yuto.os']
+
+[org.gnome.login-screen]
+logo='/usr/share/pixmaps/yuto-prihlasenie.svg'
+enable-smartcard-authentication=false
+
+[org.gnome.software]
+packaging-format-preference=['flatpak:flathub', 'flatpak:fedora']
+first-run=false
+
+[org.gnome.nautilus.preferences]
+show-create-link=true
+
+[org.gnome.TextEditor]
+style-scheme='yuto'

@@ -1,0 +1,282 @@
+# žiadosti o heslo, ktoré majú texty priamo v pravidlách: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Authentication is required to change your app filter."
+msgstr "Vyžaduje sa overenie totožnosti na zmenu vášho filtra aplikácií."
+
+msgid "Authentication is required to change another user’s app filter."
+msgstr "Vyžaduje sa overenie totožnosti na zmenu filtra aplikácií iného používateľa."
+
+msgid "Authentication is required to read another user’s app filter."
+msgstr "Vyžaduje sa overenie totožnosti na zobrazenie filtra aplikácií iného používateľa."
+
+msgid "Authentication is required to change your session limits."
+msgstr "Vyžaduje sa overenie totožnosti na zmenu vašich obmedzení relácie."
+
+msgid "Authentication is required to change another user’s session limits."
+msgstr "Vyžaduje sa overenie totožnosti na zmenu obmedzení relácie iného používateľa."
+
+msgid "Authentication is required to read another user’s session limits."
+msgstr "Vyžaduje sa overenie totožnosti na zobrazenie obmedzení relácie iného používateľa."
+
+msgid "Authentication is required to change your account info."
+msgstr "Vyžaduje sa overenie totožnosti na zmenu informácií o vašom účte."
+
+msgid "Authentication is required to change another user’s account info."
+msgstr "Vyžaduje sa overenie totožnosti na zmenu informácií o účte iného používateľa."
+
+msgid "Authentication is required to change your web filter."
+msgstr "Vyžaduje sa overenie totožnosti na zmenu vášho webového filtra."
+
+msgid "Authentication is required to change another user’s web filter."
+msgstr "Vyžaduje sa overenie totožnosti na zmenu webového filtra iného používateľa."
+
+msgid "Authentication is required to read another user’s web filter."
+msgstr "Vyžaduje sa overenie totožnosti na zobrazenie webového filtra iného používateľa."
+
+msgid "Authentication is required to extend the time limit for this session."
+msgstr "Vyžaduje sa overenie totožnosti na predĺženie časového limitu tejto relácie."
+
+msgid "Authentication is required to modify the CPU governor"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu riadenia výkonu procesora"
+
+msgid "Authentication is required to modify the GPU clock states"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu taktov grafickej karty"
+
+msgid "Authentication is required to modify the CPU core states"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu stavu jadier procesora"
+
+msgid "Authentication is required to modify the /proc/sys/ values"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu hodnôt v /proc/sys/"
+
+msgid "Authentication is required to disable TuneD"
+msgstr "Vyžaduje sa overenie totožnosti na vypnutie služby TuneD"
+
+msgid "Authentication is required to reload TuneD configuration"
+msgstr "Vyžaduje sa overenie totožnosti na opätovné načítanie nastavení služby TuneD"
+
+msgid "Authentication is required to start TuneD daemon"
+msgstr "Vyžaduje sa overenie totožnosti na spustenie služby TuneD"
+
+msgid "Authentication is required to stop TuneD daemon"
+msgstr "Vyžaduje sa overenie totožnosti na zastavenie služby TuneD"
+
+msgid "Authentication is required to get hints for parameters of TuneD plugin"
+msgstr "Vyžaduje sa overenie totožnosti na zobrazenie nápovedy k parametrom zásuvného modulu TuneD"
+
+msgid "Authentication is required to create a new plugin instance"
+msgstr "Vyžaduje sa overenie totožnosti na vytvorenie novej inštancie zásuvného modulu"
+
+msgid "Authentication is required to destroy the instance"
+msgstr "Vyžaduje sa overenie totožnosti na zrušenie inštancie"
+
+msgid "Privileges are required to enroll or delete fingerprints."
+msgstr "Na pridanie alebo odstránenie odtlačkov prstov sa vyžadujú oprávnenia."
+
+msgid "Privileges are required to manage fingerprints for other users."
+msgstr "Na správu odtlačkov prstov iných používateľov sa vyžadujú oprávnenia."
+
+msgid "System policy prevents inspecting and changing firewall"
+msgstr "Systémová politika neumožňuje prezerať a meniť firewall"
+
+msgid "System policy prevents changing the firewall configuration"
+msgstr "Systémová politika neumožňuje meniť nastavenia firewallu"
+
+msgid "System policy prevents using the firewall direct interface"
+msgstr "Systémová politika neumožňuje používať priame rozhranie firewallu"
+
+msgid "System policy prevents using the firewall policies interface"
+msgstr "Systémová politika neumožňuje používať rozhranie pravidiel firewallu"
+
+msgid "Authentication is required to configure software repositories"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie softvérových repozitárov"
+
+msgid "Authentication is required to install software"
+msgstr "Vyžaduje sa overenie totožnosti na inštaláciu softvéru"
+
+msgid "Authentication is required to install software from $(path)"
+msgstr "Vyžaduje sa overenie totožnosti na inštaláciu softvéru z $(path)"
+
+msgid "Authentication is required to uninstall software"
+msgstr "Vyžaduje sa overenie totožnosti na odinštalovanie softvéru"
+
+msgid "Authentication is required to uninstall $(ref)"
+msgstr "Vyžaduje sa overenie totožnosti na odinštalovanie $(ref)"
+
+msgid "Authentication is required to configure software installation"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie inštalácie softvéru"
+
+msgid "Authentication is required to install software which is restricted by your parental controls policy"
+msgstr "Vyžaduje sa overenie totožnosti na inštaláciu softvéru, ktorý obmedzuje rodičovská kontrola"
+
+msgid "Authentication is required to read and change user parental controls"
+msgstr "Vyžaduje sa overenie totožnosti na zobrazenie a zmenu rodičovskej kontroly používateľa"
+
+msgid "System policy prevents putting NetworkManager to sleep or waking it up"
+msgstr "Systémová politika neumožňuje uspať ani prebudiť NetworkManager"
+
+msgid "System policy prevents modification of the persistent global DNS configuration"
+msgstr "Systémová politika neumožňuje meniť trvalé globálne nastavenia DNS"
+
+msgid "System policy prevents the creation of a checkpoint or its rollback"
+msgstr "Systémová politika neumožňuje vytvoriť kontrolný bod ani sa k nemu vrátiť"
+
+msgid "Authentication is required to run a device self-test"
+msgstr "Vyžaduje sa overenie totožnosti na spustenie samočinného testu zariadenia"
+
+msgid "Authentication is required to perform a sanitize operation"
+msgstr "Vyžaduje sa overenie totožnosti na dôkladné vymazanie disku"
+
+msgid "Authentication is required to format a namespace"
+msgstr "Vyžaduje sa overenie totožnosti na naformátovanie menného priestoru"
+
+msgid "Authentication is required to connect to an NVMe over Fabrics controller"
+msgstr "Vyžaduje sa overenie totožnosti na pripojenie k radiču NVMe over Fabrics"
+
+msgid "Authentication is required to disconnect a NVMe over Fabrics controller"
+msgstr "Vyžaduje sa overenie totožnosti na odpojenie radiča NVMe over Fabrics"
+
+msgid "Authentication is required to set NVMe Host NQN or Host ID"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie NVMe Host NQN alebo Host ID"
+
+msgid "Authentication is required to enroll thunderbolt devices"
+msgstr "Vyžaduje sa overenie totožnosti na zaregistrovanie zariadení Thunderbolt"
+
+msgid "Authentication is required to authorize thunderbolt devices"
+msgstr "Vyžaduje sa overenie totožnosti na povolenie zariadení Thunderbolt"
+
+msgid "Authentication is required to manage thunderbolt devices"
+msgstr "Vyžaduje sa overenie totožnosti na správu zariadení Thunderbolt"
+
+msgid "Authentication is required to stop the firmware update service"
+msgstr "Vyžaduje sa overenie totožnosti na zastavenie služby aktualizácií firmvéru"
+
+msgid "Authentication is required to modify daemon configuration"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu nastavení služby"
+
+msgid "Authentication is required to reset daemon configuration to defaults"
+msgstr "Vyžaduje sa overenie totožnosti na obnovenie pôvodných nastavení služby"
+
+msgid "Authentication is required to switch to the new firmware version"
+msgstr "Vyžaduje sa overenie totožnosti na prechod na novú verziu firmvéru"
+
+msgid "Authentication is required to update the stored checksums for the device"
+msgstr "Vyžaduje sa overenie totožnosti na aktualizáciu uložených kontrolných súčtov zariadenia"
+
+msgid "Authentication is required to enable or disable a configured remote used for firmware updates"
+msgstr "Vyžaduje sa overenie totožnosti na zapnutie alebo vypnutie zdroja aktualizácií firmvéru"
+
+msgid "Authentication is required to modify a configured remote used for firmware updates"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu zdroja aktualizácií firmvéru"
+
+msgid "Authentication is required to delete metadata from a remote"
+msgstr "Vyžaduje sa overenie totožnosti na odstránenie metadát zdroja"
+
+msgid "Authentication is required to set the list of approved firmware"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie zoznamu schváleného firmvéru"
+
+msgid "Authentication is required to sign data using the client certificate"
+msgstr "Vyžaduje sa overenie totožnosti na podpísanie údajov certifikátom klienta"
+
+msgid "Authentication is required to read BIOS settings"
+msgstr "Vyžaduje sa overenie totožnosti na prečítanie nastavení BIOS-u"
+
+msgid "Authentication is required to modify BIOS settings"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu nastavení BIOS-u"
+
+msgid "Authentication is required to fix a host security issue"
+msgstr "Vyžaduje sa overenie totožnosti na opravu bezpečnostného problému počítača"
+
+msgid "Authentication is required to undo the fix for a host security issue"
+msgstr "Vyžaduje sa overenie totožnosti na vrátenie opravy bezpečnostného problému počítača"
+
+msgid "Authentication is required to load hardware emulation data"
+msgstr "Vyžaduje sa overenie totožnosti na načítanie údajov na emuláciu hardvéru"
+
+msgid "Authentication is required to save hardware emulation data"
+msgstr "Vyžaduje sa overenie totožnosti na uloženie údajov na emuláciu hardvéru"
+
+msgid "Authentication is required to enable emulation data collection"
+msgstr "Vyžaduje sa overenie totožnosti na zapnutie zberu údajov na emuláciu"
+
+msgid "Authentication is required to install firmware on an emulated device"
+msgstr "Vyžaduje sa overenie totožnosti na inštaláciu firmvéru na emulované zariadenie"
+
+msgid "Authentication is required to join this machine to a realm or domain"
+msgstr "Vyžaduje sa overenie totožnosti na pripojenie tohto počítača k doméne"
+
+msgid "Authentication is required to remove this computer from a realm or domain."
+msgstr "Vyžaduje sa overenie totožnosti na odpojenie tohto počítača od domény."
+
+msgid "Authentication is required to renew the credentials of this computer in a realm or domain."
+msgstr "Vyžaduje sa overenie totožnosti na obnovenie prístupových údajov tohto počítača v doméne."
+
+msgid "Authentication is required to change the policy of who can log in on this computer."
+msgstr "Vyžaduje sa overenie totožnosti na zmenu pravidiel, kto sa môže na tento počítač prihlásiť."
+
+msgid "Authentication is required to start or stop a user session"
+msgstr "Vyžaduje sa overenie totožnosti na spustenie alebo zastavenie relácie používateľa"
+
+msgid "Authentication is required to configure gnome-remote-desktop's system daemon settings"
+msgstr "Vyžaduje sa overenie totožnosti na nastavenie systémovej služby vzdialenej plochy"
+
+msgid "Authentication is required to enable or disable gnome-remote-desktop's system daemon"
+msgstr "Vyžaduje sa overenie totožnosti na zapnutie alebo vypnutie systémovej služby vzdialenej plochy"
+
+msgid "Authentication is required to use gnome-remote-desktop's PC/SC smart card session"
+msgstr "Vyžaduje sa overenie totožnosti na použitie čipovej karty cez vzdialenú plochu"
+
+msgid "Authentication is required to install and remove software"
+msgstr "Vyžaduje sa overenie totožnosti na inštaláciu a odstránenie softvéru"
+
+msgid "Authentication is required to override base OS software"
+msgstr "Vyžaduje sa overenie totožnosti na nahradenie softvéru základného systému"
+
+msgid "Authentication is required to update software"
+msgstr "Vyžaduje sa overenie totožnosti na aktualizáciu softvéru"
+
+msgid "Authentication is required to switch to a different base OS"
+msgstr "Vyžaduje sa overenie totožnosti na prechod na iný základný systém"
+
+msgid "Authentication is required to roll back software updates"
+msgstr "Vyžaduje sa overenie totožnosti na vrátenie aktualizácií softvéru"
+
+msgid "Authentication is required to change boot configuration"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu nastavení spúšťania systému"
+
+msgid "Authentication is required to reload the rpmostree daemon state"
+msgstr "Vyžaduje sa overenie totožnosti na opätovné načítanie stavu služby rpm-ostree"
+
+msgid "Authentication is required to cancel a transaction"
+msgstr "Vyžaduje sa overenie totožnosti na zrušenie prebiehajúcej zmeny"
+
+msgid "Authentication is required to clear cache / pending data"
+msgstr "Vyžaduje sa overenie totožnosti na vymazanie vyrovnávacej pamäte a čakajúcich údajov"
+
+msgid "Authentication is required to check available updates"
+msgstr "Vyžaduje sa overenie totožnosti na vyhľadanie dostupných aktualizácií"
+
+msgid "Authentication is required to modify repository settings"
+msgstr "Vyžaduje sa overenie totožnosti na zmenu nastavení repozitárov"
+
+msgid "Authentication is required to finalize staged deployment"
+msgstr "Vyžaduje sa overenie totožnosti na dokončenie pripravenej verzie systému"
+
+msgid "Writing changes to repository configuration file requires authentication."
+msgstr "Vyžaduje sa overenie totožnosti na zápis zmien do nastavení repozitára."
+
+msgid "Authentication is required to execute an rpm transaction."
+msgstr "Vyžaduje sa overenie totožnosti na vykonanie zmien balíkov RPM."
+
+msgid "Authentication is required to execute an rpm transaction with untrusted packages or access package files from local paths or URLs."
+msgstr "Vyžaduje sa overenie totožnosti na vykonanie zmien s nedôveryhodnými balíkmi RPM alebo na prístup k balíkom z miestnych ciest či adries URL."
+
+msgid "Authentication is required to confirm repository key import."
+msgstr "Vyžaduje sa overenie totožnosti na potvrdenie importu kľúča repozitára."
+
+msgid "Authentication is required to override libdnf5 configuration options."
+msgstr "Vyžaduje sa overenie totožnosti na prepísanie nastavení libdnf5."

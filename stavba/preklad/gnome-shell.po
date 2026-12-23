@@ -1,0 +1,105 @@
+# prostredie: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "%s Pinned to Dash"
+msgstr "Aplikácia %s je pripnutá v doku"
+
+msgid "%s Unpinned From Dash"
+msgstr "Aplikácia %s je odopnutá z doku"
+
+msgid "App grid"
+msgstr "Mriežka aplikácií"
+
+msgid "Back"
+msgstr "Späť"
+
+msgid "Background Authentication Methods"
+msgstr "Spôsoby overenia na pozadí"
+
+msgid "Click or press a key"
+msgstr "Kliknite alebo stlačte kláves"
+
+msgid "Dismiss"
+msgstr "Zavrieť"
+
+msgid "Edit folder name"
+msgstr "Upraviť názov priečinka"
+
+msgid "Fingerprint"
+msgstr "Odtlačok prsta"
+
+msgid "Folder name"
+msgstr "Názov priečinka"
+
+msgid "Insert Smartcard"
+msgstr "Vložte čipovú kartu"
+
+msgid "Insert security key"
+msgstr "Vložte bezpečnostný kľúč"
+
+msgid "Insert smartcard"
+msgstr "Vložte čipovú kartu"
+
+msgid "Login Options"
+msgstr "Spôsob prihlásenia"
+
+msgid "Login code: "
+msgstr "Prihlasovací kód: "
+
+msgid "Organization"
+msgstr "Organizácia"
+
+msgid "Reminder Notifications"
+msgstr "Oznámenia pripomienok"
+
+msgid "Reminders"
+msgstr "Pripomienky"
+
+msgid "Screencast Failed"
+msgstr "Záznam obrazovky zlyhal"
+
+msgid "Screencast Failed to Start"
+msgstr "Záznam obrazovky sa nepodarilo spustiť"
+
+msgid "Screencast Failed, Please Try Again"
+msgstr "Záznam obrazovky zlyhal, skúste to znovu"
+
+msgid "Screencast Failed: Out of Disk Space"
+msgstr "Záznam obrazovky zlyhal: na disku nie je miesto"
+
+msgid "Screencast Recorded"
+msgstr "Obrazovka je nahratá"
+
+msgid "Screenshot Captured"
+msgstr "Snímka obrazovky je zachytená"
+
+msgid "Select Identity"
+msgstr "Výber identity"
+
+msgid "Session Type"
+msgstr "Typ relácie"
+
+msgid "Smartcard"
+msgstr "Čipová karta"
+
+msgid "Snooze"
+msgstr "Odložiť"
+
+msgid "Submit"
+msgstr "Potvrdiť"
+
+msgid "Swipe up"
+msgstr "Potiahnite nahor"
+
+msgid "Unlock Options"
+msgstr "Spôsob odomknutia"
+
+msgid "Unlock with fingerprint"
+msgstr "Odomknúť odtlačkom prsta"
+
+msgid "You have %d attempts left. If the passkey gets locked, you may not able to access your account."
+msgstr "Zostáva pokusov: %d. Ak sa prístupový kľúč zablokuje, k účtu sa už nemusíte dostať."

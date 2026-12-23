@@ -1,0 +1,45 @@
+# loupe: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Copyright"
+msgstr "Autorské práva"
+
+msgid "Creator"
+msgstr "Tvorca"
+
+msgid "Discard"
+msgstr "Zahodiť"
+
+msgid "Finalizing Save Operation"
+msgstr "Dokončuje sa ukladanie"
+
+msgid "ICC Profile"
+msgstr "Profil ICC"
+
+msgid "Moving Original to Trash"
+msgstr "Originál sa presúva do Koša"
+
+msgid "Physical Size"
+msgstr "Fyzická veľkosť"
+
+msgid "Resolution"
+msgstr "Rozlíšenie"
+
+msgid "Save Changes?"
+msgstr "Uložiť zmeny?"
+
+msgid "Software"
+msgstr "Softvér"
+
+msgid "There are unsaved image editing changes. Closing without saving will permanently lose these modifications."
+msgstr "Obrázok má neuložené úpravy. Ak ho zatvoríte bez uloženia, natrvalo o ne prídete."
+
+msgid "Unknown ({})"
+msgstr "Neznáme ({})"
+
+msgid "Unspecified"
+msgstr "Neurčené"

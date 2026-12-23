@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Rollback
+Name[sk]=Návrat
+Comment=System versions and the way back
+Comment[sk]=Verzie systému a cesta späť
+Exec=yuto-navrat
+Icon=os.yuto.Navrat
+Categories=System;
+Keywords=version;update;back;restore;backup;rollback;recipe;
+Keywords[sk]=verzia;aktualizácia;späť;záloha;rollback;recept;
+StartupNotify=true

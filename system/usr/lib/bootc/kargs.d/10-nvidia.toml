@@ -1,0 +1,2 @@
+# Kartu NVIDIA obsluhuje jej vlastný ovládač; na počítači bez nej tieto voľby nič nerobia.
+kargs = ["rd.driver.blacklist=nouveau,nova_core", "modprobe.blacklist=nouveau,nova_core", "nvidia-drm.modeset=1"]

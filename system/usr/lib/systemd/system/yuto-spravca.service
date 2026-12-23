@@ -1,0 +1,9 @@
+[Unit]
+Description=YUTO OS: povolenia a verzie systému
+
+[Service]
+Type=dbus
+BusName=os.yuto.System
+ExecStart=/usr/libexec/yuto/spravca
+StateDirectory=yuto
+KillMode=mixed

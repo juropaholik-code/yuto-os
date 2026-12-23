@@ -1,0 +1,93 @@
+# simple-scan: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "B_ack"
+msgstr "_Zadná"
+
+msgid "B_oth"
+msgstr "_Obe"
+
+msgid "Document Saved"
+msgstr "Dokument je uložený"
+
+msgid "Open Folder"
+msgstr "Otvoriť priečinok"
+
+msgid "_Front"
+msgstr "_Predná"
+
+msgctxt "shortcut window"
+msgid "Copy Current Page to Clipboard"
+msgstr "Skopírovať aktuálnu stránku do schránky"
+
+msgctxt "shortcut window"
+msgid "Delete Page"
+msgstr "Odstrániť stránku"
+
+msgctxt "shortcut window"
+msgid "Email Scanned Document"
+msgstr "Odoslať naskenovaný dokument e-mailom"
+
+msgctxt "shortcut window"
+msgid "Keyboard Shortcuts"
+msgstr "Klávesové skratky"
+
+msgctxt "shortcut window"
+msgid "Move Page Left"
+msgstr "Presunúť stránku doľava"
+
+msgctxt "shortcut window"
+msgid "Move Page Right"
+msgstr "Presunúť stránku doprava"
+
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Otvoriť ponuku"
+
+msgctxt "shortcut window"
+msgid "Print Scanned Document"
+msgstr "Vytlačiť naskenovaný dokument"
+
+msgctxt "shortcut window"
+msgid "Rotate Page to the Left (Anti-Clockwise)"
+msgstr "Otočiť stránku doľava (proti smeru hodinových ručičiek)"
+
+msgctxt "shortcut window"
+msgid "Rotate Page to the Right (Clockwise)"
+msgstr "Otočiť stránku doprava (v smere hodinových ručičiek)"
+
+msgctxt "shortcut window"
+msgid "Save Scanned Document"
+msgstr "Uložiť naskenovaný dokument"
+
+msgctxt "shortcut window"
+msgid "Scan Continuously From Flatbed Scanner"
+msgstr "Skenovať priebežne z plochého skenera"
+
+msgctxt "shortcut window"
+msgid "Scan a Single Page"
+msgstr "Naskenovať jednu stránku"
+
+msgctxt "shortcut window"
+msgid "Scan all Pages From Document Feeder"
+msgstr "Naskenovať všetky stránky z podávača"
+
+msgctxt "shortcut window"
+msgid "Show Help"
+msgstr "Zobraziť pomocníka"
+
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "Zobraziť nastavenia"
+
+msgctxt "shortcut window"
+msgid "Start new Document"
+msgstr "Začať nový dokument"
+
+msgctxt "shortcut window"
+msgid "Stop Scan in Progress"
+msgstr "Zastaviť prebiehajúce skenovanie"

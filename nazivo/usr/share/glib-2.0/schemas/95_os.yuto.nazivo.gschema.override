@@ -1,0 +1,14 @@
+# Živé médium: v doku je inštalátor a obrazovka počas inštalácie nezhasne.
+[org.gnome.shell]
+favorite-apps=['os.yuto.Instalacia.desktop', 'org.gnome.Nautilus.desktop', 'os.yuto.Terminal.desktop', 'org.mozilla.firefox.desktop', 'org.gnome.TextEditor.desktop', 'org.gnome.Settings.desktop']
+
+[org.gnome.desktop.session]
+idle-delay=0
+
+[org.gnome.settings-daemon.plugins.power]
+sleep-inactive-ac-type='nothing'
+sleep-inactive-battery-type='nothing'
+
+[org.gnome.software]
+allow-updates=false
+download-updates=false

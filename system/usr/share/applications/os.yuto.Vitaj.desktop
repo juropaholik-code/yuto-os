@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Welcome
+Name[sk]=Vitaj
+Comment=Claude account, look and your first project
+Comment[sk]=Účet Claude, vzhľad a prvý projekt
+Exec=yuto-vitaj
+Icon=os.yuto.Vitaj
+Categories=System;
+Keywords=claude;account;sign in;start;
+Keywords[sk]=claude;účet;prihlásenie;začiatok;
+StartupNotify=true

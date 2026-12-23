@@ -1,0 +1,23 @@
+@koren@ {
+  --pf-t--global--color--brand--default: @you@; --pf-t--global--color--brand--hover: @youH@; --pf-t--global--color--brand--clicked: @youH@;
+  --pf-t--global--color--brand--subtle--default: @youSoft@; --pf-t--global--color--brand--subtle--hover: @youSoft@; --pf-t--global--color--brand--subtle--clicked: @youSoft@;
+  --pf-t--global--text--color--regular: @ink@; --pf-t--global--text--color--subtle: @ink2@; --pf-t--global--text--color--required: @bad@;
+  --pf-t--global--text--color--brand--default: @youT@; --pf-t--global--text--color--brand--hover: @youH@; --pf-t--global--text--color--brand--clicked: @youH@;
+  --pf-t--global--text--color--link--default: @youT@; --pf-t--global--text--color--link--hover: @youH@; --pf-t--global--text--color--link--visited: @youT@;
+  --pf-t--global--text--color--on-brand--default: @onyou@; --pf-t--global--text--color--on-brand--hover: @onyou@; --pf-t--global--text--color--on-brand--clicked: @onyou@;
+  --pf-t--global--icon--color--brand--default: @you@; --pf-t--global--icon--color--brand--hover: @youH@; --pf-t--global--icon--color--brand--clicked: @youH@; --pf-t--global--icon--color--regular: @ink@; --pf-t--global--icon--color--subtle: @ink2@;
+  --pf-t--global--icon--color--on-brand--default: @onyou@; --pf-t--global--icon--color--on-brand--hover: @onyou@; --pf-t--global--icon--color--on-brand--clicked: @onyou@;
+  --pf-t--global--background--color--primary--default: @paper@; --pf-t--global--background--color--primary--hover: @chrome@; --pf-t--global--background--color--primary--clicked: @side@;
+  --pf-t--global--background--color--secondary--default: @chrome@; --pf-t--global--background--color--secondary--hover: @side@; --pf-t--global--background--color--secondary--clicked: @btn@;
+  --pf-t--global--background--color--floating--default: @up@; --pf-t--global--background--color--floating--hover: @up2@; --pf-t--global--background--color--floating--clicked: @up2@; --pf-t--global--background--color--floating--secondary--default: @up2@;
+  --pf-t--global--background--color--sticky--default: @paper@; --pf-t--global--background--color--control--default: @btn@; --pf-t--global--background--color--control--read-only: @chrome@;
+  --pf-t--global--background--color--action--plain--hover: @btn@; --pf-t--global--background--color--action--plain--clicked: @btn2@; --pf-t--global--background--color--tertiary--default: @btn@;
+  --pf-t--global--background--color--disabled--default: @btn@; --pf-t--global--text--color--disabled: @ink2@; --pf-t--global--text--color--on-disabled: @ink2@;
+  --pf-t--global--border--color--default: @line@; --pf-t--global--border--color--subtle: @line@; --pf-t--global--border--color--on-secondary: @line@; --pf-t--global--border--color--main--default: @line@; --pf-t--global--border--color--control--default: transparent;
+  --pf-t--global--border--color--hover: @you@; --pf-t--global--border--color--clicked: @you@; --pf-t--global--border--color--brand--default: @you@; --pf-t--global--border--color--brand--hover: @youH@; --pf-t--global--border--color--brand--clicked: @youH@;
+  --pf-t--global--focus-ring--color--default: @you@;
+  --pf-t--global--color--status--danger--default: @bad@; --pf-t--global--text--color--status--danger--default: @bad@; --pf-t--global--icon--color--status--danger--default: @bad@; --pf-t--global--color--status--danger--hover: @bad@; --pf-t--global--color--status--danger--clicked: @bad@; --pf-t--global--border--color--status--danger--default: @bad@;
+  --pf-t--global--color--status--success--default: @ok@; --pf-t--global--text--color--status--success--default: @ok@; --pf-t--global--icon--color--status--success--default: @ok@; --pf-t--global--border--color--status--success--default: @ok@;
+  --pf-t--global--color--status--warning--default: @och@; --pf-t--global--icon--color--status--warning--default: @ochT@; --pf-t--global--text--color--status--warning--default: @ochT@; --pf-t--global--border--color--status--warning--default: @och@;
+  --pf-t--global--color--status--info--default: @pill2@; --pf-t--global--icon--color--status--info--default: @youT@; --pf-t--global--text--color--status--info--default: @youT@; --pf-t--global--border--color--status--info--default: @pill2@;
+}

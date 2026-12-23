@@ -1,0 +1,8 @@
+{
+  "uuid": "yuto@yuto.os",
+  "name": "YUTO OS",
+  "description": "Prostredie pre dvoch: karty projektov, Na ťahu, Zadanie, Povolenie, Pauza a dok.",
+  "shell-version": ["51"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version": 1
+}

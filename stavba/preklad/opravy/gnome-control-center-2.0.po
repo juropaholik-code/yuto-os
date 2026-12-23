@@ -1,0 +1,8 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "About"
+msgstr "O systéme"
+
+msgid "_About"
+msgstr "_O systéme"

@@ -1,0 +1,13 @@
+
+/* YUTO OS: prihlasovacia obrazovka, vždy noc na kopci */
+#lockDialogGroup { background-color: #1B1425; background-image: url("file:///usr/share/backgrounds/yuto/kopec-noc.png"); background-size: cover; background-position: 50% 100%; }
+/* viac obrazoviek: doplnok prihlasenie@yuto.os dá každej vlastnú tapetu */
+.yuto-prihlasenie-pozadie { background-color: #1B1425; background-image: url("file:///usr/share/backgrounds/yuto/kopec-noc.png"); background-size: cover; background-position: 50% 100%; }
+.login-dialog { background-color: transparent; }
+.login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item { background-color: @chrome@; border-radius: 24px; padding: 12px; }
+.login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:hover, .login-dialog-user-list-view .login-dialog-user-list .login-dialog-user-list-item:focus { background-color: @btn@; }
+.login-dialog-not-listed-button { background-color: transparent; }
+.login-dialog .login-dialog-prompt-entry, .unlock-dialog .login-dialog-prompt-entry { background-color: @chrome@; color: @ink@; border-radius: 16px; box-shadow: inset 0 0 0 2px @btn@; caret-color: @you@; }
+.login-dialog .login-dialog-prompt-entry:focus, .unlock-dialog .login-dialog-prompt-entry:focus { background-color: @chrome@; color: @ink@; box-shadow: inset 0 0 0 2px @you@ !important; }
+.login-dialog-button.cancel-button, .login-dialog-button.a11y-button, .login-dialog-button.switch-user-button, .login-dialog-button.login-dialog-session-list-button, .login-dialog-button.login-dialog-auth-menu-button { background-color: @chrome@; color: @ink@; }
+.login-dialog-button.cancel-button:hover, .login-dialog-button.a11y-button:hover, .login-dialog-button.switch-user-button:hover, .login-dialog-button.login-dialog-session-list-button:hover, .login-dialog-button.login-dialog-auth-menu-button:hover { background-color: @btn@; }

@@ -1,0 +1,14 @@
+# gtksourceview: vety, ktorým v slovenčine Fedory chýba preklad. Pridá ich stavba/preklad.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+
+msgid "Ink on paper"
+msgstr "Atrament na papieri"
+
+msgid "Yuto"
+msgstr "Yuto"
+
+msgid "Yuto night"
+msgstr "Yuto noc"
