@@ -66,6 +66,19 @@ class TJednotky(unittest.TestCase):
             for r in re.findall(r"^(?:Wants|Requires|BindsTo|Slice)=(.+)", f.read_text(), re.M): self.assertLessEqual({x for x in r.split() if x.startswith("yuto")}, mena, f.name)
     def test_vzhlad_ma_kazda_relacia_s_oknami(self):
         d = KOREN / "system/usr/lib/systemd/user"; self.assertIn("Wants=yutod.service", (d / "gnome-session@yuto.target.d/yuto.session.conf").read_text()); self.assertIn("Wants=yuto-vzhlad.service", (d / "gnome-session@gnome-initial-setup.target.d/yuto.session.conf").read_text())
+    def test_pouzivatelia_novych_sluzieb(self):
+        """/usr aj /etc/.updated tu majú vždy dátum 1970, takže podmienka „systém sa zmenil“ po prvom štarte už nikdy neplatí a služba pridaná receptom by ostala bez svojho používateľa"""
+        d = KOREN / "system/usr/lib/systemd/system/systemd-sysusers.service.d/yuto.conf"; podmienky = ["|/etc", "|sysusers.extra"]      # tie má jednotka z Fedory
+        for h in re.findall(r"^Condition\w+=(.*)$", d.read_text(encoding="utf-8") if d.is_file() else "", re.M): podmienky = podmienky + [h] if h else []      # prázdna hodnota ruší všetky predošlé
+        self.assertEqual(podmienky, [])
+
+class TNavod(unittest.TestCase):
+    """čo systém radí Claudovi, to v ňom aj funguje"""
+    def test_aplikacia_z_flathubu(self):
+        p = re.search(r"`(flatpak install [^`]+)`", (KOREN / "system/etc/claude-code/CLAUDE.md").read_text(encoding="utf-8"))[1].split()
+        self.assertIn(f"/usr/share/flatpak/remotes.d/{p[-2]}.flatpakrepo", (KOREN / "stavba/50-nastavenia.sh").read_text(encoding="utf-8"))
+        self.assertIn("--system", p, "zdroj z remotes.d majú len spoločné aplikácie, a keď si ho niekto pridá aj sebe, flatpak bez prepínača nevie, ktorý použiť")
+        self.assertIn("-y", p, "bez terminálu si flatpak na otázku sám odpovie nie")
 
 class TIkony(unittest.TestCase):
     def setUp(self):

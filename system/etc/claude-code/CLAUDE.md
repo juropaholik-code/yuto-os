@@ -18,7 +18,7 @@ Tu aj v ostatných návodoch sa volá `~/Projekty`. Kto prišiel z iného Linuxu
 
 ## Programy a zmeny systému
 Vyber prvú možnosť, ktorá stačí:
-1. **Aplikácia s oknom:** `flatpak install --user flathub ID` (práva správcu netreba).
+1. **Aplikácia s oknom:** `flatpak install -y --system flathub ID` (heslo netreba).
 2. **Nástroj len pre projekt:** do projektu (`npm`, `uv`, `cargo`) alebo do kontajnera cez `toolbox` či `podman`. Príkaz len pre tohto človeka: `npm install -g` a `uv tool install` idú do `~/.local`, práva správcu netreba.
 3. **Ovládač, služba, príkaz pre celý systém:** uprav recept `~/Projekty/System/Containerfile` a spusti `yuto postav "čo sa zmenilo"`. Nová verzia sa postaví bokom, spustí sa po reštarte a dá sa z nej vrátiť.
 
