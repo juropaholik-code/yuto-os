@@ -194,9 +194,10 @@ def cas_obnovit(den, verzie, dnes, odlozene=None):
     return (dnes - posledna).days >= PRIPOMEN and not (odlozene and 0 <= (dnes - odlozene).days < ODLOZ)
 
 BEZ_SIETE = "Nepodarilo sa stiahnuť, čo treba. Skontroluj internet a skús to znova."
+BEZ_OVLADACA = "Ovládač NVIDIA pre nové jadro ešte nevyšiel. Skús to o deň neskôr."
 _SIET = re.compile(r"(?i)name resolution|no such host|could(?: not|n't) resolve|network is unreachable|no route to host|connection (?:refused|reset|timed out)|(?:i/o|handshake) timeout|curl error \((?:5|6|7|28|35|52|55|56)\)")
 def pricina(text):
     """prečo stavba spadla: posledná veta záznamu, ktorá hovorí o chybe; hlásenie podmanu o kroku len ako núdza"""
     r = [re.sub(r"\x1b\[[0-9;?]*[ -/]*[@-~]", "", x).strip() for x in text[-20000:].splitlines()]; zle = [x for x in r if re.search(r"(?i)\b(error|failed|unable|cannot|no match|not found|no space|denied|chyba)\b", x) and not x.startswith("STEP ") and not x.endswith(":")]
     krok = [x for x in zle if "building at STEP" in x]; ine = [x for x in zle if x not in krok]
-    v = re.sub(r"(?i)^error:\s*", "", (ine or krok or [""])[-1]); return BEZ_SIETE if _SIET.search(v) else v
+    v = re.sub(r"(?i)^error:\s*", "", (ine or krok or [""])[-1]); return BEZ_SIETE if _SIET.search(v) else BEZ_OVLADACA if re.search(r"akmods-nvidia.*manifest unknown", v) else v

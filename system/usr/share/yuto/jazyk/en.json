@@ -391,6 +391,7 @@
   "Recept obsahuje niečo, čo doň nepatrí: {}": "The recipe contains something that doesn’t belong there: {}",
   "Recept sa nedá prečítať.": "The recipe can’t be read.",
   "Nepodarilo sa stiahnuť, čo treba. Skontroluj internet a skús to znova.": "Couldn’t download what’s needed. Check the internet connection and try again.",
+  "Ovládač NVIDIA pre nové jadro ešte nevyšiel. Skús to o deň neskôr.": "The NVIDIA driver for the new kernel isn’t out yet. Try again in a day.",
   "Stavia sa nová verzia systému": "A new system version is being built",
   "os.yuto.System beží len ako správca": "os.yuto.System only runs as root"
  },

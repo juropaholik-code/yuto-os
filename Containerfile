@@ -2,11 +2,17 @@
 ARG ZAKLAD=quay.io/fedora-ostree-desktops/silverblue:45
 ARG NVIDIA=ghcr.io/ublue-os/akmods-nvidia-open:main-45
 
-FROM ${NVIDIA} AS nvidia
+FROM ${ZAKLAD} AS fedora
 
-FROM ${ZAKLAD} AS balicky
+# hotový ovládač NVIDIA. Značka main-45 patrí vždy najnovšiemu jadru a to vo Fedore ešte nemusí byť, preto sa vyberá podľa jadra, ktoré v nej naozaj je
+FROM fedora AS nvidia
+ARG NVIDIA
+COPY stavba/05-ovladac.sh /tmp/stavba/
+RUN bash /tmp/stavba/05-ovladac.sh "$NVIDIA" /ovladac
+
+FROM fedora AS balicky
 COPY stavba/10-balicky.sh /tmp/stavba/
-RUN --mount=type=bind,from=nvidia,source=/rpms,target=/tmp/nvidia-rpms --mount=type=cache,target=/var/cache/libdnf5 bash /tmp/stavba/10-balicky.sh
+RUN --mount=type=bind,from=nvidia,source=/ovladac/rpms,target=/tmp/nvidia-rpms --mount=type=cache,target=/var/cache/libdnf5 bash /tmp/stavba/10-balicky.sh
 COPY stavba/15-kodeky.sh /tmp/stavba/
 RUN --mount=type=cache,target=/var/cache/libdnf5 bash /tmp/stavba/15-kodeky.sh
 
