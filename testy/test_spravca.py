@@ -5,6 +5,7 @@ import types
 import unittest
 from unittest import mock
 from pathlib import Path
+from gi.repository import GLib
 from pomoc import *  # noqa: F401,F403
 from yuto import spravca, verzie
 
@@ -36,5 +37,22 @@ class PodZamkom(unittest.TestCase):
         self.assertEqual(self.odpovede, [("rollback", "")]); self.stav = stav("localhost/yuto-os:v2"); self.assertEqual(verzie.beziace(self.s._bootc())["teraz"], "localhost/yuto-os:v2")
     def test_po_nepodarenej_stavbe_sa_pyta_znova(self):
         self.zlyha = "switch"; n = self.postav(); self.assertEqual(self.sklad.daj(n)["stav"], "zlyhala"); self.stav = stav("localhost/yuto-os:v7"); self.assertEqual(verzie.beziace(self.s._bootc())["teraz"], "localhost/yuto-os:v7")
+
+class Odpocinok(unittest.TestCase):
+    """bez práce sa služba po chvíli vypne, nie však, kým je na obrazovke žiadosť o heslo: človek mohol odísť od počítača"""
+    def setUp(self):
+        for x in ("bus_watch_name_on_connection", "bus_unwatch_name"): p = mock.patch.object(spravca.Gio, x); p.start(); self.addCleanup(p.stop)
+        self.vypla = []; self.hovory = []; self.povedal = []; self.s = spravca.System(types.SimpleNamespace(quit=lambda: self.vypla.append(True)), object())
+        self.s.bus = types.SimpleNamespace(call=lambda *a: self.hovory.append(a[-1]), call_finish=lambda r: r())
+        self.s._over(":1.5", "os.yuto.System.postav", True, "Rýchlejší štart", "+ RUN true", "Systém", self.povedal.append)
+    def o_hodinu(self): self.s.naposledy -= 3600; self.s._odpocinok()
+    def odpovedz(self, r): self.hovory.pop()(self.s.bus, r)
+    def test_kym_caka_na_heslo_nevypne_sa(self):
+        self.o_hodinu(); self.o_hodinu(); self.assertEqual(self.vypla, [])
+        self.odpovedz(lambda: GLib.Variant("((bba{ss}))", ((True, False, {}),))); self.assertEqual(self.povedal, [None])
+        self.s._odpocinok(); self.assertEqual(self.vypla, [], "po odpovedi ešte len začne pracovať"); self.o_hodinu(); self.assertEqual(self.vypla, [True])
+    def test_po_zrusenej_ziadosti_sa_vypne(self):
+        def zrusena(): raise GLib.Error("Cancelled")
+        self.odpovedz(zrusena); self.assertEqual(self.povedal, ["Žiadosť sa zrušila."]); self.o_hodinu(); self.assertEqual(self.vypla, [True])
 
 if __name__ == "__main__": unittest.main()

@@ -34,7 +34,7 @@ def bez(argv, **k): return subprocess.run(argv, stdin=subprocess.DEVNULL, captur
 
 class System:
     def __init__(self, loop, sklad=None):
-        self.loop, self.bus, self.sklad = loop, None, sklad or verzie.Sklad(); self.n = 0; self.bezi = {}; self.stavba = None; self.vieme = None; self.naposledy = time.time()
+        self.loop, self.bus, self.sklad = loop, None, sklad or verzie.Sklad(); self.n = 0; self.bezi = {}; self.stavba = None; self.vieme = None; self.caka = 0; self.naposledy = time.time()
     def start(self, bus):
         self.bus = bus; bus.register_object(CESTA, Gio.DBusNodeInfo.new_for_xml(XML).interfaces[0], self._metoda, None, None)
         Gio.bus_own_name_on_connection(bus, "os.yuto.System", Gio.BusNameOwnerFlags.NONE, None, lambda *_: self.loop.quit()); GLib.timeout_add_seconds(30, self._odpocinok)
@@ -42,7 +42,7 @@ class System:
             if x["stav"] == "stavia": self.sklad.uprav(x["verzia"], stav="zlyhala", chyba="Stavbu prerušilo vypnutie počítača.")      # práve začíname, takže už nič nestavia
         if not self.sklad.vsetky(): self.sklad.prva(verzie.beziace(self._bootc())["teraz"] or f"{verzie.OBRAZ}:0.1", self._cas_instalacie())
     def _odpocinok(self):
-        if not self.bezi and not self.stavba and time.time() - self.naposledy > 90: self.loop.quit()
+        if not self.bezi and not self.stavba and not self.caka and time.time() - self.naposledy > 90: self.loop.quit()
         return True
     @staticmethod
     def _cas_instalacie():
@@ -76,10 +76,11 @@ class System:
         def odisiel(*_): self.bus.call(*POLKIT, "CancelCheckAuthorization", GLib.Variant("(s)", (ident,)), None, 0, 3000, None, None)
         straz = Gio.bus_watch_name_on_connection(self.bus, odos, Gio.BusNameWatcherFlags.NONE, None, odisiel)
         def po(b, r):
-            Gio.bus_unwatch_name(straz)
+            Gio.bus_unwatch_name(straz); self.caka -= 1; self.naposledy = time.time()
             try: ok, _vyzva, x = b.call_finish(r).unpack()[0]
             except GLib.Error as e: hotovo("Žiadosť sa zrušila." if "Cancelled" in e.message else texty.bezpecny(e.message, 200)); return
             hotovo(None if ok else "Človek to nepovolil." if x.get("polkit.dismissed") else "Práva správcu sa nepodarilo overiť.")
+        self.caka += 1          # človek mohol odísť od počítača, okno naňho počká
         self.bus.call(*POLKIT, "CheckAuthorization", GLib.Variant("((sa{sv})sa{ss}us)", (("system-bus-name", {"name": GLib.Variant("s", odos)}), akcia, d, 1, ident)), GLib.VariantType("((bba{ss}))"), 0, GLib.MAXINT, None, po)
     # ------------------------------------------------------------ jeden príkaz
     def _spusti(self, odos, uid, argv, cwd, fdy, hotovo):
