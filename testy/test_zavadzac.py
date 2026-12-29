@@ -1,7 +1,7 @@
 """Zavádzač: s chybou v týchto súboroch by počítač nenaštartoval, preto majú vlastnú skúšku."""
 import re, shutil, subprocess, tempfile, unittest
 from pathlib import Path
-ZDROJ = Path(__file__).resolve().parent.parent; C = ZDROJ / "system/usr/lib/bootupd/grub2-static/configs.d"; VZHLAD = ZDROJ / "vzhlad/hotove/usr/share/yuto/start"
+ZDROJ = Path(__file__).resolve().parent.parent; C = ZDROJ / "system/usr/lib/bootupd/grub2-static/configs.d"; CFG = C / "12_yuto.cfg"; VZHLAD = ZDROJ / "vzhlad/hotove/usr/share/yuto/start"
 
 class Ponuka(unittest.TestCase):
     @unittest.skipUnless(shutil.which("grub2-script-check"), "nie je grub2-script-check")
@@ -17,6 +17,8 @@ class Ponuka(unittest.TestCase):
         s = (C / "12_yuto.cfg").read_text(); self.assertLess(s.index("bootmgfw.efi"), s.index("sleep --interruptible")); self.assertLess(s.index("yuto-fedora.cfg"), s.index("sleep --interruptible")); self.assertNotIn("\nsearch ", s)
         i = (C / "20_yuto_ine.cfg").read_text(); self.assertLess(i.index("save_env yuto_start"), i.index("chainloader")); self.assertLess("12_yuto.cfg", "20_yuto_ine.cfg"); self.assertLess("10_blscfg.cfg", "20_yuto_ine.cfg")
         u = (C / "30_uefi-firmware.cfg").read_text(); self.assertLess(u.index("save_env yuto_start"), u.index("\n                fwsetup"))
+    def test_na_vyber_su_tri_sekundy_po_nepodarenom_starte_viac(self):
+        self.assertEqual(re.findall(r"(?m)^  set yuto_ponuka=(\d+)$", CFG.read_text()), ["12", "3"])
     def test_kazdy_motiv_ponuky_existuje(self):
         s = (C / "12_yuto.cfg").read_text(); self.assertIn("set theme=$prefix/yuto/${yuto_motiv}${yuto_rec}.txt", s)
         for m in re.findall(r"set yuto_motiv=(\w+)", s):
@@ -54,6 +56,12 @@ class DobryStart(unittest.TestCase):
         self.env("set", "yuto_start=skusa"); self.assertEqual(self.spusti("en_US.UTF-8")[0]["yuto_start"], "dobry")          # zavádzač značku pri každom štarte prepíše
     def test_vlastny_obrazok_pri_starte_ostane(self):
         f = self.b / "loader/entries/ostree-1.conf"; f.write_text("options root=UUID=x plymouth.splash=moja\n"); self.spusti("en_US.UTF-8"); self.spusti("sk_SK.UTF-8"); self.assertEqual(f.read_text(), "options root=UUID=x plymouth.splash=moja\n")
+    def test_kratsia_ponuka_aj_na_nainstalovanom_pocitaci(self):
+        """zavádzač si svoje nastavenie po inštalácii sám nemení; okrem jedného riadka v ňom nesmie byť iný ani bajt"""
+        g = self.b / "grub2/grub.cfg"; nove = 'insmod part_gpt\n' + CFG.read_text() + 'menuentry "Windows" {\n  chainloader /EFI/Microsoft/Boot/bootmgfw.efi\n}\n'; g.write_text(nove.replace("  set yuto_ponuka=3\n", "  set yuto_ponuka=6\n")); g.chmod(0o600)
+        self.spusti("sk_SK.UTF-8"); self.assertEqual(g.read_text(), nove); self.assertEqual(g.stat().st_mode & 0o777, 0o600); pred = g.stat().st_ino; self.spusti("sk_SK.UTF-8"); self.assertEqual(g.stat().st_ino, pred, "druhý raz sa ho nedotkne"); self.assertEqual([f.name for f in g.parent.glob("grub.cfg*")], ["grub.cfg"])
+    def test_cudzie_nastavenie_zavadzaca_ostane(self):
+        g = self.b / "grub2/grub.cfg"; g.write_text("set timeout=6\n"); self.spusti("sk_SK.UTF-8"); self.assertEqual(g.read_text(), "set timeout=6\n")
     def test_bez_zavadzaca_nastavi_len_konzolu(self):
         shutil.rmtree(self.b); self.b.mkdir(); (self.k / "etc/locale.conf").write_text('LANG="en_GB.UTF-8"\n'); subprocess.run(["bash", self.s, self.b, self.k], check=True); self.assertEqual((self.k / "etc/issue").readlink().name, "issue-en"); self.assertEqual(list(self.b.iterdir()), [])
 

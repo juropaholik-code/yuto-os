@@ -27,6 +27,7 @@ RUN bash /zdroj/stavba/20-tema.sh /hotove
 FROM balicky AS start
 COPY vzhlad/hotove/usr/share/plymouth/ /usr/share/plymouth/
 COPY system/usr/lib/dracut/ /usr/lib/dracut/
+COPY system/usr/lib/systemd/system.conf.d/ /usr/lib/systemd/system.conf.d/
 COPY stavba/60-start.sh /tmp/stavba/
 RUN bash /tmp/stavba/60-start.sh
 

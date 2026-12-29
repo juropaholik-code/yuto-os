@@ -15,6 +15,10 @@ class Doplnky(unittest.TestCase):
     def test_plocha_ma_svoj_a_prihlasenie_svoj(self):
         self.assertEqual(zapnute("org.gnome.shell"), ["yuto@yuto.os"]); self.assertEqual(zapnute("org.gnome.shell:GNOME-Greeter"), ["prihlasenie@yuto.os"])
         self.assertIn("unlock-dialog", popis("yuto@yuto.os")["session-modes"]); self.assertEqual(popis("prihlasenie@yuto.os")["session-modes"], ["gdm"])
+    def test_animacie_su_o_tretinu_kratsie_a_bez_doplnku_ako_v_gnome(self):
+        """činiteľ platí pre okná, prehľad aj časy v doplnku; koľko naozaj trvajú, meria testy/plocha.sh js"""
+        t = (DOPLNKY / "yuto@yuto.os/extension.js").read_text(); zapni, vypni = t[t.index("    enable() {"):t.index("    disable() {")], t[t.index("    disable() {"):]
+        self.assertIn("St.Settings.get().slow_down_factor = 2 / 3;", zapni); self.assertIn("St.Settings.get().slow_down_factor = 1;", vypni)
     def test_tapeta_prihlasenia_je_v_teme(self):
         trieda = re.search(r"style_class: '([^']+)'", (DOPLNKY / "prihlasenie@yuto.os/extension.js").read_text())[1]
         self.assertIn(f".{trieda} {{", (ZDROJ / "vzhlad/prihlasenie.css.in").read_text())

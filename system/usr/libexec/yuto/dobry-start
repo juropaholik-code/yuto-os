@@ -17,7 +17,9 @@ for z in "$L"/loader/entries/*.conf; do
   if [ -n "$rec" ]; then grep -q '^options .*plymouth\.splash=' "$z" || bez_reci+=("$z")
   else ! grep -q '^options .* plymouth\.splash=yuto-en' "$z" || bez_reci+=("$z"); fi
 done
-if [ "$(premenna yuto_start)" = dobry ] && [ "$(premenna yuto_rec)" = "$rec" ] && [ ${#bez_reci[@]} = 0 ] && diff -rq "$Z" "$B/yuto" >/dev/null 2>&1; then exit 0; fi
+# na výber medzi systémami bolo kedysi šesť sekúnd; svoje nastavenie si zavádzač po inštalácii sám nemení
+dlha='^  set yuto_ponuka=6$'; g=$B/grub.cfg; [ -f "$g" ] && grep -q "$dlha" "$g" || g=
+if [ "$(premenna yuto_start)" = dobry ] && [ "$(premenna yuto_rec)" = "$rec" ] && [ ${#bez_reci[@]} = 0 ] && [ -z "$g" ] && diff -rq "$Z" "$B/yuto" >/dev/null 2>&1; then exit 0; fi
 [ -w "$B" ] || mount -o remount,rw "$(findmnt -no TARGET -T "$B")"
 if ! diff -rq "$Z" "$B/yuto" >/dev/null 2>&1; then
   mkdir -p "$B/yuto"; find "$B/yuto" -mindepth 1 -delete; cp --no-preserve=all "$Z"/* "$B/yuto/"
@@ -26,6 +28,10 @@ for z in "${bez_reci[@]}"; do          # najprv celý nový súbor, až potom v�
   if [ -n "$rec" ]; then sed '/^options /s/$/ plymouth.splash=yuto-en/' "$z" > "$z.nove"; else sed '/^options /s/ plymouth\.splash=yuto-en//' "$z" > "$z.nove"; fi
   sync "$z.nove"; mv "$z.nove" "$z"
 done
+if [ -n "$g" ]; then
+  sed "s/$dlha/  set yuto_ponuka=3/" "$g" > "$g.nove"; chmod --reference="$g" "$g.nove"; sync "$g.nove"
+  if grub2-script-check "$g.nove"; then mv "$g.nove" "$g"; else rm "$g.nove"; fi
+fi
 if [ -n "$rec" ]; then grub2-editenv "$B/grubenv" set yuto_rec=$rec; else grub2-editenv "$B/grubenv" unset yuto_rec; fi
 grub2-editenv "$B/grubenv" set yuto_start=dobry
 sync -f "$B"

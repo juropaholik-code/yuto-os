@@ -1,0 +1,15 @@
+[Unit]
+Description=YUTO OS: ovládače grafiky
+DefaultDependencies=no
+Before=display-manager.service shutdown.target
+Conflicts=shutdown.target
+# štart bez ovládača, keď s ním ostáva obrazovka čierna
+ConditionKernelCommandLine=!nomodeset
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/libexec/yuto/grafika
+# keby sa ovládač zasekol, prihlásenie sa ukáže aj bez neho
+TimeoutStartSec=20
+TimeoutStopSec=2

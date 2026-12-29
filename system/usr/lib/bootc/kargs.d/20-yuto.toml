@@ -1,2 +1,2 @@
-# Pri štarte len obrázok, žiadny výpis.
-kargs = ["rhgb", "quiet", "vt.global_cursor_default=0", "plymouth.ignore-serial-consoles"]
+# Pri štarte len obrázok, žiadny výpis. Zásuvky pre disky SATA sa skúšajú naraz: jedna po druhej, tak to chce firmvér mnohých dosiek, zdržia aj sekundu.
+kargs = ["rhgb", "quiet", "vt.global_cursor_default=0", "plymouth.ignore-serial-consoles", "libahci.ignore_sss=1"]

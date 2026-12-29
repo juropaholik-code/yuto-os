@@ -139,7 +139,7 @@ Folders keep the names they had before.
 
 **A new version of the system didn’t start.** Turn the computer on again, it offers you the previous one.
 
-**There is another system on the computer.** For six seconds after you turn the computer on there is a menu with Windows and the [[fedora|old Fedora]] below YUTO OS. Pick a system with the arrow keys and press [Enter]. Other systems are in the menu of the motherboard, usually under [F8], [F11] or [F12].
+**There is another system on the computer.** For three seconds after you turn the computer on there is a menu with Windows and the [[fedora|old Fedora]] below YUTO OS. Pick a system with the arrow keys and press [Enter]. Other systems are in the menu of the motherboard, usually under [F8], [F11] or [F12].
 
 **An iPhone video won’t play.** Fedora doesn’t ship the HEVC format. Install the VLC player from Software, it brings its own.
 

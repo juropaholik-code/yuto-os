@@ -47,7 +47,7 @@ Nič sa neinštaluje a tvojho systému sa to nedotkne. Treba na to Linux s Podma
 
 **Voľba celého disku ho vymaže.** Predtým si zálohuj, čo na ňom máš, a radšej použi disk, na ktorom nič nie je.
 
-Systém na inom disku ostane, ako je. Windows sa po zapnutí ukáže v ponuke pod YUTO OS a máš šesť sekúnd na výber. Ostatné systémy spustíš z ponuky dosky (zvyčajne F8, F11 alebo F12).
+Systém na inom disku ostane, ako je. Windows sa po zapnutí ukáže v ponuke pod YUTO OS a máš tri sekundy na výber. Ostatné systémy spustíš z ponuky dosky (zvyčajne F8, F11 alebo F12).
 
 So Secure Boot sa ovládač NVIDIA nenačíta, lebo modul je podpísaný kľúčom projektu Universal Blue. Secure Boot nechaj vypnutý.
 

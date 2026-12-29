@@ -1,0 +1,13 @@
+#!/usr/bin/bash
+# Ovládače grafiky. V štartovacom balíku na ne čakal celý počítač; takto sa načítajú popri ostatnom a čaká na ne len prihlasovacia obrazovka.
+#   grafika [SYS]     iný priečinok než /sys majú len skúšky
+S=${1:-/sys}; shopt -s nullglob extglob
+for k in "$S"/bus/pci/devices/*; do
+  [[ $(<"$k/class") = 0x03* ]] || continue
+  { modprobe -qb "$(<"$k/modalias")" && { [ "$(<"$k/vendor")" != 0x10de ] || modprobe -qb nvidia_modeset; }; } &
+done
+wait
+# Na obrazovku ide NVIDIA až po ostatných: prvú kartu v poradí používajú prehliadače na prehrávanie videa a ovládač NVIDIA to nevie
+[ ! -d "$S/module/nvidia" ] || modprobe -qb nvidia_drm
+cd "$S/class/drm" && karty=(card+([0-9])) && [ ${#karty[@]} -gt 0 ] && udevadm wait --timeout=5 "${karty[@]/#//dev/dri/}"
+exit 0

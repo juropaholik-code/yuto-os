@@ -3,6 +3,7 @@ import Clutter from 'gi://Clutter';
 import Gio from 'gi://Gio';
 import Meta from 'gi://Meta';
 import Shell from 'gi://Shell';
+import St from 'gi://St';
 
 import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
@@ -58,6 +59,8 @@ class Plocha {
 
 export default class Yuto extends Extension {
     enable() {
+        // okná, prehľad aj všetko nižšie sa hýbe o tretinu kratšie než v GNOME; kto animácie vypne v nastaveniach, nemá ich vôbec
+        St.Settings.get().slow_down_factor = 2 / 3;
         this._praca = new Praca();
         this._system = new System();
         this._zamok = new Zamok(this._praca);
@@ -112,6 +115,7 @@ export default class Yuto extends Extension {
 
     disable() {
         // beží aj na zamknutej obrazovke (unlock-dialog), aby ukázala, či Claude na niečo čaká
+        St.Settings.get().slow_down_factor = 1;
         this._dbus.unexport();
         this._dbus = null;
         Main.sessionMode.disconnectObject(this);

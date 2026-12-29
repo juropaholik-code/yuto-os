@@ -12,7 +12,8 @@ nahraj() {
 case ${1:-} in
   start)
     podman rm -f "$K" >/dev/null 2>&1 || true
-    podman run -d --name "$K" --hostname yuto --systemd=always --cap-add=ALL --security-opt label=disable --security-opt seccomp=unconfined --security-opt unmask=ALL --shm-size=1g -v "$Y:/src:ro" "$OBRAZ" /sbin/init --unit=multi-user.target >/dev/null
+    # keď skúška beží priamo v YUTO OS, kontajner by podľa riadka jadra pripájal /var z jeho disku; bez tohto generátora to neskúša
+    podman run -d --name "$K" --hostname yuto --systemd=always --cap-add=ALL --security-opt label=disable --security-opt seccomp=unconfined --security-opt unmask=ALL --shm-size=1g -v "$Y:/src:ro" -v /dev/null:/usr/lib/systemd/system-generators/ostree-system-generator:ro "$OBRAZ" /sbin/init --unit=multi-user.target >/dev/null
     for _ in $(seq 50); do root systemctl is-active -q dbus-broker 2>/dev/null && break; sleep .2; done
     root bash -c 'useradd -m -u 1000 -G wheel yuto 2>/dev/null; echo "yuto:yuto" | chpasswd; mkdir -p /var/lib/systemd/linger; touch /var/lib/systemd/linger/yuto'
     nahraj; root systemctl start user@1000; ty /src/testy/plocha/scena.py priprav; "$0" znova;;

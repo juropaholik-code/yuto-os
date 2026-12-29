@@ -8,6 +8,7 @@
   (DISKY=a.raw:b.raw pred start: ďalšie disky v počítači, v poradí pred tým hlavným; a.raw=MENO je disk SATA, ktorý sa tak volá)
   (AKO_DOSKA=1 pred start: hlavný disk je NVMe a čo sa spustí, určuje firmvér podľa svojich záznamov, ako v skutočnom počítači; iná hodnota než 1 je meno toho disku)
   (AKO_USB=1 pred start: obraz z --iso je USB kľúč, nie DVD)
+  (NAVYSE='-device …' pred start: ďalšie prepínače pre QEMU)
   vm.py nahraj                 prenesie súbory z projektu do bežiacej virtuálky (do vypnutia), téma ide z posledného obrazu
   vm.py naozaj                 skutočný Claude Code sa odteraz rozpráva s vymysleným serverom vo virtuálke (po novom prihlásení)
   vm.py ty PRÍKAZ              spustí príkaz pod účtom yuto v jeho relácii (REC=en_US.UTF-8: po anglicky)
@@ -116,6 +117,7 @@ def start(a):
          "-vnc", "unix:vnc", "-qmp", "unix:qmp,server=on,wait=off", "-chardev", f"file,id=k,path={KONZOLA}", "-serial", "chardev:k"]
     if OBRAZOVKY > 1: q += ["-vnc", "unix:vnc2,display=karta,head=1"]
     if siet: q += ["-netdev", "user,id=n", "-device", "virtio-net-pci,netdev=n"]
+    q += shlex.split(os.environ.get("NAVYSE", ""))
     if iso and os.environ.get("AKO_USB"): q += ["-drive", f"if=none,id=kluc,format=raw,readonly=on,file={iso}", "-device", "usb-storage,drive=kluc,removable=on" + ("" if doska else ",bootindex=0")]
     elif iso: q += ["-drive", f"if=none,id=cd,format=raw,readonly=on,media=cdrom,file={iso}", "-device", "ich9-ahci,id=ahci", "-device", "ide-cd,drive=cd,bus=ahci.0" + ("" if doska else ",bootindex=0")]
     p = subprocess.Popen(q, cwd=K, stdin=subprocess.DEVNULL, stdout=open(K / "qemu.log", "w"), stderr=subprocess.STDOUT, start_new_session=True); PID.write_text(str(p.pid)); time.sleep(1)

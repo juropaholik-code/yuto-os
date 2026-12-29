@@ -19,4 +19,4 @@ mkdir -p /boot/efi "$(realpath -m /root)" && cp -ra /usr/lib/efi/*/*/EFI /boot/e
 printf 'add_dracutmodules+=" livenet dmsquash-live "\n' > /usr/lib/dracut/dracut.conf.d/99-yuto-nazivo.conf
 JADRO=$(rpm -q --qf '%{VERSION}-%{RELEASE}.%{ARCH}\n' kernel-core | tail -1); I=/usr/lib/modules/$JADRO/initramfs.img
 DRACUT_NO_XATTR=1 dracut --no-hostonly --kver "$JADRO" --reproducible -f "$I"
-OBSAH=$(lsinitrd "$I"); for x in dmsquash-live-root plymouth/themes/yuto/yuto.script nvidia-drm.ko; do grep -q "$x" <<<"$OBSAH" || { echo "CHYBA: v initramfs chýba $x"; exit 1; }; done
+OBSAH=$(lsinitrd "$I"); for x in dmsquash-live-root plymouth/themes/yuto/yuto.script usr/bin/yuto-disk; do grep -q "$x" <<<"$OBSAH" || { echo "CHYBA: v initramfs chýba $x"; exit 1; }; done

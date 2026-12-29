@@ -102,11 +102,11 @@ N=$A/nvidia-settings.desktop
 # systém sa mení, len keď o tom človek vie: žiadne tiché aktualizácie a hlásenia
 systemctl disable -q mcelog.service bootc-fetch-apply-updates.timer rpm-ostreed-automatic.timer rpm-ostree-countme.timer dnf-makecache.timer flatpak-add-fedora-repos.service fedora-third-party-refresh.service 2>/dev/null || true
 systemctl --global mask -q grub-boot-success.timer          # dobrý štart značí yuto-dobry-start; toto na /boot len na čítanie zlyhá pri každom prihlásení
-if [ -f /usr/lib/systemd/system/nvidia-persistenced.service ]; then
-  mkdir -p /usr/lib/systemd/system/nvidia-persistenced.service.d
-  printf '[Unit]\nConditionPathExists=/proc/driver/nvidia/version\n' > /usr/lib/systemd/system/nvidia-persistenced.service.d/yuto.conf
-  systemctl enable -q nvidia-persistenced.service 2>/dev/null || true
-fi
+[ ! -f /usr/lib/systemd/system/nvidia-persistenced.service ] || systemctl enable -q nvidia-persistenced.service 2>/dev/null || true
+# Prihlásenie sieť nepotrebuje, no čakalo by na ňu: priamo aj cez gssproxy, za ktorým stoja sieťové disky. Kým karta nadviaže spojenie, prejde aj sekunda.
+for s in systemd-user-sessions gssproxy; do
+  f=/usr/lib/systemd/system/$s.service; [ ! -f "$f" ] || sed -i '/^After=/s/\([= ]\)network\.target\( \|$\)/\1/' "$f"
+done
 
 # ---------- zavádzač ----------
 for f in /usr/lib/bootupd/grub2-static/configs.d/*.cfg; do grub2-script-check "$f"; done          # s chybou v nich by počítač nenaštartoval

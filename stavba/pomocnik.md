@@ -139,7 +139,7 @@ Priečinky sa volajú tak ako predtým. Ak boli po anglicky, projekty máš v `~
 
 **Nová verzia systému sa nespustila.** Zapni počítač znova, ponúkne ti predošlú.
 
-**V počítači je aj iný systém.** Po zapnutí sa na šesť sekúnd ukáže ponuka, v ktorej je pod YUTO OS aj Windows a [[fedora|odložená Fedora]]. Šípkami vyber systém a stlač [Enter]. Ostatné systémy sú v ponuke dosky, zvyčajne cez [F8], [F11] alebo [F12].
+**V počítači je aj iný systém.** Po zapnutí sa na tri sekundy ukáže ponuka, v ktorej je pod YUTO OS aj Windows a [[fedora|odložená Fedora]]. Šípkami vyber systém a stlač [Enter]. Ostatné systémy sú v ponuke dosky, zvyčajne cez [F8], [F11] alebo [F12].
 
 **Video z iPhonu sa neprehrá.** Formát HEVC Fedora nedodáva. Nainštaluj si zo Softvéru prehrávač VLC, ten si ho nesie so sebou.
 
